@@ -85764,5 +85764,1813 @@
       "tipo": "Antipasto",
       "motivo": "categoria fonte: Antipasti"
     }
+  },
+  {
+    "id": 122505578682723,
+    "name": "Pasta cavolfiore e guanciale",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 35,
+    "ingredients_display": [
+      "Mezze Maniche Rigate 320 g",
+      "Guanciale 120 g",
+      "Cavolfiore 350 g",
+      "Timo q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-cavolfiore-e-guanciale.html",
+    "image_url": "https://www.giallozafferano.it/images/168-16886/Pasta-cavolfiore-e-guanciale_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 440.1,
+    "protein": null,
+    "carbs": 65.0,
+    "fats": 12.6,
+    "cost": null,
+    "ingredients": [
+      [
+        "Mezze Maniche Rigate",
+        320,
+        "g"
+      ],
+      [
+        "Guanciale",
+        120,
+        "g"
+      ],
+      [
+        "Cavolfiore",
+        350,
+        "g"
+      ],
+      [
+        "Timo",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per realizzare la pasta cavolfiore e guanciale tagliate a fette il guanciale, poi da ciascuna fetta ricavate delle striscioline e tenetele da parte. Ponete sul fuoco una pentola colma di acqua salata e portate al bollore. Intanto pulite il cavolfiore: eliminate le foglie.",
+      "Staccate le singole cimette incidendo la base del torsolo, quindi dividete le cimette a metà e lessatele nell’acqua bollente per 5 minuti.",
+      "Nel frattempo rosolate a fuoco medio in padella le striscioline di guanciale per 5 minuti, devono risultare appena croccanti, non ci sarà bisogno di aggiungere olio. A questo punto saranno pronte le cimette di cavolfiore, quindi scolatele con una schiumarola direttamente nel tegame con il guanciale. Conservate l'acqua di cottura e cuocetevi dentro la pasta per il tempo riportato sulla confezione.",
+      "Proseguite la cottura del cavolfiore con il guanciale per 3 minuti e poi il vostro condimento sarà pronto. Quando la pasta sarà cotta, scolatela direttamente nel tegame con il condimento e profumate con le foglioline di timo fresco.",
+      "Aggiustate di sale e pepe e mescolate con un cucchiaio. La vostra pasta con cavolfiore e guanciale è pronta, gustatela ben calda!"
+    ],
+    "steps_raw": [
+      "Per realizzare la pasta cavolfiore e guanciale tagliate a fette il guanciale 1 , poi da ciascuna fetta ricavate delle striscioline 2 e tenetele da parte. Ponete sul fuoco una pentola colma di acqua salata e portate al bollore. Intanto pulite il cavolfiore: eliminate le foglie 3 .",
+      "Staccate le singole cimette incidendo la base del torsolo 4 , quindi dividete le cimette a metà 5 e lessatele nell’acqua bollente per 5 minuti 6 .",
+      "Nel frattempo rosolate a fuoco medio in padella le striscioline di guanciale per 5 minuti 7 , devono risultare appena croccanti, non ci sarà bisogno di aggiungere olio. A questo punto saranno pronte le cimette di cavolfiore, quindi scolatele con una schiumarola direttamente nel tegame con il guanciale 8 . Conservate l'acqua di cottura e cuocetevi dentro la pasta per il tempo riportato sulla confezione 9 .",
+      "Proseguite la cottura del cavolfiore con il guanciale per 3 minuti e poi il vostro condimento sarà pronto 10 . Quando la pasta sarà cotta, scolatela direttamente nel tegame con il condimento 11 e profumate con le foglioline di timo fresco 12 .",
+      "Aggiustate di sale e pepe 13 e mescolate con un cucchiaio. La vostra pasta con cavolfiore e guanciale è pronta 14 , gustatela ben calda 15 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-11-30T16:10:02.452322+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/168/16886/16886_pasta_cavolfiore_e_guanciale_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/168/16886/16886_pasta_cavolfiore_e_guanciale_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/168/16886/16886_no_pack_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/168/16886/16886_pasta_cavolfiore_e_guanciale_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/168/16886/16886_pasta_cavolfiore_e_guanciale_strip_13-15.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per realizzare la pasta cavolfiore e guanciale tagliate a fette il guanciale, poi da ciascuna fetta ricavate delle striscioline e tenetele da parte. Ponete sul fuoco una pentola colma di acqua salata e portate al bollore. Intanto pulite il cavolfiore: eliminate le foglie.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/168/16886/16886_pasta_cavolfiore_e_guanciale_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Staccate le singole cimette incidendo la base del torsolo, quindi dividete le cimette a metà e lessatele nell’acqua bollente per 5 minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/168/16886/16886_pasta_cavolfiore_e_guanciale_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Nel frattempo rosolate a fuoco medio in padella le striscioline di guanciale per 5 minuti, devono risultare appena croccanti, non ci sarà bisogno di aggiungere olio. A questo punto saranno pronte le cimette di cavolfiore, quindi scolatele con una schiumarola direttamente nel tegame con il guanciale. Conservate l'acqua di cottura e cuocetevi dentro la pasta per il tempo riportato sulla confezione.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/168/16886/16886_no_pack_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Proseguite la cottura del cavolfiore con il guanciale per 3 minuti e poi il vostro condimento sarà pronto. Quando la pasta sarà cotta, scolatela direttamente nel tegame con il condimento e profumate con le foglioline di timo fresco.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/168/16886/16886_pasta_cavolfiore_e_guanciale_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiustate di sale e pepe e mescolate con un cucchiaio. La vostra pasta con cavolfiore e guanciale è pronta, gustatela ben calda!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/168/16886/16886_pasta_cavolfiore_e_guanciale_strip_13-15.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-cavolfiore-e-guanciale.html",
+      "source_hash": "8dc1b045753befae99808d0fadd7d07871e05c537f9a51773b1e9f1bf28ff01a",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-11-30T16:10:34.535536+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 5,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-11-30T16:10:34.535558+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/168-16886/Pasta-cavolfiore-e-guanciale_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-11-30T16:10:59.866035+00:00"
+    }
+  },
+  {
+    "id": 54020705607146,
+    "name": "Vellutata di porcini con julienne di salmone croccante",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 50,
+    "ingredients_display": [
+      "Funghi porcini 500 g",
+      "Porri 80 g",
+      "Patate 300 g",
+      "Brodo vegetale 700 g",
+      "Olio extravergine d'oliva 60 g",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Salmone affumicato del pacifico 80 g",
+      "Olio extravergine d'oliva 10 g",
+      "Panini ai cereali 2",
+      "Olio extravergine d'oliva 10 g",
+      "Origano 1 pizzico",
+      "Sale fino 1 pizzico"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Vellutata-di-porcini-con-julienne-di-salmone-croccante.html",
+    "image_url": "https://www.giallozafferano.it/images/158-15885/Vellutata-di-porcini-con-julienne-di-salmone-croccante_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 386.4,
+    "protein": null,
+    "carbs": 37.5,
+    "fats": 22.5,
+    "cost": null,
+    "ingredients": [
+      [
+        "Funghi porcini",
+        500,
+        "g"
+      ],
+      [
+        "Porri",
+        80,
+        "g"
+      ],
+      [
+        "Patate",
+        300,
+        "g"
+      ],
+      [
+        "Brodo vegetale",
+        700,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        60,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Salmone affumicato del pacifico",
+        80,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        10,
+        "g"
+      ],
+      [
+        "Panini ai cereali",
+        2,
+        "pezzi"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        10,
+        "g"
+      ],
+      [
+        "Origano",
+        1,
+        "pizzichi"
+      ],
+      [
+        "Sale fino",
+        1,
+        "pizzichi"
+      ]
+    ],
+    "steps": [
+      "Per preparare la vellutata di porcini con julienne di salmone croccante iniziate dalla pulizia dei porcini: raschiate con un coltellino dalla lama affilata la terra presente sul fungo e privatelo della parte finale del gambo. Se non presenta molta terra potete eliminarla con un pennellino o un panno di cotone; se invece è molta passatelo velocemente sotto un gettito di acqua fredda ma asciugatelo per evitare che assorba troppa acqua. Procedete tagliando a fettine i porcini, quindi teneteli da parte.",
+      "Lavate ora le verdure ed asciugatele. Sbucciate le patate, tagliatele a fettine, quindi a dadini: tenete anch’essa da parte. Mondate il porro e tagliatelo a rondelle molto sottili.",
+      "Prendete una padella dal fondo antiaderente, versate un filo di olio e fate rosolare il porro. Aggiungete le patate ed i porcini (potete tenerne alcuni da parte farli saltare in padella con un filo di olio 1 minuto per lato ed utilizzarli poi per la decorazione finale).",
+      "Fate saltare per 1 minuto mescolando gli ingredienti per favorire una cottura uniforme ed aggiustate di sale e pepe. Poi versate il brodo vegetale, lasciando cuocere a fuoco moderato per 20 minuti.",
+      "Una volta asciugato il brodo frullate gli ingredienti con il mixer ad immersione fino a che non otterrete un composto omogeneo. Setacciatelo su un colino a maglie strette appoggiato su una ciotola.",
+      "Otterrete la vostra vellutata che impiatterete per poi dedicatevi al pane. Prendetelo e ricavatene dei cubetti di 0,5 cm di lato. Disponeteli su una leccarda ricoperta con carta forno sparsi in maniera uniforme e cospargeteli con un filo di olio. Quindi salate.",
+      "Aggiungete delle foglioline di origano, sollevate i lembi della carta forno e accartocciatela per fare in modo olio ed origano insaporiscano bene tutti i crostini e mettete a cuocere in forno in modalità grill a 240°C per 3 minuti: dovranno diventare croccanti! Dopodiché estraete la leccarda dal forno e tenete i crostini di pane da parte. Procedete con il salmone: tagliatelo a listarelle sottili dello spessore di circa 0,5 cm.",
+      "Fatele saltare in una padella irrorata con un filo di olio per circa 2 minuti. Quando il salmone avrà formato una leggera crosticina in superficie 23 spegnete il fuoco e tenete da parte. Ora riprendete la vostra vellutata e decoratela con le fettine di salmone ed il pane croccante saltato in padella. La vostra vellutata di porcini con julienne di salmone croccante è ora pronta per essere gustata ancora calda!"
+    ],
+    "steps_raw": [
+      "Per preparare la vellutata di porcini con julienne di salmone croccante iniziate dalla pulizia dei porcini : raschiate con un coltellino dalla lama affilata la terra presente sul fungo 1 e privatelo della parte finale del gambo. Se non presenta molta terra potete eliminarla con un pennellino o un panno di cotone; se invece è molta passatelo velocemente sotto un gettito di acqua fredda ma asciugatelo 2 per evitare che assorba troppa acqua. Procedete tagliando a fettine i porcini 3 , quindi teneteli da parte.",
+      "Lavate ora le verdure ed asciugatele. Sbucciate le patate, tagliatele a fettine, quindi a dadini 4 : tenete anch’essa da parte. Mondate il porro 5 e tagliatelo a rondelle molto sottili 6 .",
+      "Prendete una padella dal fondo antiaderente, versate un filo di olio e fate rosolare il porro 7 . Aggiungete le patate 8 ed i porcini (potete tenerne alcuni da parte farli saltare in padella con un filo di olio 1 minuto per lato ed utilizzarli poi per la decorazione finale) 9 .",
+      "Fate saltare per 1 minuto mescolando gli ingredienti per favorire una cottura uniforme 10 ed aggiustate di sale 11 e pepe. Poi versate il brodo vegetale 12 , lasciando cuocere a fuoco moderato per 20 minuti.",
+      "Una volta asciugato il brodo frullate gli ingredienti con il mixer ad immersione 13 fino a che non otterrete un composto omogeneo 14 . Setacciatelo su un colino a maglie strette appoggiato su una ciotola 15 .",
+      "Otterrete la vostra vellutata 17 che impiatterete per poi dedicatevi al pane. Prendetelo e ricavatene dei cubetti di 0,5 cm di lato 17 . Disponeteli su una leccarda ricoperta con carta forno sparsi in maniera uniforme e cospargeteli con un filo di olio 18 . Quindi salate.",
+      "Aggiungete delle foglioline di origano 19 , sollevate i lembi della carta forno e accartocciatela per fare in modo olio ed origano insaporiscano bene tutti i crostini 20 e mettete a cuocere in forno in modalità grill a 240°C per 3 minuti: dovranno diventare croccanti! Dopodiché estraete la leccarda dal forno e tenete i crostini di pane da parte. Procedete con il salmone: tagliatelo a listarelle sottili dello spessore di circa 0,5 cm 21 .",
+      "Fatele saltare in una padella irrorata con un filo di olio per circa 2 minuti 22 . Quando il salmone avrà formato una leggera crosticina in superficie 23 spegnete il fuoco e tenete da parte. Ora riprendete la vostra vellutata e decoratela con le fettine di salmone ed il pane croccante saltato in padella. La vostra vellutata di porcini con julienne di salmone croccante è ora pronta per essere gustata ancora calda 24 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": null,
+    "imported_at": "2026-11-30T16:10:05.153226+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Forno",
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_di_porcini_salmone_croccante_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_di_porcini_salmone_croccante_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_di_porcini_salmone_croccante_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_porcini_rispetto_a_nuova_video_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_porcini_rispetto_a_nuova_video_strip_13-15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_porcini_rispetto_a_nuova_video_strip_16-18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_porcini_salmone_pack_strip_19-21.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_porcini_rispetto_a_nuova_video_strip_22-24.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la vellutata di porcini con julienne di salmone croccante iniziate dalla pulizia dei porcini: raschiate con un coltellino dalla lama affilata la terra presente sul fungo e privatelo della parte finale del gambo. Se non presenta molta terra potete eliminarla con un pennellino o un panno di cotone; se invece è molta passatelo velocemente sotto un gettito di acqua fredda ma asciugatelo per evitare che assorba troppa acqua. Procedete tagliando a fettine i porcini, quindi teneteli da parte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_di_porcini_salmone_croccante_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Lavate ora le verdure ed asciugatele. Sbucciate le patate, tagliatele a fettine, quindi a dadini: tenete anch’essa da parte. Mondate il porro e tagliatelo a rondelle molto sottili.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_di_porcini_salmone_croccante_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Prendete una padella dal fondo antiaderente, versate un filo di olio e fate rosolare il porro. Aggiungete le patate ed i porcini (potete tenerne alcuni da parte farli saltare in padella con un filo di olio 1 minuto per lato ed utilizzarli poi per la decorazione finale).",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_di_porcini_salmone_croccante_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Fate saltare per 1 minuto mescolando gli ingredienti per favorire una cottura uniforme ed aggiustate di sale e pepe. Poi versate il brodo vegetale, lasciando cuocere a fuoco moderato per 20 minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_porcini_rispetto_a_nuova_video_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Una volta asciugato il brodo frullate gli ingredienti con il mixer ad immersione fino a che non otterrete un composto omogeneo. Setacciatelo su un colino a maglie strette appoggiato su una ciotola.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_porcini_rispetto_a_nuova_video_strip_13-15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Otterrete la vostra vellutata che impiatterete per poi dedicatevi al pane. Prendetelo e ricavatene dei cubetti di 0,5 cm di lato 17. Disponeteli su una leccarda ricoperta con carta forno sparsi in maniera uniforme e cospargeteli con un filo di olio. Quindi salate.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_porcini_rispetto_a_nuova_video_strip_16-18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete delle foglioline di origano, sollevate i lembi della carta forno e accartocciatela per fare in modo olio ed origano insaporiscano bene tutti i crostini e mettete a cuocere in forno in modalità grill a 240°C per 3 minuti: dovranno diventare croccanti! Dopodiché estraete la leccarda dal forno e tenete i crostini di pane da parte. Procedete con il salmone: tagliatelo a listarelle sottili dello spessore di circa 0,5 cm.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_porcini_salmone_pack_strip_19-21.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Fatele saltare in una padella irrorata con un filo di olio per circa 2 minuti. Quando il salmone avrà formato una leggera crosticina in superficie 23 spegnete il fuoco e tenete da parte. Ora riprendete la vostra vellutata e decoratela con le fettine di salmone ed il pane croccante saltato in padella. La vostra vellutata di porcini con julienne di salmone croccante è ora pronta per essere gustata ancora calda!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/158/15885/15885_vellutata_porcini_rispetto_a_nuova_video_strip_22-24.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Vellutata-di-porcini-con-julienne-di-salmone-croccante.html",
+      "source_hash": "4e3bf82bbaf392e8b7de747454473b49e3b50c4ec7a9a3d624f790b127932f11",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-11-30T16:10:42.658584+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 8,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-11-30T16:10:42.658601+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/ricette/158/15885/foto_hd/hd650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-11-30T16:10:59.866035+00:00"
+    }
+  },
+  {
+    "id": 203795851476248,
+    "name": "Acai bowl",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Da classificare",
+    "time": 10,
+    "ingredients_display": [
+      "Acai in polvere 5 g",
+      "Yogurt greco 250 g",
+      "Latte di cocco 30 g",
+      "Miele 15 g",
+      "Cocco fresco 35 g",
+      "Banane baby 1",
+      "Corn flakes 30 g"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Acai-bowl.html",
+    "image_url": "https://www.giallozafferano.it/images/169-16918/Acai-bowl_650x433_wm.jpg",
+    "servings": 2,
+    "kcal": 342.4,
+    "protein": null,
+    "carbs": 40.8,
+    "fats": 16.8,
+    "cost": null,
+    "ingredients": [
+      [
+        "Acai in polvere",
+        5,
+        "g"
+      ],
+      [
+        "Yogurt greco",
+        250,
+        "g"
+      ],
+      [
+        "Latte di cocco",
+        30,
+        "g"
+      ],
+      [
+        "Miele",
+        15,
+        "g"
+      ],
+      [
+        "Cocco fresco",
+        35,
+        "g"
+      ],
+      [
+        "Banane baby",
+        1,
+        "pezzi"
+      ],
+      [
+        "Corn flakes",
+        30,
+        "g"
+      ]
+    ],
+    "steps": [
+      "Per preparare l’acai bowl, per prima cosa versate lo yogurt greco in una ciotola insieme al latte di cocco, poi aggiungete la polvere di acai e mescolate bene fino ad ottenere un colore uniforme.",
+      "Dolcificate il composto di yogurt con il miele e mescolate ancora, poi trasferitelo in una ciotola da portata. La consistenza finale deve essere cremosa e omogenea, abbastanza densa da non colare dal cucchiaio, ma non troppo compatta: se il composto dovesse risultare troppo denso o troppo liquido potete aggiungere più o meno latte di cocco per raggiungere la consistenza ottimale.",
+      "Ora tagliate il cocco fresco a lamelle, poi sbucciate la banana e tagliatela a rondelle di circa mezzo cm di spessore.",
+      "Distribuite i cornflakes sopra lo yogurt e infine decorate con le rondelle di banana e le fettine di cocco: la vostra acai bowl è pronta per essere gustata!"
+    ],
+    "steps_raw": [
+      "Per preparare l’acai bowl, per prima cosa versate lo yogurt greco in una ciotola insieme al latte di cocco 1 , poi aggiungete la polvere di acai 2 e mescolate bene fino ad ottenere un colore uniforme 3 .",
+      "Dolcificate il composto di yogurt con il miele 4 e mescolate ancora 5 , poi trasferitelo in una ciotola da portata. La consistenza finale deve essere cremosa e omogenea, abbastanza densa da non colare dal cucchiaio, ma non troppo compatta 6 : se il composto dovesse risultare troppo denso o troppo liquido potete aggiungere più o meno latte di cocco per raggiungere la consistenza ottimale.",
+      "Ora tagliate il cocco fresco a lamelle 7 , poi sbucciate la banana 8 e tagliatela a rondelle di circa mezzo cm di spessore 9 .",
+      "Distribuite i cornflakes sopra lo yogurt 10 e infine decorate con le rondelle di banana 11 e le fettine di cocco: la vostra acai bowl è pronta per essere gustata 12 !"
+    ],
+    "needs_review": true,
+    "source_category": "Dolci",
+    "source_cost": "Medio",
+    "imported_at": "2026-11-30T16:10:07.808660+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Dolce o colazione",
+      "esito": "escluso",
+      "criterio": "categoria fonte: Dolci",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": false,
+      "reasons": [
+        "non_candidato",
+        "attrezzatura_non_determinabile"
+      ],
+      "type": "Dolce o colazione",
+      "tools": [],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "esclusa_dal_piano": {
+      "tipo": "Dolce o colazione",
+      "motivo": "categoria fonte: Dolci"
+    }
+  },
+  {
+    "id": 129190817901097,
+    "name": "Pesto ai fiori di zucca",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Da classificare",
+    "time": 15,
+    "ingredients_display": [
+      "Fiori di zucca 180 g",
+      "Mandorle 50 g",
+      "Parmigiano Reggiano DOP (da grattugiare) 50 g",
+      "Aglio 1 spicchio",
+      "Olio extravergine d'oliva 80 g",
+      "Succo di limone q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pesto-ai-fiori-di-zucca.html",
+    "image_url": "https://www.giallozafferano.it/images/303-30300/Pesto-ai-fiori-di-zucca_650x433_wm.jpg",
+    "servings": null,
+    "kcal": 327.2,
+    "protein": null,
+    "carbs": 5.5,
+    "fats": 31.3,
+    "cost": null,
+    "ingredients": [
+      [
+        "Fiori di zucca",
+        180,
+        "g"
+      ],
+      [
+        "Mandorle",
+        50,
+        "g"
+      ],
+      [
+        "Parmigiano Reggiano DOP (da grattugiare)",
+        50,
+        "g"
+      ],
+      [
+        "Aglio",
+        1,
+        "spicchio"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        80,
+        "g"
+      ],
+      [
+        "Succo di limone",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare il pesto ai fiori di zucca per prima cosa pulite i fiori con un pennello o un panno leggermente inumidito, quindi apriteli ed eliminate il pistillo interno. In un mortaio mettete lo spicchio d'aglio sbucciato e le mandorle.",
+      "Aggiungete un pizzico di sale e pestate con il pestello fino a ottenere una consistenza fine.",
+      "Unite i fiori di zucca nel mortaio e pestate delicatamente fino a ottenere un composto omogeneo. Aggiungete 50 g di Parmigiano grattugiato e continuate a lavorare il pesto, mescolando bene con il pestello.",
+      "Infine versate 80 g di olio extravergine d'oliva e mescolate ancora; dovrete ottenere una crema liscia e omogenea. Completate con qualche goccia di succo di limone a piacere. Il pesto ai fiori di zucca è pronto per essere utilizzato nelle vostre ricette estive!"
+    ],
+    "steps_raw": [
+      "Per preparare il pesto ai fiori di zucca per prima cosa pulite i fiori con un pennello o un panno leggermente inumidito, quindi apriteli 1 ed eliminate il pistillo interno 2 . In un mortaio mettete lo spicchio d'aglio sbucciato e le mandorle 3 .",
+      "Aggiungete un pizzico di sale 4 e pestate con il pestello 5 fino a ottenere una consistenza fine 6 .",
+      "Unite i fiori di zucca nel mortaio 7 e pestate delicatamente fino a ottenere un composto omogeneo 8 . Aggiungete 50 g di Parmigiano grattugiato 9 e continuate a lavorare il pesto, mescolando bene con il pestello.",
+      "Infine versate 80 g di olio extravergine d'oliva 10 e mescolate ancora 11 ; dovrete ottenere una crema liscia e omogenea 12 . Completate con qualche goccia di succo di limone a piacere. Il pesto ai fiori di zucca è pronto per essere utilizzato nelle vostre ricette estive!"
+    ],
+    "needs_review": true,
+    "source_category": "Salse e Sughi",
+    "source_cost": "Basso",
+    "imported_at": "2026-11-30T16:10:11.173490+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Condimento",
+      "esito": "escluso",
+      "criterio": "categoria fonte: Salse e Sughi",
+      "porzioni_presenti": false,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": false
+    },
+    "validazione_automatica": {
+      "approved": false,
+      "reasons": [
+        "non_candidato",
+        "ingredienti_porzione_procedimento_incompleti",
+        "attrezzatura_non_determinabile"
+      ],
+      "type": "Condimento",
+      "tools": [],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "esclusa_dal_piano": {
+      "tipo": "Condimento",
+      "motivo": "categoria fonte: Salse e Sughi"
+    }
+  },
+  {
+    "id": 9706839551787,
+    "name": "Pasta carciofi, tonno e limone",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 40,
+    "ingredients_display": [
+      "Linguine 320 g",
+      "Carciofi (da pulire) 720 g",
+      "Tonno sott'olio (peso sgocciolato) 200 g",
+      "Aglio 2 spicchi",
+      "Prezzemolo q.b.",
+      "Scorza di limone q.b.",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-carciofi-tonno-e-limone.html",
+    "image_url": "https://www.giallozafferano.it/images/359-35958/Pasta-carciofi-tonno-e-limone_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 502.2,
+    "protein": null,
+    "carbs": 79.6,
+    "fats": 7.6,
+    "cost": null,
+    "ingredients": [
+      [
+        "Linguine",
+        320,
+        "g"
+      ],
+      [
+        "Carciofi (da pulire)",
+        720,
+        "g"
+      ],
+      [
+        "Tonno sott'olio (peso sgocciolato)",
+        200,
+        "g"
+      ],
+      [
+        "Aglio",
+        2,
+        "spicchi"
+      ],
+      [
+        "Prezzemolo",
+        null,
+        "q.b."
+      ],
+      [
+        "Scorza di limone",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta carciofi, tonno e limone, iniziate dalla pulizia dei carciofi: staccate le foglie esterne più dure, quindi tagliate via le punte e pelate i gambi.",
+      "Dividete i carciofi a metà ed eliminate la barbetta interna. A questo punto affettate le foglie e riducete a piccoli cubetti il gambo. Teneteli in acqua leggermente acidulata con succo di limone fino al momento di utilizzarli, per non farli annerire.",
+      "In una padella ampia scaldate l’olio con gli spicchi d’aglio. Lasciate insaporire brevemente, poi aggiungete i carciofi ben scolati, regolate di sale e pepe.",
+      "Dopo un paio di minuti unite anche i gambi e saltate il tutto a fuoco medio per circa 10 minuti finché risultano teneri e leggermente dorati. Intanto portate a ebollizione abbondante acqua salata e cuocete le linguine al dente. Bagnate i carciofi con l'acqua della pasta per ammorbidirli in cottura.",
+      "Quando i carciofi saranno teneri, aggiungete il tonno sgocciolato e spezzettato. Lasciate insaporire qualche minuto, quindi eliminate gli spicchi d'aglio. Scolate la pasta conservando un mestolo della sua acqua di cottura e trasferitela direttamente nella padella.",
+      "Versate l’acqua tenuta da parte per creare una salsa cremosa; mantecate bene il tutto e impiattate la pasta con il suo condimento.",
+      "Profumate con prezzemolo fresco tritato e una grattugiata di scorza di limone. La vostra pasta carciofi, tonno e limone è pronta da gustare ben calda!"
+    ],
+    "steps_raw": [
+      "Per preparare la pasta carciofi, tonno e limone, iniziate dalla pulizia dei carciofi : staccate le foglie esterne più dure 1 , quindi tagliate via le punte 2 e pelate i gambi 3 .",
+      "Dividete i carciofi a metà ed eliminate la barbetta interna 4 . A questo punto affettate le foglie 5 e riducete a piccoli cubetti il gambo 6 . Teneteli in acqua leggermente acidulata con succo di limone fino al momento di utilizzarli, per non farli annerire.",
+      "In una padella ampia scaldate l’olio con gli spicchi d’aglio 7 . Lasciate insaporire brevemente, poi aggiungete i carciofi ben scolati 8 , regolate di sale 9 e pepe.",
+      "Dopo un paio di minuti unite anche i gambi 10 e saltate il tutto a fuoco medio per circa 10 minuti finché risultano teneri e leggermente dorati. Intanto portate a ebollizione abbondante acqua salata e cuocete le linguine al dente 11 . Bagnate i carciofi con l'acqua della pasta per ammorbidirli in cottura.",
+      "Quando i carciofi saranno teneri, aggiungete il tonno sgocciolato e spezzettato 13 . Lasciate insaporire qualche minuto, quindi eliminate gli spicchi d'aglio 14 . Scolate la pasta conservando un mestolo della sua acqua di cottura e trasferitela direttamente nella padella 15 .",
+      "Versate l’acqua tenuta da parte per creare una salsa cremosa; mantecate bene il tutto 16 e impiattate la pasta 17 con il suo condimento 18 .",
+      "Profumate con prezzemolo fresco tritato 19 e una grattugiata di scorza di limone 20 . La vostra pasta carciofi, tonno e limone è pronta da gustare ben calda 21 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Medio",
+    "imported_at": "2026-11-30T16:10:14.026977+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_19.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_20.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_21.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta carciofi, tonno e limone, iniziate dalla pulizia dei carciofi: staccate le foglie esterne più dure, quindi tagliate via le punte e pelate i gambi.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Dividete i carciofi a metà ed eliminate la barbetta interna. A questo punto affettate le foglie e riducete a piccoli cubetti il gambo. Teneteli in acqua leggermente acidulata con succo di limone fino al momento di utilizzarli, per non farli annerire.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "In una padella ampia scaldate l’olio con gli spicchi d’aglio. Lasciate insaporire brevemente, poi aggiungete i carciofi ben scolati, regolate di sale e pepe.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Dopo un paio di minuti unite anche i gambi e saltate il tutto a fuoco medio per circa 10 minuti finché risultano teneri e leggermente dorati. Intanto portate a ebollizione abbondante acqua salata e cuocete le linguine al dente. Bagnate i carciofi con l'acqua della pasta per ammorbidirli in cottura.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Quando i carciofi saranno teneri, aggiungete il tonno sgocciolato e spezzettato. Lasciate insaporire qualche minuto, quindi eliminate gli spicchi d'aglio. Scolate la pasta conservando un mestolo della sua acqua di cottura e trasferitela direttamente nella padella.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate l’acqua tenuta da parte per creare una salsa cremosa; mantecate bene il tutto e impiattate la pasta con il suo condimento.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Profumate con prezzemolo fresco tritato e una grattugiata di scorza di limone. La vostra pasta carciofi, tonno e limone è pronta da gustare ben calda!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_19.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_20.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35958/pasta-carciofi-tonno-e-limone_21.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-carciofi-tonno-e-limone.html",
+      "source_hash": "2b3ee1c2834c260ed6c31a973ddb9fb39d55ef8abb5585af7117c39cabf9333e",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-11-30T16:10:31.777649+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 7,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-11-30T16:10:31.777670+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/359-35958/Pasta-carciofi-tonno-e-limone_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-11-30T16:10:59.866035+00:00"
+    }
+  },
+  {
+    "id": 247426971226720,
+    "name": "Vellutata di piselli e patate con briciole di tonno",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 60,
+    "ingredients_display": [
+      "Tonno sott'olio sgocciolato 150 g",
+      "Cipolle bianche 1",
+      "Olio extravergine d'oliva q.b.",
+      "Patate 600 g",
+      "Acqua q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Pisellini 250 g",
+      "Pane mollica 80 g",
+      "Finocchietto selvatico qualche rametto",
+      "Yogurt greco 150 g",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Olio extravergine d'oliva 1 cucchiaio"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Vellutata-di-piselli-e-patate-con-briciole-di-tonno.html",
+    "image_url": "https://www.giallozafferano.it/images/178-17844/Vellutata-di-piselli-e-patate-con-briciole-di-tonno_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 419.6,
+    "protein": null,
+    "carbs": 51.0,
+    "fats": 14.5,
+    "cost": null,
+    "ingredients": [
+      [
+        "Tonno sott'olio sgocciolato",
+        150,
+        "g"
+      ],
+      [
+        "Cipolle bianche",
+        1,
+        "pezzi"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Patate",
+        600,
+        "g"
+      ],
+      [
+        "Acqua",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Pisellini",
+        250,
+        "g"
+      ],
+      [
+        "Pane mollica",
+        80,
+        "g"
+      ],
+      [
+        "Finocchietto selvatico",
+        null,
+        "q.b."
+      ],
+      [
+        "Yogurt greco",
+        150,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        1,
+        "cucchiai"
+      ]
+    ],
+    "steps": [
+      "Per realizzare la vellutata di patate e piselli con briciole di tonno mondate la cipolla e affettatela. Versate un giro di olio in un tegame, aggiungete le cipolle e coprite con l’acqua.Stufate a fiamma moderata per 10 minuti, aggiungendo poca acqua al bisogno per non far asciugare le cipolle.",
+      "Pelate le patate e tagliatele a tocchetti e, una volta che le cipolle saranno stufate, aggiungete le patate",
+      "Salate, pepate, aggiungete l’acqua fino a coprile e cuocete per circa 30 minuti. Nel frattempo tagliate a pezzettini il pane.",
+      "Poi poneteli nella ciotola di un mixer, aggiungete 1 cucchiaio di oliva e frullate. Tostate le briciole di pane in una padella ben calda aromatizzando con il finocchietto selvatico;",
+      "una volta che il pane sarà dorato spegnete il fuoco e tenete da parte. Nel frattempo le patate saranno cotte, aggiungete i piselli freschi e proseguite la cottura per altri 5 minuti. Profumate con la maggiorana,",
+      "poi frullate tutto con il mixer a immersione per ottenere una crema liscia e senza grumi. Tenetela in caldo e intanto preparate il condimento: in una ciotolina ponete lo yogurt, aggiungete l’olio,",
+      "il sale, il pepe e mescolate per insaporire la salsa. Tutto è pronto per comporre il piatto, setacciate attraverso un colino la vellutata e distribuitela nei piatti. Guarnite con qualche cucchiaio di salsa di yogurt",
+      "le briciole di pane e terminate con i pezzi di tonno ben sgocciolati. La vellutata di piselli e patate con briciole di tonno è pronta per essere servita."
+    ],
+    "steps_raw": [
+      "Per realizzare la vellutata di patate e piselli con briciole di tonno mondate la cipolla e affettatela 1 . Versate un giro di olio in un tegame 2 , aggiungete le cipolle e coprite con l’acqua 3 .Stufate a fiamma moderata per 10 minuti, aggiungendo poca acqua al bisogno per non far asciugare le cipolle.",
+      "Pelate le patate 4 e tagliatele a tocchetti 5 e, una volta che le cipolle saranno stufate, aggiungete le patate 6",
+      "Salate, pepate, aggiungete l’acqua fino a coprile 8 e cuocete per circa 30 minuti. Nel frattempo tagliate a pezzettini il pane 9 .",
+      "Poi poneteli nella ciotola di un mixer, aggiungete 1 cucchiaio di oliva 10 e frullate 11 . Tostate le briciole di pane in una padella ben calda aromatizzando con il finocchietto selvatico 12 ;",
+      "una volta che il pane sarà dorato spegnete il fuoco e tenete da parte 13 . Nel frattempo le patate saranno cotte, aggiungete i piselli freschi e proseguite la cottura per altri 5 minuti 14 . Profumate con la maggiorana 15 ,",
+      "poi frullate tutto con il mixer a immersione 16 per ottenere una crema liscia e senza grumi 17 . Tenetela in caldo e intanto preparate il condimento: in una ciotolina ponete lo yogurt, aggiungete l’olio 18 ,",
+      "il sale, il pepe e mescolate per insaporire la salsa 19 . Tutto è pronto per comporre il piatto, setacciate attraverso un colino la vellutata 20 e distribuitela nei piatti. Guarnite con qualche cucchiaio di salsa di yogurt 21",
+      "le briciole di pane 22 e terminate con i pezzi di tonno ben sgocciolati 23 . La vellutata di piselli e patate con briciole di tonno è pronta per essere servita 24 ."
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": null,
+    "imported_at": "2026-11-30T16:10:16.723387+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_13-15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_16-18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_19-21.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_22-24.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per realizzare la vellutata di patate e piselli con briciole di tonno mondate la cipolla e affettatela. Versate un giro di olio in un tegame, aggiungete le cipolle e coprite con l’acqua.Stufate a fiamma moderata per 10 minuti, aggiungendo poca acqua al bisogno per non far asciugare le cipolle.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Pelate le patate e tagliatele a tocchetti e, una volta che le cipolle saranno stufate, aggiungete le patate",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Salate, pepate, aggiungete l’acqua fino a coprile e cuocete per circa 30 minuti. Nel frattempo tagliate a pezzettini il pane.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Poi poneteli nella ciotola di un mixer, aggiungete 1 cucchiaio di oliva e frullate. Tostate le briciole di pane in una padella ben calda aromatizzando con il finocchietto selvatico;",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "una volta che il pane sarà dorato spegnete il fuoco e tenete da parte. Nel frattempo le patate saranno cotte, aggiungete i piselli freschi e proseguite la cottura per altri 5 minuti. Profumate con la maggiorana,",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_13-15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "poi frullate tutto con il mixer a immersione per ottenere una crema liscia e senza grumi. Tenetela in caldo e intanto preparate il condimento: in una ciotolina ponete lo yogurt, aggiungete l’olio,",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_16-18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "il sale, il pepe e mescolate per insaporire la salsa. Tutto è pronto per comporre il piatto, setacciate attraverso un colino la vellutata e distribuitela nei piatti. Guarnite con qualche cucchiaio di salsa di yogurt",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_19-21.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "le briciole di pane e terminate con i pezzi di tonno ben sgocciolati. La vellutata di piselli e patate con briciole di tonno è pronta per essere servita.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17844/17844_vellutata_di_piselli_e_patate_con_tonno_strip_22-24.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Vellutata-di-piselli-e-patate-con-briciole-di-tonno.html",
+      "source_hash": "bcb27b2e361fc03e404c0d8232644b5a6c81a69d8b5cd1e461e02caa44db953d",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-11-30T16:10:39.954741+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 8,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-11-30T16:10:39.954759+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/ricette/178/17844/foto_hd/hd650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-11-30T16:10:59.866035+00:00"
+    }
+  },
+  {
+    "id": 79535006386394,
+    "name": "Pesche ripiene in friggitrice ad aria",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Da classificare",
+    "time": 23,
+    "ingredients_display": [
+      "Pesche noci 2",
+      "Scorza di limone q.b.",
+      "Menta q.b.",
+      "Farina integrale 10 g",
+      "Zucchero di canna 10 g",
+      "Burro (freddissimo) 10 g",
+      "Mandorle pelate 10 g",
+      "Ricotta vaccina 125 g",
+      "Zucchero a velo 25 g",
+      "Scorza di limone q.b.",
+      "Menta q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pesche-ripiene-in-friggitrice-ad-aria.html",
+    "image_url": "https://www.giallozafferano.it/images/266-26664/Pesche-ripiene-in-friggitrice-ad-aria_650x433_wm.jpg",
+    "servings": 4,
+    "kcal": 159.3,
+    "protein": null,
+    "carbs": 22.6,
+    "fats": 6.8,
+    "cost": null,
+    "ingredients": [
+      [
+        "Pesche noci",
+        2,
+        "pezzi"
+      ],
+      [
+        "Scorza di limone",
+        null,
+        "q.b."
+      ],
+      [
+        "Menta",
+        null,
+        "q.b."
+      ],
+      [
+        "Farina integrale",
+        10,
+        "g"
+      ],
+      [
+        "Zucchero di canna",
+        10,
+        "g"
+      ],
+      [
+        "Burro (freddissimo)",
+        10,
+        "g"
+      ],
+      [
+        "Mandorle pelate",
+        10,
+        "g"
+      ],
+      [
+        "Ricotta vaccina",
+        125,
+        "g"
+      ],
+      [
+        "Zucchero a velo",
+        25,
+        "g"
+      ],
+      [
+        "Scorza di limone",
+        null,
+        "q.b."
+      ],
+      [
+        "Menta",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare le pesche ripiene in friggitrice ad aria, iniziate tagliando le pesche a metà per rimuovere il nocciolo, poi scavatele leggermente con l'aiuto di un cucchiaino. Quindi ponetele in friggitrice ad aria, impostate la temperatura di 200° e cuocete per 8 minuti.",
+      "Intanto preparate il crumble: tritate finemente le mandorle pelate. In una ciotolina versate la farina integrale, lo zucchero di canna, il burro freddissimo di frigo tagliato a dadini.",
+      "Con la punta delle dita lavorate gli ingredienti e, quando saranno omogenei, inserite anche le mandorle tritate. Lavorate ancora velocemente con la punta delle dita per non scaldare troppo il burro, quindi il crumble sarà pronto.",
+      "Farcite le pesche, poi cuocete in friggitrice ad aria a 200° per altri 5 minuti (noi abbiamo utilizzato una friggitrice con una capacità di 6 litri). Quando saranno pronte, tiratele fuori dalla friggitrice ad aria e lasciate intiepidire. Preparate la crema di ricotta aggiungendo alla ricotta vaccina lo zucchero a velo.",
+      "Spezzettate a mano qualche fogliolina di menta e grattugiate la scorza di limone. Mescolate il tutto brevemente per ottenere una crema omogenea.",
+      "Aiutandovi con 2 cucchiaini, date la forma di una quenelle alla crema per distribuirne un po' su ciascuna pesca ripiena. Grattugiate ancora della scorza di limone a piacere e decorate con foglioline di menta. Le pesche ripiene in friggitrice ad aria sono pronte per essere gustate!"
+    ],
+    "steps_raw": [
+      "Per preparare le pesche ripiene in friggitrice ad aria, iniziate tagliando le pesche a metà 1 per rimuovere il nocciolo 2 , poi scavatele leggermente con l'aiuto di un cucchiaino. Quindi ponetele in friggitrice ad aria 3 , impostate la temperatura di 200° e cuocete per 8 minuti.",
+      "Intanto preparate il crumble: tritate finemente le mandorle pelate 4 . In una ciotolina versate la farina integrale, lo zucchero di canna 5 , il burro freddissimo di frigo tagliato a dadini 6 .",
+      "Con la punta delle dita lavorate gli ingredienti 7 e, quando saranno omogenei, inserite anche le mandorle tritate 8 . Lavorate ancora velocemente con la punta delle dita per non scaldare troppo il burro, quindi il crumble sarà pronto 9 .",
+      "Farcite le pesche 10 , poi cuocete in friggitrice ad aria a 200° per altri 5 minuti (noi abbiamo utilizzato una friggitrice con una capacità di 6 litri). Quando saranno pronte, tiratele fuori dalla friggitrice ad aria e lasciate intiepidire 11 . Preparate la crema di ricotta aggiungendo alla ricotta vaccina lo zucchero a velo 12 .",
+      "Spezzettate a mano qualche fogliolina di menta 13 e grattugiate la scorza di limone 14 . Mescolate il tutto brevemente per ottenere una crema omogenea 15 .",
+      "Aiutandovi con 2 cucchiaini, date la forma di una quenelle alla crema per distribuirne un po' su ciascuna pesca ripiena 16 . Grattugiate ancora della scorza di limone a piacere 17 e decorate con foglioline di menta 18 . Le pesche ripiene in friggitrice ad aria sono pronte per essere gustate!"
+    ],
+    "needs_review": true,
+    "source_category": "Dolci",
+    "source_cost": "Medio",
+    "imported_at": "2026-11-30T16:10:19.435137+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Dolce o colazione",
+      "esito": "escluso",
+      "criterio": "categoria fonte: Dolci",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": false,
+      "reasons": [
+        "non_candidato"
+      ],
+      "type": "Dolce o colazione",
+      "tools": [
+        "Friggitrice ad aria"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "esclusa_dal_piano": {
+      "tipo": "Dolce o colazione",
+      "motivo": "categoria fonte: Dolci"
+    }
+  },
+  {
+    "id": 47580416657762,
+    "name": "Pasta carciofi e salsiccia",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 40,
+    "ingredients_display": [
+      "Tortiglioni Integrali 320 g",
+      "Carciofi da pulire 4",
+      "Salsiccia 450 g",
+      "Vino bianco 20 g",
+      "Prezzemolo q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-carciofi-e-salsiccia.html",
+    "image_url": "https://www.giallozafferano.it/images/169-16923/Pasta-carciofi-e-salsiccia_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 647.8,
+    "protein": null,
+    "carbs": 66.1,
+    "fats": 29.2,
+    "cost": null,
+    "ingredients": [
+      [
+        "Tortiglioni Integrali",
+        320,
+        "g"
+      ],
+      [
+        "Carciofi da pulire",
+        4,
+        "pezzi"
+      ],
+      [
+        "Salsiccia",
+        450,
+        "g"
+      ],
+      [
+        "Vino bianco",
+        20,
+        "g"
+      ],
+      [
+        "Prezzemolo",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta carciofi e salsiccia, per prima cosa occupatevi della pulizia dei carciofi (ricordatevi di indossare dei guanti o di sfregare le mani con del limone, per evitare che si anneriscano al contatto con i carciofi): rimuovete le foglie più dure del carciofo, partendo dall’esterno fino ad arrivare al cuore più tenero. Eliminate anche la parte finale del gambo e pelate lo strato fibroso esterno con uno spelucchino. Ora eliminate la punta, ovvero la parte con le spine. Otterrete circa 350 g di carciofi puliti.",
+      "Tagliate il cuore del carciofo così ottenuto a metà; a questo punto potete raschiare via la barba interna del carciofo con un coltellino e tagliare la parte rimanente a fettine molto sottili. Trasferite i carciofi puliti e tagliati in una ciotola piena di acqua acidulata (ovvero mescolata con del succo di limone) per evitare che si anneriscano al contatto con l’aria.",
+      "Mettete sul fuoco una pentola colma di acqua salata che vi servirà per cuocere la pasta, nel frattempo passate alla preparazione della salsiccia: incidete il budello con un coltellino e tiratelo delicatamente con le mani per rimuoverlo, poi sgranate la salsiccia usando una spatola o un tarocco. Versate la salsiccia in una padella ben calda, senza bisogno di aggiungere olio, e fatela rosolare a fuoco medio-alto per 7-8 minuti, mescolando spesso.",
+      "Quando la carne sarà ben rosolata e avrà preso un colore uniforme, versate il vino bianco e fatelo evaporare, poi scolate i carciofi e aggiungeteli nella padella insieme alla salsiccia; aggiustate di sale e di pepe e cuocete per una decina di minuti sempre a fuoco medio-alto, fino a che non si saranno ammorbiditi.",
+      "Mentre i carciofi cuociono, lessate la pasta e tritate il prezzemolo. Quando la pasta è al dente, scolatela con una schiumarola e aggiungetela direttamente nella padella con il condimento e saltate il tutto per un minuto. A questo punto spegnete il fuoco e spolverizzate con il prezzemolo tritato, mescolate bene e impiattate: la vostra pasta carciofi e salsiccia è pronta per essere servita ben calda!"
+    ],
+    "steps_raw": [
+      "Per preparare la pasta carciofi e salsiccia, per prima cosa occupatevi della pulizia dei carciofi (ricordatevi di indossare dei guanti o di sfregare le mani con del limone, per evitare che si anneriscano al contatto con i carciofi): rimuovete le foglie più dure del carciofo, partendo dall’esterno fino ad arrivare al cuore più tenero 1 . Eliminate anche la parte finale del gambo e pelate lo strato fibroso esterno con uno spelucchino 2 . Ora eliminate la punta, ovvero la parte con le spine 3 . Otterrete circa 350 g di carciofi puliti.",
+      "Tagliate il cuore del carciofo così ottenuto a metà 4 ; a questo punto potete raschiare via la barba interna del carciofo con un coltellino 5 e tagliare la parte rimanente a fettine molto sottili 6 . Trasferite i carciofi puliti e tagliati in una ciotola piena di acqua acidulata (ovvero mescolata con del succo di limone) per evitare che si anneriscano al contatto con l’aria.",
+      "Mettete sul fuoco una pentola colma di acqua salata che vi servirà per cuocere la pasta, nel frattempo passate alla preparazione della salsiccia: incidete il budello con un coltellino e tiratelo delicatamente con le mani per rimuoverlo 7 , poi sgranate la salsiccia usando una spatola o un tarocco 8 . Versate la salsiccia in una padella ben calda, senza bisogno di aggiungere olio, e fatela rosolare a fuoco medio-alto per 7-8 minuti, mescolando spesso 9 .",
+      "Quando la carne sarà ben rosolata e avrà preso un colore uniforme, versate il vino bianco 10 e fatelo evaporare, poi scolate i carciofi e aggiungeteli nella padella insieme alla salsiccia 11 ; aggiustate di sale e di pepe 12 e cuocete per una decina di minuti sempre a fuoco medio-alto, fino a che non si saranno ammorbiditi.",
+      "Mentre i carciofi cuociono, lessate la pasta e tritate il prezzemolo. Quando la pasta è al dente, scolatela con una schiumarola e aggiungetela direttamente nella padella con il condimento 13 e saltate il tutto per un minuto. A questo punto spegnete il fuoco e spolverizzate con il prezzemolo tritato 14 , mescolate bene e impiattate: la vostra pasta carciofi e salsiccia è pronta per essere servita ben calda 15 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-11-30T16:10:22.202088+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/169/16923/16923_pasta_carciofi_e_salsiccia_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/169/16923/16923_pasta_carciofi_e_salsiccia_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/169/16923/16923_pasta_carciofi_e_salsiccia_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/169/16923/16923_pasta_carciofi_e_salsiccia_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/169/16923/16923_no_pack_strip_13-15.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta carciofi e salsiccia, per prima cosa occupatevi della pulizia dei carciofi (ricordatevi di indossare dei guanti o di sfregare le mani con del limone, per evitare che si anneriscano al contatto con i carciofi): rimuovete le foglie più dure del carciofo, partendo dall’esterno fino ad arrivare al cuore più tenero. Eliminate anche la parte finale del gambo e pelate lo strato fibroso esterno con uno spelucchino. Ora eliminate la punta, ovvero la parte con le spine. Otterrete circa 350 g di carciofi puliti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/169/16923/16923_pasta_carciofi_e_salsiccia_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Tagliate il cuore del carciofo così ottenuto a metà; a questo punto potete raschiare via la barba interna del carciofo con un coltellino e tagliare la parte rimanente a fettine molto sottili. Trasferite i carciofi puliti e tagliati in una ciotola piena di acqua acidulata (ovvero mescolata con del succo di limone) per evitare che si anneriscano al contatto con l’aria.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/169/16923/16923_pasta_carciofi_e_salsiccia_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mettete sul fuoco una pentola colma di acqua salata che vi servirà per cuocere la pasta, nel frattempo passate alla preparazione della salsiccia: incidete il budello con un coltellino e tiratelo delicatamente con le mani per rimuoverlo, poi sgranate la salsiccia usando una spatola o un tarocco. Versate la salsiccia in una padella ben calda, senza bisogno di aggiungere olio, e fatela rosolare a fuoco medio-alto per 7-8 minuti, mescolando spesso.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/169/16923/16923_pasta_carciofi_e_salsiccia_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Quando la carne sarà ben rosolata e avrà preso un colore uniforme, versate il vino bianco e fatelo evaporare, poi scolate i carciofi e aggiungeteli nella padella insieme alla salsiccia; aggiustate di sale e di pepe e cuocete per una decina di minuti sempre a fuoco medio-alto, fino a che non si saranno ammorbiditi.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/169/16923/16923_pasta_carciofi_e_salsiccia_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mentre i carciofi cuociono, lessate la pasta e tritate il prezzemolo. Quando la pasta è al dente, scolatela con una schiumarola e aggiungetela direttamente nella padella con il condimento e saltate il tutto per un minuto. A questo punto spegnete il fuoco e spolverizzate con il prezzemolo tritato, mescolate bene e impiattate: la vostra pasta carciofi e salsiccia è pronta per essere servita ben calda!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/169/16923/16923_no_pack_strip_13-15.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-carciofi-e-salsiccia.html",
+      "source_hash": "0bb6538a8336362d41c2ffb570f11dd35ae64b975280c7c124430e3beddc17a0",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-11-30T16:10:29.031358+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 5,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-11-30T16:10:29.031375+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/169-16923/Pasta-carciofi-e-salsiccia_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-11-30T16:10:59.866035+00:00"
+    }
+  },
+  {
+    "id": 3820223642504,
+    "name": "Vellutata di asparagi e gamberi",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 45,
+    "ingredients_display": [
+      "Asparagi 500 g",
+      "Patate 200 g",
+      "Acqua 500 g",
+      "Panna acida 2 cucchiai",
+      "Gamberoni 8",
+      "Pancetta arrotolata 4 fette",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Maggiorana q.b.",
+      "Semi di sesamo q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Vellutata-di-asparagi-e-gamberi.html",
+    "image_url": "https://www.giallozafferano.it/images/234-23436/Vellutata-di-asparagi-e-gamberi_780x520_wm.jpg",
+    "servings": 2,
+    "kcal": 524.2,
+    "protein": null,
+    "carbs": 30.9,
+    "fats": 37.4,
+    "cost": null,
+    "ingredients": [
+      [
+        "Asparagi",
+        500,
+        "g"
+      ],
+      [
+        "Patate",
+        200,
+        "g"
+      ],
+      [
+        "Acqua",
+        500,
+        "g"
+      ],
+      [
+        "Panna acida",
+        2,
+        "cucchiai"
+      ],
+      [
+        "Gamberoni",
+        8,
+        "pezzi"
+      ],
+      [
+        "Pancetta arrotolata",
+        4,
+        "fette"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Maggiorana",
+        null,
+        "q.b."
+      ],
+      [
+        "Semi di sesamo",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la vellutata di asparagi e gamberi lavate bene gli asparagi e con un coltello eliminate la parte inferiore, quella più chiara. Poi utilizzando un pela patate eliminate anche la parte esterna alla base del gambo. Tagliate gli asparagi a rondelle di 2 cm e tenete da parte le punte intere. Trasferite gli scarti degli asparagi in una pentola, aggiungete 500 g di acqua, scaldate il tutto e lasciate bollire per una decina di minuti, aggiungendo un pizzico di sale.",
+      "Sbucciate la patata e tagliatela a tocchetti, grandi un paio di cm. In un tegame aggiungete le rondelle di asparagi (ma non le punte) e le patate.",
+      "Unite un giro d’olio, un pizzico di sale e lasciate rosolare un paio di minuti. Aggiungete poi il brodo fatto con la base degli asparagi, filtrandolo,. Coprite con un coperchio e lasciate cuocere per 20 minuti a fiamma moderata.",
+      "In una padella antiaderente versate un giro d’olio, aggiungete gli asparagi, un pizzico di sale e qualche fogliolina di maggiorana. Unite 2-3 cucchiai di acqua, coprite con un coperchio e cuocete per 3 minuti. Dovranno restare croccanti.",
+      "Pulite i gamberi togliendo il carapace e il filamento nero. Avvolgete mezza fetta di pancetta su ogni gambero e preparate così anche gli altri.",
+      "Cuocete i gamberi in padella, girandoli su tutti i lati per un totale di 3 minuti, sino a che non saranno croccanti. Versate poi in un mixer asparagi e patate, aggiungete la panna acida e frullate il tutto, fino ad ottenere una crema. Se dovesse essere troppo densa aggiungete 1-2 cucchiai di acqua tiepida. Trasferite la vellutata nei piatti, decorate con le punte di asparagi e i gamberoni. Aggiungete una spolverata di pepe, un filo d'olio a crudo e i semi di sesamo."
+    ],
+    "steps_raw": [
+      "Per preparare la vellutata di asparagi e gamberi lavate bene gli asparagi e con un coltello eliminate la parte inferiore, quella più chiara. Poi utilizzando un pela patate eliminate anche la parte esterna alla base del gambo 1 . Tagliate gli asparagi a rondelle di 2 cm e tenete da parte le punte intere 2 . Trasferite gli scarti degli asparagi in una pentola 3 , aggiungete 500 g di acqua, scaldate il tutto e lasciate bollire per una decina di minuti, aggiungendo un pizzico di sale.",
+      "Sbucciate la patata 4 e tagliatela a tocchetti, grandi un paio di cm 5 . In un tegame aggiungete le rondelle di asparagi (ma non le punte) e le patate 6 .",
+      "Unite un giro d’olio 7 , un pizzico di sale e lasciate rosolare un paio di minuti. Aggiungete poi il brodo fatto con la base degli asparagi, filtrandolo, 8 . Coprite con un coperchio 9 e lasciate cuocere per 20 minuti a fiamma moderata.",
+      "In una padella antiaderente versate un giro d’olio, aggiungete gli asparagi, un pizzico di sale e qualche fogliolina di maggiorana 10 . Unite 2-3 cucchiai di acqua 11 , coprite con un coperchio 12 e cuocete per 3 minuti. Dovranno restare croccanti.",
+      "Pulite i gamberi togliendo il carapace 13 e il filamento nero 14 . Avvolgete mezza fetta di pancetta su ogni gambero 15 e preparate così anche gli altri.",
+      "Cuocete i gamberi in padella 16 , girandoli su tutti i lati per un totale di 3 minuti, sino a che non saranno croccanti. Versate poi in un mixer asparagi e patate, aggiungete la panna acida 17 e frullate il tutto, fino ad ottenere una crema. Se dovesse essere troppo densa aggiungete 1-2 cucchiai di acqua tiepida. Trasferite la vellutata nei piatti, decorate con le punte di asparagi e i gamberoni 18 . Aggiungete una spolverata di pepe, un filo d'olio a crudo e i semi di sesamo."
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Elevato",
+    "imported_at": "2026-11-30T16:10:24.896320+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_18.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la vellutata di asparagi e gamberi lavate bene gli asparagi e con un coltello eliminate la parte inferiore, quella più chiara. Poi utilizzando un pela patate eliminate anche la parte esterna alla base del gambo. Tagliate gli asparagi a rondelle di 2 cm e tenete da parte le punte intere. Trasferite gli scarti degli asparagi in una pentola, aggiungete 500 g di acqua, scaldate il tutto e lasciate bollire per una decina di minuti, aggiungendo un pizzico di sale.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Sbucciate la patata e tagliatela a tocchetti, grandi un paio di cm. In un tegame aggiungete le rondelle di asparagi (ma non le punte) e le patate.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Unite un giro d’olio, un pizzico di sale e lasciate rosolare un paio di minuti. Aggiungete poi il brodo fatto con la base degli asparagi, filtrandolo,. Coprite con un coperchio e lasciate cuocere per 20 minuti a fiamma moderata.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "In una padella antiaderente versate un giro d’olio, aggiungete gli asparagi, un pizzico di sale e qualche fogliolina di maggiorana. Unite 2-3 cucchiai di acqua, coprite con un coperchio e cuocete per 3 minuti. Dovranno restare croccanti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Pulite i gamberi togliendo il carapace e il filamento nero. Avvolgete mezza fetta di pancetta su ogni gambero e preparate così anche gli altri.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Cuocete i gamberi in padella, girandoli su tutti i lati per un totale di 3 minuti, sino a che non saranno croccanti. Versate poi in un mixer asparagi e patate, aggiungete la panna acida e frullate il tutto, fino ad ottenere una crema. Se dovesse essere troppo densa aggiungete 1-2 cucchiai di acqua tiepida. Trasferite la vellutata nei piatti, decorate con le punte di asparagi e i gamberoni. Aggiungete una spolverata di pepe, un filo d'olio a crudo e i semi di sesamo.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/234/23436/vellutata-di-asparagi-e-gamberi_18.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Vellutata-di-asparagi-e-gamberi.html",
+      "source_hash": "8fcc98b911cf6308a396dc9a9824c2f951061fa921dbd11e4451f6365d5e025d",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-11-30T16:10:37.243572+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 6,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-11-30T16:10:37.243592+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/234-23436/Vellutata-di-asparagi-e-gamberi_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-11-30T16:10:59.866035+00:00"
+    }
+  },
+  {
+    "id": 262437170202153,
+    "name": "Pesche ripiene di robiola con salsa di ciliegie piccante",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Da classificare",
+    "time": 35,
+    "ingredients_display": [
+      "Pesche noci 2",
+      "Robiola (fredda di frigo) 220 g",
+      "Granella di pistacchi 10 g",
+      "Olio extravergine d'oliva 5 g",
+      "Sale fino 1 pizzico",
+      "Ciliegie 150 g",
+      "Succo di limone 15 g",
+      "Zucchero 25 g",
+      "Peperoncino fresco 1",
+      "Ciliegie 4"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pesche-ripiene-di-robiola-con-salsa-di-ciliegie-piccante.html",
+    "image_url": "https://www.giallozafferano.it/images/157-15746/Pesche-ripiene-di-robiola-con-salsa-di-ciliegie-piccante_650x433_wm.jpg",
+    "servings": 4,
+    "kcal": 298.3,
+    "protein": null,
+    "carbs": 23.3,
+    "fats": 18.0,
+    "cost": null,
+    "ingredients": [
+      [
+        "Pesche noci",
+        2,
+        "pezzi"
+      ],
+      [
+        "Robiola (fredda di frigo)",
+        220,
+        "g"
+      ],
+      [
+        "Granella di pistacchi",
+        10,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        5,
+        "g"
+      ],
+      [
+        "Sale fino",
+        1,
+        "pizzichi"
+      ],
+      [
+        "Ciliegie",
+        150,
+        "g"
+      ],
+      [
+        "Succo di limone",
+        15,
+        "g"
+      ],
+      [
+        "Zucchero",
+        25,
+        "g"
+      ],
+      [
+        "Peperoncino fresco",
+        1,
+        "pezzi"
+      ],
+      [
+        "Ciliegie",
+        4,
+        "pezzi"
+      ]
+    ],
+    "steps": [
+      "Per preparare le pesche ripiene di robiola con salsa di ciliegie piccanti, cominciate preparando la salsa. Lavate le ciliegie, privatele del nocciolo e del picciolo, e tagliatele a metà. Tagliate a tocchetti anche il peperoncino fresco e ponetelo con tutti i suoi semi in un pentolino, insieme alle ciliegie.",
+      "Aggiungete anche lo zucchero, quindi spremete il limone e unite il succo nel pentolino.",
+      "Mescolate, e fate sobbollire a fuoco dolce la salsa per circa 10 minuti. Frullate la salsa con il frullatore a immersione, filtratela attraverso un colino",
+      "e ponetela in frigo a raffreddare per almeno un paio d’ore. Potete avvantaggiarvi preparando la salsa anche qualche giorno prima, conservandola in frigo in un contenitore ermetico. Passate quindi alle pesche: tagliatele a metà lungo la costola e privatele del nocciolo.",
+      "In una ciotolina unite l’olio e il sale, intingetevi un pennello da cucina e spennellate l’emulsione sulla parte tagliata delle pesche. Scaldate una piastra, e quando è ben calda grigliatevi le pesche dal lato tagliato, per 3-4 minuti.",
+      "Quando le pesche sono pronte, tenetele da parte. In una ciotolina ponete la robiola ben fredda di frigo e schiacciatela un po’ con un cucchiaio per renderla cremosa. Con uno spallinatore da gelato raccogliete quindi una pallina di robiola e riempiteci una mezza pesca, che avrete posto nel piattino da dessert.",
+      "Prendete la salsa di ciliegie, ponetela in un biberon da cucina per facilitare l’operazione e irroratene circa un quarto nel piatto. Cospargete infine con un quarto della granella di pistacchi e completate il piatto con una ciliegia intera. Procedete nello stesso modo con le altre porzioni: le vostre pesche ripiene sono pronte da gustare!"
+    ],
+    "steps_raw": [
+      "Per preparare le pesche ripiene di robiola con salsa di ciliegie piccanti, cominciate preparando la salsa. Lavate le ciliegie, privatele del nocciolo e del picciolo, e tagliatele a metà 1 . Tagliate a tocchetti anche il peperoncino fresco 2 e ponetelo con tutti i suoi semi in un pentolino, insieme alle ciliegie 3 .",
+      "Aggiungete anche lo zucchero 4 , quindi spremete il limone 5 e unite il succo nel pentolino 6 .",
+      "Mescolate, e fate sobbollire a fuoco dolce la salsa per circa 10 minuti 7 . Frullate la salsa con il frullatore a immersione 8 , filtratela attraverso un colino 9",
+      "e ponetela in frigo a raffreddare per almeno un paio d’ore 10 . Potete avvantaggiarvi preparando la salsa anche qualche giorno prima, conservandola in frigo in un contenitore ermetico. Passate quindi alle pesche: tagliatele a metà lungo la costola 11 e privatele del nocciolo 12 .",
+      "In una ciotolina unite l’olio e il sale 13 , intingetevi un pennello da cucina e spennellate l’emulsione sulla parte tagliata delle pesche 14 . Scaldate una piastra, e quando è ben calda grigliatevi le pesche dal lato tagliato 15 , per 3-4 minuti.",
+      "Quando le pesche sono pronte, tenetele da parte 16 . In una ciotolina ponete la robiola ben fredda di frigo e schiacciatela un po’ con un cucchiaio per renderla cremosa. Con uno spallinatore da gelato raccogliete quindi una pallina di robiola 17 e riempiteci una mezza pesca, che avrete posto nel piattino da dessert 18 .",
+      "Prendete la salsa di ciliegie, ponetela in un biberon da cucina per facilitare l’operazione e irroratene circa un quarto nel piatto 19 . Cospargete infine con un quarto della granella di pistacchi 20 e completate il piatto con una ciliegia intera 21 . Procedete nello stesso modo con le altre porzioni: le vostre pesche ripiene sono pronte da gustare!"
+    ],
+    "needs_review": true,
+    "source_category": "Dolci",
+    "source_cost": "Basso",
+    "imported_at": "2026-11-30T16:10:27.602795+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Dolce o colazione",
+      "esito": "escluso",
+      "criterio": "categoria fonte: Dolci",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": false,
+      "reasons": [
+        "non_candidato"
+      ],
+      "type": "Dolce o colazione",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "esclusa_dal_piano": {
+      "tipo": "Dolce o colazione",
+      "motivo": "categoria fonte: Dolci"
+    }
   }
 ]

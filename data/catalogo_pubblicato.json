@@ -63599,5 +63599,1855 @@
     "source_cook_minutes": 30,
     "source_sync_version": 1,
     "source_synced_at": "2026-11-30T22:42:33.995510+00:00"
+  },
+  {
+    "id": 277413889664818,
+    "name": "Pasta caprese",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 35,
+    "ingredients_display": [
+      "Mini Fusilli 280 g",
+      "Pomodorini datterini 200 g",
+      "Mozzarelline ciliegine 400 g",
+      "Basilico q.b.",
+      "Zucchero 10 g",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino q.b.",
+      "Timo q.b.",
+      "Basilico 10 g",
+      "Olio extravergine d'oliva 50 g"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-caprese.html",
+    "image_url": "https://www.giallozafferano.it/images/177-17762/Pasta-caprese_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 719.4,
+    "protein": null,
+    "carbs": 59.8,
+    "fats": 39.0,
+    "cost": null,
+    "ingredients": [
+      [
+        "Mini Fusilli",
+        280,
+        "g"
+      ],
+      [
+        "Pomodorini datterini",
+        200,
+        "g"
+      ],
+      [
+        "Mozzarelline ciliegine",
+        400,
+        "g"
+      ],
+      [
+        "Basilico",
+        null,
+        "q.b."
+      ],
+      [
+        "Zucchero",
+        10,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Timo",
+        null,
+        "q.b."
+      ],
+      [
+        "Basilico",
+        10,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        50,
+        "g"
+      ]
+    ],
+    "steps": [
+      "Per realizzare la pasta caprese per prima cosa lavate i pomodorini, quindi tagliateli a metà e adagiateli su una teglia rivestita con carta da forno, conditeli con olio di oliva, zucchero, sale",
+      "e foglioline di timo fresco. Cuocete i pomodorini in forno statico preriscaldato a 220° per circa 15 minuti. Intanto ponete sul fuoco una pentola colma di acqua salata che servirà per la cottura della pasta e portatela al bollore. Tagliate a metà le mozzarelle; quindi realizzate la salsa al basilico: versate nel bicchiere di un mixer le foglioline di basilico pulite in precedenza con un panno, versate l’olio",
+      "e miscelate con il frullatore a immersione per ottenere una salsa non troppo densa, trasferite la salsa in una ciotolina e coprite con pellicola per non farla ossidare e riponetela in frigorifero.",
+      "Cuocete la pasta rispettando i tempi di cottura riportati sulla confezione. Nel frattempo i pomodorini saranno pronti, sfornateli e lasciateli intiepidire. Scolate bene la pasta e versatela in una ciotola.",
+      "condite con un filo d'olio di oliva e lasciatela raffreddare, quindi aggiungete le mozzarelline, le foglie di basilico fresco",
+      "e i pomodorini. Insaporite con la salsa al basilico preparata in precedenza, mescolate e servite la vostra pasta caprese!"
+    ],
+    "steps_raw": [
+      "Per realizzare la pasta caprese per prima cosa lavate i pomodorini, quindi tagliateli a metà 1 e adagiateli su una teglia rivestita con carta da forno, conditeli con olio di oliva 2 , zucchero 3 , sale",
+      "e foglioline di timo fresco 4 . Cuocete i pomodorini in forno statico preriscaldato a 220° per circa 15 minuti. Intanto ponete sul fuoco una pentola colma di acqua salata che servirà per la cottura della pasta e portatela al bollore. Tagliate a metà le mozzarelle 5 ; quindi realizzate la salsa al basilico: versate nel bicchiere di un mixer le foglioline di basilico pulite in precedenza con un panno, versate l’olio 6",
+      "e miscelate con il frullatore a immersione 7 per ottenere una salsa non troppo densa, trasferite la salsa in una ciotolina 8 e coprite con pellicola per non farla ossidare e riponetela in frigorifero 9 .",
+      "Cuocete la pasta 10 rispettando i tempi di cottura riportati sulla confezione. Nel frattempo i pomodorini saranno pronti, sfornateli 11 e lasciateli intiepidire. Scolate bene la pasta e versatela in una ciotola 12 .",
+      "condite con un filo d'olio di oliva 13 e lasciatela raffreddare, quindi aggiungete le mozzarelline 14 , le foglie di basilico fresco 15",
+      "e i pomodorini 16 . Insaporite con la salsa al basilico preparata in precedenza 17 , mescolate e servite la vostra pasta caprese 18 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": null,
+    "imported_at": "2026-12-04T05:33:31.492926+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Forno",
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_insalata_di_pasta_caprese_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_insalata_di_pasta_caprese_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_insalata_di_pasta_caprese_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_pasta_caprese_nopack2_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_insalata_di_pasta_caprese_strip_13-15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_insalata_di_pasta_caprese_strip_16-18.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per realizzare la pasta caprese per prima cosa lavate i pomodorini, quindi tagliateli a metà e adagiateli su una teglia rivestita con carta da forno, conditeli con olio di oliva, zucchero, sale",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_insalata_di_pasta_caprese_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e foglioline di timo fresco. Cuocete i pomodorini in forno statico preriscaldato a 220° per circa 15 minuti. Intanto ponete sul fuoco una pentola colma di acqua salata che servirà per la cottura della pasta e portatela al bollore. Tagliate a metà le mozzarelle; quindi realizzate la salsa al basilico: versate nel bicchiere di un mixer le foglioline di basilico pulite in precedenza con un panno, versate l’olio",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_insalata_di_pasta_caprese_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e miscelate con il frullatore a immersione per ottenere una salsa non troppo densa, trasferite la salsa in una ciotolina e coprite con pellicola per non farla ossidare e riponetela in frigorifero.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_insalata_di_pasta_caprese_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Cuocete la pasta rispettando i tempi di cottura riportati sulla confezione. Nel frattempo i pomodorini saranno pronti, sfornateli e lasciateli intiepidire. Scolate bene la pasta e versatela in una ciotola.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_pasta_caprese_nopack2_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "condite con un filo d'olio di oliva e lasciatela raffreddare, quindi aggiungete le mozzarelline, le foglie di basilico fresco",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_insalata_di_pasta_caprese_strip_13-15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e i pomodorini. Insaporite con la salsa al basilico preparata in precedenza, mescolate e servite la vostra pasta caprese!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/177/17762/17762_insalata_di_pasta_caprese_strip_16-18.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-caprese.html",
+      "source_hash": "0dc0a461e48432019ddba5d01ffc0e9343ec29b434d8c9e666ed57867dd5d7e9",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-04T05:34:09.803664+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 6,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-04T05:34:09.803683+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/ricette/177/17762/foto_hd/hd650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-04T05:34:35.119452+00:00"
+    },
+    "source_cook_minutes": 25,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:59.635709+00:00"
+  },
+  {
+    "id": 241253323017378,
+    "name": "Bouillabaisse con focaccia genovese",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 240,
+    "ingredients_display": [
+      "Scorfano (da pulire) 600 g",
+      "Branzino (spigola) (da pulire) 500 g",
+      "Cozze (da pulire) 400 g",
+      "Vongole (da pulire) 400 g",
+      "Triglie (da pulire) 2",
+      "Calamari piccoli (da pulire) 200 g",
+      "Gamberi rossi (da pulire) 150 g",
+      "Capesante 4",
+      "Patate 300 g",
+      "Cipolle 150 g",
+      "Sedano 100 g",
+      "Carote 100 g",
+      "Pomodorini datterini 100 g",
+      "Scalogno 50 g",
+      "Aglio 1 spicchio",
+      "Concentrato di pomodoro 15 g",
+      "Acqua 1 l",
+      "Vino bianco 150 g",
+      "Maggiorana 5 g",
+      "Basilico q.b.",
+      "Timo limonato 5 g",
+      "Zafferano in pistilli 1 g",
+      "Anice stellato 1",
+      "Olio extravergine d'oliva q.b.",
+      "Farina 00 (W280) 300 g",
+      "Acqua 200 g",
+      "Lievito di birra fresco 10 g",
+      "Malto d'orzo 6 g",
+      "Olio extravergine d'oliva 20 g",
+      "Sale fino 5 g",
+      "Acqua 100 g",
+      "Olio extravergine d'oliva 60 g",
+      "Sale fino 6 g",
+      "Farina di pistacchi 50 g",
+      "Finocchietto selvatico 5 g",
+      "Basilico q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Bouillabaisse-con-focaccia-genovese.html",
+    "image_url": "https://www.giallozafferano.it/images/332-33229/Bouillabaisse-con-focaccia-genovese_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": null,
+    "protein": null,
+    "carbs": null,
+    "fats": null,
+    "cost": null,
+    "ingredients": [
+      [
+        "Scorfano (da pulire)",
+        600,
+        "g"
+      ],
+      [
+        "Branzino (spigola) (da pulire)",
+        500,
+        "g"
+      ],
+      [
+        "Cozze (da pulire)",
+        400,
+        "g"
+      ],
+      [
+        "Vongole (da pulire)",
+        400,
+        "g"
+      ],
+      [
+        "Triglie (da pulire)",
+        2,
+        "pezzi"
+      ],
+      [
+        "Calamari piccoli (da pulire)",
+        200,
+        "g"
+      ],
+      [
+        "Gamberi rossi (da pulire)",
+        150,
+        "g"
+      ],
+      [
+        "Capesante",
+        4,
+        "pezzi"
+      ],
+      [
+        "Patate",
+        300,
+        "g"
+      ],
+      [
+        "Cipolle",
+        150,
+        "g"
+      ],
+      [
+        "Sedano",
+        100,
+        "g"
+      ],
+      [
+        "Carote",
+        100,
+        "g"
+      ],
+      [
+        "Pomodorini datterini",
+        100,
+        "g"
+      ],
+      [
+        "Scalogno",
+        50,
+        "g"
+      ],
+      [
+        "Aglio",
+        1,
+        "spicchio"
+      ],
+      [
+        "Concentrato di pomodoro",
+        15,
+        "g"
+      ],
+      [
+        "Acqua",
+        1,
+        "l"
+      ],
+      [
+        "Vino bianco",
+        150,
+        "g"
+      ],
+      [
+        "Maggiorana",
+        5,
+        "g"
+      ],
+      [
+        "Basilico",
+        null,
+        "q.b."
+      ],
+      [
+        "Timo limonato",
+        5,
+        "g"
+      ],
+      [
+        "Zafferano in pistilli",
+        1,
+        "g"
+      ],
+      [
+        "Anice stellato",
+        1,
+        "pezzi"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Farina 00 (W280)",
+        300,
+        "g"
+      ],
+      [
+        "Acqua",
+        200,
+        "g"
+      ],
+      [
+        "Lievito di birra fresco",
+        10,
+        "g"
+      ],
+      [
+        "Malto d'orzo",
+        6,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        20,
+        "g"
+      ],
+      [
+        "Sale fino",
+        5,
+        "g"
+      ],
+      [
+        "Acqua",
+        100,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        60,
+        "g"
+      ],
+      [
+        "Sale fino",
+        6,
+        "g"
+      ],
+      [
+        "Farina di pistacchi",
+        50,
+        "g"
+      ],
+      [
+        "Finocchietto selvatico",
+        5,
+        "g"
+      ],
+      [
+        "Basilico",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Iniziate dalla preparazione della focaccia genovese: in una ciotola versate la farina, il malto e metà della dose di acqua. Iniziate a impastare con la forchetta; una volta assorbito il liquido, aggiungete ancora poca acqua e il lievito sbriciolato.",
+      "Continuate a mescolare, versando a poco a poco la restante acqua. Unite ora il sale e metà dell'olio, poi iniziate a impastare a mano.",
+      "Una volta assorbito l'olio, trasferite l'impasto sulla spianatoia, date delle pieghe tirando l'impasto e ripiegandolo su se stesso, e man mano aggiungete la restante parte di olio. Quando avrete ottenuto un panetto liscio e omogeneo, copritelo con la ciotola e lasciate riposare per 15 minuti a temperatura ambiente.",
+      "Trascorso il tempo di riposo, oliate una teglia da forno e adagiate qui il panetto, poi ungete anche la superficie dell'impasto. Coprite con pellicola e lasciate lievitare per 50 minuti a temperatura ambiente. Trascorso questo tempo, stendete con le mani l'impasto all'interno della teglia.",
+      "Dovrete ricoprire tutta la superficie; se l'impasto risulta troppo elastico, copritelo ancora con pellicola e fatelo riposare per altri 15 minuti. Una volta stesa, la focaccia dovrà lievitare per 2 ore nel forno spento con la luce accesa. Intanto preparate la salamoia: in una ciotola versate l'acqua, l'olio e il sale.",
+      "Emulsionate con la frusta. Trascorse le 2 ore della lievitazione, distribuite sopra la focaccia gran parte della salamoia, avendo cura di tenerne da parte qualche cucchiaiata da stendere dopo la cottura. Pressate l'impasto con i polpastrelli per formare i caratteristici buchi.",
+      "Lasciate lievitare per altri 15 minuti a temperatura ambiente. Cuocete in forno statico preriscaldato a 240° per 18-20 minuti. Una volta cotta, sfornate e spennellate la superficie con la salamoia tenuta da parte. Infine tagliate la focaccia genovese a strisce e tenetela da parte.",
+      "Per preparare la bouillabaisse iniziate dalla pulizia del pesce, avendo cura di conservare tutti gli scarti. Pulite il branzino: eliminate la testa, incidete il dorso ed evisceratelo, quindi ricavate i filetti, togliete le lische e tagliate i filetti a piccoli tranci. Pulite lo scorfano: eliminate le pinne e la testa, sfilettate e tagliate via la pancia.",
+      "Dividete anche i filetti di scorfano in tranci più piccoli. Occupatevi delle triglie: eliminate la testa, incidete il dorso e apritele a libro per ricavare i filetti, poi eliminate la pancia. Anche in questo caso ricavate dei tranci.",
+      "Pulite i gamberi rossi: eliminate il carapace e lasciate la testa e la coda, poi estraete l'intestino e metteteli da parte. Per finire pulite i calamari piccoli eliminando la cartilagine interna e le interiora, quindi riduceteli a listarelle.",
+      "Preparate il fumetto di pesce: in un tegame versate un giro d'olio e l'aglio privato dell'anima, aggiungete tutti gli scarti della pulizia dei pesci e lo scalogno mondato e tagliato a pezzetti.",
+      "Unite anche il resto delle verdure mondate e tagliate a pezzetti: il sedano, le carote e la cipolla.",
+      "Infine aggiungete i pomodorini datterini tagliati a metà e rosolate il tutto per qualche minuto. Sfumate con il vino bianco, lasciate evaporare, poi unite il concentrato di pomodoro.",
+      "Coprite con l'acqua e mescolate per sciogliere il concentrato, poi insaporite con le erbe aromatiche: il basilico, la maggiorana e il timo.",
+      "Coprite con il coperchio e cuocete a fuoco basso per 40 minuti. A fine cottura, filtrate il fumetto e conservatelo.",
+      "Passate alla cottura del pesce: in una padella versate un giro d'olio, adagiate i tranci di scorfano, triglie e branzino e rosolate da entrambi i lati fino a doratura. Toglieteli dalla padella e inserite i gamberi rossi.",
+      "Saltate anche questi fino a doratura e teneteli da parte. Sempre nella stessa padella, scottate i calamari fino a doratura, poi metteteli da parte.",
+      "Adagiate nella stessa padella le capesante e rosolatele fino a doratura. Tenete anche queste da parte. Occupatevi delle cozze: in un tegame scaldate un giro d'olio, quindi versate le cozze pulite.",
+      "Coprite con il coperchio e cuocete a fiamma vivace finché non si saranno aperte. Fate lo stesso per le vongole e cuocete giusto il tempo che si schiudano.",
+      "Filtrate il fondo di cottura di cozze e vongole e conservatelo. Ora pelate le patate e tagliatele a cubetti di 1 cm. Sbollentatele per qualche minuto e mettetele da parte.",
+      "Ora unite al fumetto 300 g dell'acqua di cottura di cozze e vongole, poi riportate sul fuoco e aromatizzate con lo zafferano e l'anice stellato.",
+      "Aggiungete infine le patate e proseguite la cottura per 2-3 minuti. Tutto è pronto per comporre i piatti: sul fondo adagiate tutti i pesci e i crostacei.",
+      "Coprite con il fumetto e completate con foglioline di basilico, finocchietto selvatico e farina di pistacchi. La vostra bouillabaisse con focaccia genovese è pronta per essere servita!"
+    ],
+    "steps_raw": [
+      "Iniziate dalla preparazione della focaccia genovese: in una ciotola versate la farina, il malto 1 e metà della dose di acqua 2 . Iniziate a impastare con la forchetta; una volta assorbito il liquido, aggiungete ancora poca acqua e il lievito sbriciolato 3 .",
+      "Continuate a mescolare, versando a poco a poco la restante acqua. Unite ora il sale 4 e metà dell'olio 5 , poi iniziate a impastare a mano 6 .",
+      "Una volta assorbito l'olio, trasferite l'impasto sulla spianatoia 7 , date delle pieghe tirando l'impasto e ripiegandolo su se stesso, e man mano aggiungete la restante parte di olio. Quando avrete ottenuto un panetto liscio e omogeneo 8 , copritelo con la ciotola e lasciate riposare per 15 minuti a temperatura ambiente 9 .",
+      "Trascorso il tempo di riposo, oliate una teglia da forno e adagiate qui il panetto 10 , poi ungete anche la superficie dell'impasto. Coprite con pellicola 11 e lasciate lievitare per 50 minuti a temperatura ambiente. Trascorso questo tempo, stendete con le mani l'impasto all'interno della teglia 12 .",
+      "Dovrete ricoprire tutta la superficie; se l'impasto risulta troppo elastico, copritelo ancora con pellicola e fatelo riposare per altri 15 minuti. Una volta stesa, la focaccia dovrà lievitare per 2 ore nel forno spento con la luce accesa. Intanto preparate la salamoia: in una ciotola versate l'acqua 14 , l'olio e il sale 15 .",
+      "Emulsionate con la frusta. Trascorse le 2 ore della lievitazione, distribuite sopra la focaccia gran parte della salamoia 17 , avendo cura di tenerne da parte qualche cucchiaiata da stendere dopo la cottura. Pressate l'impasto con i polpastrelli per formare i caratteristici buchi 18 .",
+      "Lasciate lievitare per altri 15 minuti a temperatura ambiente 19 . Cuocete in forno statico preriscaldato a 240° per 18-20 minuti. Una volta cotta, sfornate e spennellate la superficie con la salamoia tenuta da parte 20 . Infine tagliate la focaccia genovese a strisce e tenetela da parte 21 .",
+      "Per preparare la bouillabaisse iniziate dalla pulizia del pesce, avendo cura di conservare tutti gli scarti. Pulite il branzino : eliminate la testa 22 , incidete il dorso ed evisceratelo, quindi ricavate i filetti 23 , togliete le lische e tagliate i filetti a piccoli tranci 23 . Pulite lo scorfano : eliminate le pinne e la testa, sfilettate 24 e tagliate via la pancia.",
+      "Dividete anche i filetti di scorfano in tranci più piccoli 25 . Occupatevi delle triglie: eliminate la testa 26 , incidete il dorso e apritele a libro per ricavare i filetti 27 , poi eliminate la pancia. Anche in questo caso ricavate dei tranci.",
+      "Pulite i gamberi rossi: eliminate il carapace e lasciate la testa e la coda, poi estraete l'intestino e metteteli da parte 28 . Per finire pulite i calamari piccoli eliminando la cartilagine interna e le interiora 29 , quindi riduceteli a listarelle 30 .",
+      "Preparate il fumetto di pesce : in un tegame versate un giro d'olio e l'aglio privato dell'anima 31 , aggiungete tutti gli scarti della pulizia dei pesci 32 e lo scalogno mondato e tagliato a pezzetti 33 .",
+      "Unite anche il resto delle verdure mondate e tagliate a pezzetti: il sedano 34 , le carote 35 e la cipolla 36 .",
+      "Infine aggiungete i pomodorini datterini tagliati a metà 37 e rosolate il tutto per qualche minuto. Sfumate con il vino bianco 38 , lasciate evaporare, poi unite il concentrato di pomodoro 39 .",
+      "Coprite con l'acqua 40 e mescolate per sciogliere il concentrato 41 , poi insaporite con le erbe aromatiche: il basilico, la maggiorana e il timo 42 .",
+      "Coprite con il coperchio e cuocete a fuoco basso per 40 minuti 43 . A fine cottura 44 , filtrate il fumetto 45 e conservatelo.",
+      "Passate alla cottura del pesce: in una padella versate un giro d'olio, adagiate i tranci di scorfano, triglie e branzino 46 e rosolate da entrambi i lati fino a doratura 47 . Toglieteli dalla padella e inserite i gamberi rossi 48 .",
+      "Saltate anche questi fino a doratura 49 e teneteli da parte. Sempre nella stessa padella, scottate i calamari 50 fino a doratura 51 , poi metteteli da parte.",
+      "Adagiate nella stessa padella le capesante 52 e rosolatele fino a doratura 53 . Tenete anche queste da parte. Occupatevi delle cozze: in un tegame scaldate un giro d'olio, quindi versate le cozze pulite 54 .",
+      "Coprite con il coperchio e cuocete a fiamma vivace finché non si saranno aperte 55 . Fate lo stesso per le vongole 56 e cuocete giusto il tempo che si schiudano 57 .",
+      "Filtrate il fondo di cottura di cozze e vongole e conservatelo. Ora pelate le patate e tagliatele a cubetti di 1 cm 59 . Sbollentatele per qualche minuto e mettetele da parte 60 .",
+      "Ora unite al fumetto 300 g dell'acqua di cottura di cozze e vongole 61 , poi riportate sul fuoco e aromatizzate con lo zafferano 62 e l'anice stellato 63 .",
+      "Aggiungete infine le patate 64 e proseguite la cottura per 2-3 minuti. Tutto è pronto per comporre i piatti: sul fondo adagiate tutti i pesci e i crostacei 66 .",
+      "Coprite con il fumetto 67 e completate con foglioline di basilico, finocchietto selvatico e farina di pistacchi 68 . La vostra bouillabaisse con focaccia genovese è pronta per essere servita 69 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Molto elevata",
+    "imported_at": "2026-12-04T05:33:36.917885+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Forno",
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_19.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_20.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_21.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_22.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_23.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_24.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_25.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_26.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_27.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_28.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_29.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_30.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_31.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_32.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_33.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_34.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_35.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_36.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_37.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_38.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_39.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_40.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_41.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_42.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_43.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_44.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_45.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_46.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_47.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_48.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_49.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_50.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_51.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_52.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_53.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_54.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_55.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_56.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_57.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_58.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_59.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_60.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_61.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_62.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_63.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_64.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_65.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_66.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_67.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_68.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_69.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Iniziate dalla preparazione della focaccia genovese: in una ciotola versate la farina, il malto e metà della dose di acqua. Iniziate a impastare con la forchetta; una volta assorbito il liquido, aggiungete ancora poca acqua e il lievito sbriciolato.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Continuate a mescolare, versando a poco a poco la restante acqua. Unite ora il sale e metà dell'olio, poi iniziate a impastare a mano.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Una volta assorbito l'olio, trasferite l'impasto sulla spianatoia, date delle pieghe tirando l'impasto e ripiegandolo su se stesso, e man mano aggiungete la restante parte di olio. Quando avrete ottenuto un panetto liscio e omogeneo, copritelo con la ciotola e lasciate riposare per 15 minuti a temperatura ambiente.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Trascorso il tempo di riposo, oliate una teglia da forno e adagiate qui il panetto, poi ungete anche la superficie dell'impasto. Coprite con pellicola e lasciate lievitare per 50 minuti a temperatura ambiente. Trascorso questo tempo, stendete con le mani l'impasto all'interno della teglia.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Dovrete ricoprire tutta la superficie; se l'impasto risulta troppo elastico, copritelo ancora con pellicola e fatelo riposare per altri 15 minuti. Una volta stesa, la focaccia dovrà lievitare per 2 ore nel forno spento con la luce accesa. Intanto preparate la salamoia: in una ciotola versate l'acqua, l'olio e il sale.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Emulsionate con la frusta. Trascorse le 2 ore della lievitazione, distribuite sopra la focaccia gran parte della salamoia, avendo cura di tenerne da parte qualche cucchiaiata da stendere dopo la cottura. Pressate l'impasto con i polpastrelli per formare i caratteristici buchi.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Lasciate lievitare per altri 15 minuti a temperatura ambiente. Cuocete in forno statico preriscaldato a 240° per 18-20 minuti. Una volta cotta, sfornate e spennellate la superficie con la salamoia tenuta da parte. Infine tagliate la focaccia genovese a strisce e tenetela da parte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_19.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_20.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_21.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Per preparare la bouillabaisse iniziate dalla pulizia del pesce, avendo cura di conservare tutti gli scarti. Pulite il branzino: eliminate la testa, incidete il dorso ed evisceratelo, quindi ricavate i filetti, togliete le lische e tagliate i filetti a piccoli tranci 23. Pulite lo scorfano: eliminate le pinne e la testa, sfilettate e tagliate via la pancia.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_22.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_23.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_24.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Dividete anche i filetti di scorfano in tranci più piccoli. Occupatevi delle triglie: eliminate la testa, incidete il dorso e apritele a libro per ricavare i filetti, poi eliminate la pancia. Anche in questo caso ricavate dei tranci.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_25.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_26.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_27.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Pulite i gamberi rossi: eliminate il carapace e lasciate la testa e la coda, poi estraete l'intestino e metteteli da parte. Per finire pulite i calamari piccoli eliminando la cartilagine interna e le interiora, quindi riduceteli a listarelle.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_28.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_29.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_30.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Preparate il fumetto di pesce: in un tegame versate un giro d'olio e l'aglio privato dell'anima, aggiungete tutti gli scarti della pulizia dei pesci e lo scalogno mondato e tagliato a pezzetti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_31.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_32.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_33.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Unite anche il resto delle verdure mondate e tagliate a pezzetti: il sedano, le carote e la cipolla.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_34.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_35.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_36.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Infine aggiungete i pomodorini datterini tagliati a metà e rosolate il tutto per qualche minuto. Sfumate con il vino bianco, lasciate evaporare, poi unite il concentrato di pomodoro.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_37.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_38.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_39.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Coprite con l'acqua e mescolate per sciogliere il concentrato, poi insaporite con le erbe aromatiche: il basilico, la maggiorana e il timo.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_40.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_41.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_42.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Coprite con il coperchio e cuocete a fuoco basso per 40 minuti. A fine cottura, filtrate il fumetto e conservatelo.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_43.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_44.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_45.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Passate alla cottura del pesce: in una padella versate un giro d'olio, adagiate i tranci di scorfano, triglie e branzino e rosolate da entrambi i lati fino a doratura. Toglieteli dalla padella e inserite i gamberi rossi.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_46.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_47.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_48.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Saltate anche questi fino a doratura e teneteli da parte. Sempre nella stessa padella, scottate i calamari fino a doratura, poi metteteli da parte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_49.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_50.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_51.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Adagiate nella stessa padella le capesante e rosolatele fino a doratura. Tenete anche queste da parte. Occupatevi delle cozze: in un tegame scaldate un giro d'olio, quindi versate le cozze pulite.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_52.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_53.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_54.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Coprite con il coperchio e cuocete a fiamma vivace finché non si saranno aperte. Fate lo stesso per le vongole e cuocete giusto il tempo che si schiudano.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_55.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_56.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_57.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Filtrate il fondo di cottura di cozze e vongole e conservatelo. Ora pelate le patate e tagliatele a cubetti di 1 cm. Sbollentatele per qualche minuto e mettetele da parte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_58.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_59.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_60.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Ora unite al fumetto 300 g dell'acqua di cottura di cozze e vongole, poi riportate sul fuoco e aromatizzate con lo zafferano e l'anice stellato.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_61.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_62.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_63.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete infine le patate e proseguite la cottura per 2-3 minuti. Tutto è pronto per comporre i piatti: sul fondo adagiate tutti i pesci e i crostacei.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_64.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_65.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_66.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Coprite con il fumetto e completate con foglioline di basilico, finocchietto selvatico e farina di pistacchi. La vostra bouillabaisse con focaccia genovese è pronta per essere servita!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_67.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_68.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/332/33229/bouillabaisse-con-focaccia-genovese_69.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Bouillabaisse-con-focaccia-genovese.html",
+      "source_hash": "ac11140e973e797babf1652cadcb076019652004801d5614cfa1427e63e55aa1",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-04T05:34:01.673699+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 23,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-04T05:34:01.673712+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/332-33229/Bouillabaisse-con-focaccia-genovese_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-04T05:34:35.119452+00:00"
+    },
+    "source_cook_minutes": 120,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:51.313555+00:00"
+  },
+  {
+    "id": 270148557618763,
+    "name": "Pasta c'anciova",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 50,
+    "ingredients_display": [
+      "Reginette 350",
+      "Concentrato di pomodoro 200 g",
+      "Acqua tiepida 2 bicchieri",
+      "Aglio 2 spicchi",
+      "Acciughe sott'olio 10",
+      "Uva passa passolina 30 g",
+      "Pinoli 30 g",
+      "Olio extravergine d'oliva 40 g",
+      "Zucchero 1 pizzico",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Prezzemolo q.b.",
+      "Pangrattato 70 g",
+      "Mandorle pelate 15",
+      "Olio extravergine d'oliva 1 cucchiaio",
+      "Sale fino q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-c-anciova.html",
+    "image_url": "https://www.giallozafferano.it/images/234-23476/Pasta-c-anciova_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": null,
+    "protein": null,
+    "carbs": null,
+    "fats": null,
+    "cost": null,
+    "ingredients": [
+      [
+        "Reginette",
+        350,
+        "g"
+      ],
+      [
+        "Concentrato di pomodoro",
+        200,
+        "g"
+      ],
+      [
+        "Acqua tiepida",
+        2,
+        "bicchieri"
+      ],
+      [
+        "Aglio",
+        2,
+        "spicchi"
+      ],
+      [
+        "Acciughe sott'olio",
+        10,
+        "pezzi"
+      ],
+      [
+        "Uva passa passolina",
+        30,
+        "g"
+      ],
+      [
+        "Pinoli",
+        30,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        40,
+        "g"
+      ],
+      [
+        "Zucchero",
+        1,
+        "pizzichi"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Prezzemolo",
+        null,
+        "q.b."
+      ],
+      [
+        "Pangrattato",
+        70,
+        "g"
+      ],
+      [
+        "Mandorle pelate",
+        15,
+        "pezzi"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        1,
+        "cucchiai"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta c'anciova iniziate versando le acciughe in una padella con un l'olio 1 mescolate spesso affinché non si sciolgano completamente. Successivamente unite prima l'aglio tritato finemente e poi le i pinoli e l'uva passolina, fate insaporire per un paio di minuti.",
+      "A questo punto aggiungete il concentrato di pomodoro e l’acqua. Aggiungete sale, pepe e un pizzico di zucchero, mettete su il coperchio e lasciate cuocere per 10 minuti a fiamma dolce.",
+      "Nel frattempo mettete sul fuoco la pentola con l'acqua per la pasta e occupatevi anche della “muddica atturrata” (cioè del pangrattato abbrustolito). Mettete le mandorle in un sacchetto e trituratele grossolanamente con un batticarne o un pesetto. Versate il pangrattato in una padella antiaderente e unite le mandorle sbriciolate.",
+      "Aggiungete l'olio e un pizzico di sale e poi lasciate tostare a fuoco medio per circa 5 minuti mescolando spesso per evitare che si bruci: dovrà diventare di un bel colore abbrustolito. A questo punto cuocete salate l'acqua bollente e cuocete la pasta. Quando sarà al dente scolatela in pentola per aggiustarla con il condimento, mescolate e servite la vostra pasta c'anciova con una spolverata di muddica atturrata e prezzemolo tritato a piacere."
+    ],
+    "steps_raw": [
+      "Per preparare la pasta c'anciova iniziate versando le acciughe in una padella con un l'olio 1 mescolate spesso affinché non si sciolgano completamente. Successivamente unite prima l'aglio tritato finemente 2 e poi le i pinoli e l'uva passolina 3 , fate insaporire per un paio di minuti.",
+      "A questo punto aggiungete il concentrato di pomodoro 4 e l’acqua 5 . Aggiungete sale, pepe e un pizzico di zucchero, mettete su il coperchio e lasciate cuocere per 10 minuti a fiamma dolce 6 .",
+      "Nel frattempo mettete sul fuoco la pentola con l'acqua per la pasta e occupatevi anche della “muddica atturrata” (cioè del pangrattato abbrustolito). Mettete le mandorle in un sacchetto e trituratele grossolanamente con un batticarne o un pesetto 7 . Versate il pangrattato in una padella antiaderente 8 e unite le mandorle sbriciolate 9 .",
+      "Aggiungete l'olio e un pizzico di sale e poi lasciate tostare a fuoco medio per circa 5 minuti mescolando spesso per evitare che si bruci 10 : dovrà diventare di un bel colore abbrustolito. A questo punto cuocete salate l'acqua bollente e cuocete la pasta 11 . Quando sarà al dente scolatela in pentola per aggiustarla con il condimento, mescolate 12 e servite la vostra pasta c'anciova con una spolverata di muddica atturrata e prezzemolo tritato a piacere."
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-04T05:33:40.104698+00:00",
+    "quantita_dedotte": [
+      {
+        "testo_fonte": "Reginette 350",
+        "interpretato": [
+          "Reginette",
+          350,
+          "g"
+        ],
+        "regola": "grammi_dose_non_contabile"
+      }
+    ],
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/234/23476/23476_pasta_c_anciova_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/234/23476/23476_pasta_c_anciova_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/234/23476/23476_pasta_c_anciova_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/234/23476/23476_pasta_c_anciova_strip_10-12.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta c'anciova iniziate versando le acciughe in una padella con un l'olio 1 mescolate spesso affinché non si sciolgano completamente. Successivamente unite prima l'aglio tritato finemente e poi le i pinoli e l'uva passolina, fate insaporire per un paio di minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/234/23476/23476_pasta_c_anciova_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "A questo punto aggiungete il concentrato di pomodoro e l’acqua. Aggiungete sale, pepe e un pizzico di zucchero, mettete su il coperchio e lasciate cuocere per 10 minuti a fiamma dolce.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/234/23476/23476_pasta_c_anciova_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Nel frattempo mettete sul fuoco la pentola con l'acqua per la pasta e occupatevi anche della “muddica atturrata” (cioè del pangrattato abbrustolito). Mettete le mandorle in un sacchetto e trituratele grossolanamente con un batticarne o un pesetto. Versate il pangrattato in una padella antiaderente e unite le mandorle sbriciolate.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/234/23476/23476_pasta_c_anciova_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete l'olio e un pizzico di sale e poi lasciate tostare a fuoco medio per circa 5 minuti mescolando spesso per evitare che si bruci: dovrà diventare di un bel colore abbrustolito. A questo punto cuocete salate l'acqua bollente e cuocete la pasta. Quando sarà al dente scolatela in pentola per aggiustarla con il condimento, mescolate e servite la vostra pasta c'anciova con una spolverata di muddica atturrata e prezzemolo tritato a piacere.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/234/23476/23476_pasta_c_anciova_strip_10-12.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-c-anciova.html",
+      "source_hash": "3935ab96ae0d8e0a524b20dc106222551303911c6256e7b05e73282ab6f2594e",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-04T05:34:07.083960+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 4,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-04T05:34:07.083978+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/234-23476/Pasta-c-anciova_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-04T05:34:35.119452+00:00"
+    },
+    "source_cook_minutes": 30,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:56.992078+00:00"
+  },
+  {
+    "id": 93329460272503,
+    "name": "Bombette di pizza alle melanzane",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Piatto unico",
+    "time": 65,
+    "ingredients_display": [
+      "Farina 0 250 g",
+      "Acqua 125 ml",
+      "Lievito di birra fresco 6 g",
+      "Sale fino ½ cucchiaino",
+      "Melanzane 1",
+      "Pomodorini ciliegino 150 g",
+      "Aglio 1 spicchio",
+      "Olio di semi di arachide q.b.",
+      "Sale fino q.b.",
+      "Basilico q.b.",
+      "Olio extravergine d'oliva q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Bombette-di-pizza-alle-melanzane.html",
+    "image_url": "https://www.giallozafferano.it/images/222-22283/Bombette-di-pizza-alle-melanzane_780x520_wm.jpg",
+    "servings": 6,
+    "kcal": 226.5,
+    "protein": null,
+    "carbs": 38.7,
+    "fats": 5.6,
+    "cost": null,
+    "ingredients": [
+      [
+        "Farina 0",
+        250,
+        "g"
+      ],
+      [
+        "Acqua",
+        125,
+        "ml"
+      ],
+      [
+        "Lievito di birra fresco",
+        6,
+        "g"
+      ],
+      [
+        "Sale fino",
+        0.5,
+        "cucchiaini"
+      ],
+      [
+        "Melanzane",
+        1,
+        "pezzi"
+      ],
+      [
+        "Pomodorini ciliegino",
+        150,
+        "g"
+      ],
+      [
+        "Aglio",
+        1,
+        "spicchio"
+      ],
+      [
+        "Olio di semi di arachide",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Basilico",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare le bombette di pizza alle melanzane iniziate dall'impasto. In una ciotolina versate l'acqua a temperatura ambiente e il lievito. Mescolate fino a discioglierlo completamente e tenete da parte per un momento. In un'altra ciotola più grande versate la farina e il sale.",
+      "Unite anche l'acqua in cui avete disciolto il lievito e lavorate l’impasto. Se preferite potete utilizzare una planetaria, altrimenti potrete impastare a mano direttamente nella ciotola fino a che non otterrete un composto omogeneo. Trasferitelo poi su un piano e lavorate ancora alcuni istanti fino a che non risulterà liscio. Se preferite potete utilizzare la planetaria, dotata di gancio, a velocità medio-bassa, fino ad ottenere un impasto liscio. Trasferite in una ciotola, sigillate bene con pellicola e lasciate lievitare l'impasto in forno spento, solo con la luce accesa, fino a che non sarà raddoppiato di volume. Ci vorranno circa 2-3 ore.",
+      "Lavate le melanzane, tagliatele prima a fette e poi a tocchetti. Lavate anche i pomodorini e tagliateli a pezzi.",
+      "Portate a temperatura l’olio di arachidi in una padella (170° andranno bene). Tuffate le melanzane nell'olio bollente e lasciatele friggere leggermente, a fuoco medio. Appena le melanzane iniziano ad imbiondire, scolatele e lasciate eliminare l'eccesso d'olio. Tenetele da parte. Nella stessa padella dove avete appena fritto le melanzane, lasciate solo all'incirca 2 cucchiai di olio, eliminando il resto con un mestolo, senza scottarvi. Aromatizzate l'olio con uno spicchio d'aglio taglio a metà;",
+      "quando l'aglio inizia a sfrigolare aggiungete nella padella i pomodori tagliati a pezzi. Fate prendere calore e cuocete per 2-3 minuti, quindi unite nuovamente in padella le melanzane fritte. Mescolate e lasciate insaporire e amalgamare bene il tutto. Aggiungete le foglioline di basilico e regolate di sale.",
+      "Eliminate l'aglio e spegnete il fuoco. Lasciate il composto a temperatura ambiente. A lievitazione avvenuta 17 ribaltate l'impasto su un piano e dividetelo in 6 pezzi da 70 grammi.",
+      "Schiacciate ciascuna porzione con le mani dandogli la forma di un cerchio e farcitelo con circa 2 cucchiai di condimento ormai freddo. Richiudete bene sollevando i lembi dell'impasto e pinzandoli verso il centro.",
+      "Poi, sempre con la chiusura verso il basso, ruotate qualche istante sul piano in modo da ottenere una forma sferica. Ripetete la stessa operazione per tutte le porzioni di impasto e man mano posizionatele su una teglia rivestita con carta forno con la parte della chiusura rivolta verso il basso. Lasciate lievitare ancora per 30 minuti coprendo con un panno. Spennellate le bombette con l'olio extravergine e cuocete in forno statico preriscaldato a 200° per 30 minuti. Sfornate e servite le vostre bombette di pizza alle melanzane ancora calde!"
+    ],
+    "steps_raw": [
+      "Per preparare le bombette di pizza alle melanzane iniziate dall'impasto. In una ciotolina versate l'acqua a temperatura ambiente e il lievito 1 . Mescolate fino a discioglierlo completamente 2 e tenete da parte per un momento. In un'altra ciotola più grande versate la farina e il sale 3 .",
+      "Unite anche l'acqua in cui avete disciolto il lievito 4 e lavorate l’impasto. Se preferite potete utilizzare una planetaria, altrimenti potrete impastare a mano direttamente nella ciotola fino a che non otterrete un composto omogeneo. Trasferitelo poi su un piano e lavorate ancora alcuni istanti fino a che non risulterà liscio 5 . Se preferite potete utilizzare la planetaria, dotata di gancio, a velocità medio-bassa, fino ad ottenere un impasto liscio. Trasferite in una ciotola, sigillate bene con pellicola e lasciate lievitare l'impasto in forno spento, solo con la luce accesa, fino a che non sarà raddoppiato di volume. Ci vorranno circa 2-3 ore.",
+      "Lavate le melanzane, tagliatele prima a fette 7 e poi a tocchetti 8 . Lavate anche i pomodorini e tagliateli a pezzi 9 .",
+      "Portate a temperatura l’olio di arachidi in una padella (170° andranno bene). Tuffate le melanzane nell'olio bollente e lasciatele friggere leggermente, a fuoco medio. Appena le melanzane iniziano ad imbiondire, scolatele 10 e lasciate eliminare l'eccesso d'olio. Tenetele da parte. Nella stessa padella dove avete appena fritto le melanzane, lasciate solo all'incirca 2 cucchiai di olio, eliminando il resto con un mestolo 11 , senza scottarvi. Aromatizzate l'olio con uno spicchio d'aglio taglio a metà 12 ;",
+      "quando l'aglio inizia a sfrigolare aggiungete nella padella i pomodori tagliati a pezzi 13 . Fate prendere calore e cuocete per 2-3 minuti, quindi unite nuovamente in padella le melanzane fritte 14 . Mescolate e lasciate insaporire e amalgamare bene il tutto. Aggiungete le foglioline di basilico 15 e regolate di sale.",
+      "Eliminate l'aglio e spegnete il fuoco 16 . Lasciate il composto a temperatura ambiente. A lievitazione avvenuta 17 ribaltate l'impasto su un piano e dividetelo in 6 pezzi da 70 grammi 18 .",
+      "Schiacciate ciascuna porzione con le mani dandogli la forma di un cerchio 19 e farcitelo con circa 2 cucchiai di condimento ormai freddo 20 . Richiudete bene sollevando i lembi dell'impasto e pinzandoli verso il centro. 21 .",
+      "Poi, sempre con la chiusura verso il basso, ruotate qualche istante sul piano in modo da ottenere una forma sferica 22 . Ripetete la stessa operazione per tutte le porzioni di impasto e man mano posizionatele su una teglia rivestita con carta forno con la parte della chiusura rivolta verso il basso 23 . Lasciate lievitare ancora per 30 minuti coprendo con un panno. Spennellate le bombette con l'olio extravergine e cuocete in forno statico preriscaldato a 200° per 30 minuti. Sfornate e servite le vostre bombette di pizza alle melanzane ancora calde 24 !"
+    ],
+    "needs_review": false,
+    "source_category": "Lievitati",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-04T05:33:46.152923+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Piatto unico",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Lievitati (pizza/panino)",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Piatto unico",
+      "tools": [
+        "Forno",
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_pizza_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_pizza_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_pizza_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_pizza_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_pizza_strip_13-15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_v2_strip_16-18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_v2_strip_19-21.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_v2_strip_22-24.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare le bombette di pizza alle melanzane iniziate dall'impasto. In una ciotolina versate l'acqua a temperatura ambiente e il lievito. Mescolate fino a discioglierlo completamente e tenete da parte per un momento. In un'altra ciotola più grande versate la farina e il sale.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_pizza_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Unite anche l'acqua in cui avete disciolto il lievito e lavorate l’impasto. Se preferite potete utilizzare una planetaria, altrimenti potrete impastare a mano direttamente nella ciotola fino a che non otterrete un composto omogeneo. Trasferitelo poi su un piano e lavorate ancora alcuni istanti fino a che non risulterà liscio. Se preferite potete utilizzare la planetaria, dotata di gancio, a velocità medio-bassa, fino ad ottenere un impasto liscio. Trasferite in una ciotola, sigillate bene con pellicola e lasciate lievitare l'impasto in forno spento, solo con la luce accesa, fino a che non sarà raddoppiato di volume. Ci vorranno circa 2-3 ore.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_pizza_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Lavate le melanzane, tagliatele prima a fette e poi a tocchetti. Lavate anche i pomodorini e tagliateli a pezzi.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_pizza_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Portate a temperatura l’olio di arachidi in una padella (170° andranno bene). Tuffate le melanzane nell'olio bollente e lasciatele friggere leggermente, a fuoco medio. Appena le melanzane iniziano ad imbiondire, scolatele e lasciate eliminare l'eccesso d'olio. Tenetele da parte. Nella stessa padella dove avete appena fritto le melanzane, lasciate solo all'incirca 2 cucchiai di olio, eliminando il resto con un mestolo, senza scottarvi. Aromatizzate l'olio con uno spicchio d'aglio taglio a metà;",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_pizza_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "quando l'aglio inizia a sfrigolare aggiungete nella padella i pomodori tagliati a pezzi. Fate prendere calore e cuocete per 2-3 minuti, quindi unite nuovamente in padella le melanzane fritte. Mescolate e lasciate insaporire e amalgamare bene il tutto. Aggiungete le foglioline di basilico e regolate di sale.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_pizza_strip_13-15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Eliminate l'aglio e spegnete il fuoco. Lasciate il composto a temperatura ambiente. A lievitazione avvenuta 17 ribaltate l'impasto su un piano e dividetelo in 6 pezzi da 70 grammi.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_v2_strip_16-18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Schiacciate ciascuna porzione con le mani dandogli la forma di un cerchio e farcitelo con circa 2 cucchiai di condimento ormai freddo. Richiudete bene sollevando i lembi dell'impasto e pinzandoli verso il centro.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_v2_strip_19-21.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Poi, sempre con la chiusura verso il basso, ruotate qualche istante sul piano in modo da ottenere una forma sferica. Ripetete la stessa operazione per tutte le porzioni di impasto e man mano posizionatele su una teglia rivestita con carta forno con la parte della chiusura rivolta verso il basso. Lasciate lievitare ancora per 30 minuti coprendo con un panno. Spennellate le bombette con l'olio extravergine e cuocete in forno statico preriscaldato a 200° per 30 minuti. Sfornate e servite le vostre bombette di pizza alle melanzane ancora calde!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/222/22283/22283_bombette_v2_strip_22-24.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Bombette-di-pizza-alle-melanzane.html",
+      "source_hash": "a79e5946a870bb538e4dc695d39eba8eac08f1314e96215ec2ee8af5652813f2",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-04T05:33:58.922604+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 8,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-04T05:33:58.922627+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/222-22283/Bombette-di-pizza-alle-melanzane_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-04T05:34:35.119452+00:00"
+    },
+    "source_cook_minutes": 45,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:45.787234+00:00"
+  },
+  {
+    "id": 223950573501691,
+    "name": "Pasta burro e alici",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 20,
+    "ingredients_display": [
+      "Linguine 320 g",
+      "Burro 60 g",
+      "Acciughe sott'olio 40 g",
+      "Succo di limone 30 g",
+      "Scorza di limone 1",
+      "Sale fino q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-burro-e-alici.html",
+    "image_url": "https://www.giallozafferano.it/images/294-29429/Pasta-burro-e-alici_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 427.1,
+    "protein": null,
+    "carbs": 60.3,
+    "fats": 14.4,
+    "cost": null,
+    "ingredients": [
+      [
+        "Linguine",
+        320,
+        "g"
+      ],
+      [
+        "Burro",
+        60,
+        "g"
+      ],
+      [
+        "Acciughe sott'olio",
+        40,
+        "g"
+      ],
+      [
+        "Succo di limone",
+        30,
+        "g"
+      ],
+      [
+        "Scorza di limone",
+        1,
+        "pezzi"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta burro e alici mettete sul fuoco una pentola colma d'acqua e salatela. Non appena raggiungerà il bollore buttate le linguine nell'acqua. Nel frattempo che la pasta cuoce versate il burro, tagliato a cubetti in una padella e lasciatelo sciogliere.",
+      "Tenete da parte quattro filetti di alici che utilizzerete per la decorazione finale e aggiungete i restanti nel burro fuso. Aggiungete la scorza grattugiata di mezzo limone e mescolate delicatamente fino a far sciogliere completamente i filetti di alici, ottenendo una crema omogenea.",
+      "Non appena le linguine saranno al dente scolatele e trasferitele direttamente nella padella con il condimento. Aggiungete un mestolino di acqua di cottura e il succo di limone. Proseguite la cottura per 1-2 minuti. Mescolate continuamente per favorire la mantecatura e ottenere una salsa cremosa che avvolga perfettamente la pasta. Assaggiate e regolate il sale soltanto se necessario, considerando che le alici apportano già una spiccata sapidità.",
+      "Distribuite infine le linguine nei piatti e completate ogni porzione con un po' di sughetto, un po' di scorza di limone e un filetto di alici. Servite subito le vostre linguine burro e alici."
+    ],
+    "steps_raw": [
+      "Per preparare la pasta burro e alici mettete sul fuoco una pentola colma d'acqua e salatela 1 . Non appena raggiungerà il bollore buttate le linguine nell'acqua. Nel frattempo che la pasta cuoce versate il burro, tagliato a cubetti in una padella 3 e lasciatelo sciogliere.",
+      "Tenete da parte quattro filetti di alici che utilizzerete per la decorazione finale e aggiungete i restanti nel burro fuso 4 . Aggiungete la scorza grattugiata di mezzo limone 5 e mescolate delicatamente fino a far sciogliere completamente i filetti di alici, ottenendo una crema omogenea.",
+      "Non appena le linguine saranno al dente scolatele e trasferitele direttamente nella padella con il condimento. Aggiungete un mestolino di acqua di cottura 7 e il succo di limone 8 . Proseguite la cottura per 1-2 minuti. Mescolate continuamente per favorire la mantecatura e ottenere una salsa cremosa che avvolga perfettamente la pasta. Assaggiate e regolate il sale soltanto se necessario, considerando che le alici apportano già una spiccata sapidità.",
+      "Distribuite infine le linguine nei piatti e completate ogni porzione con un po' di sughetto, un po' di scorza di limone e un filetto di alici 12 . Servite subito le vostre linguine burro e alici."
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-04T05:33:49.013300+00:00",
+    "quantita_dedotte": [
+      {
+        "testo_fonte": "Scorza di limone 1",
+        "interpretato": [
+          "Scorza di limone",
+          1,
+          "pezzi"
+        ],
+        "regola": "agrumi_contati"
+      }
+    ],
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_12.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta burro e alici mettete sul fuoco una pentola colma d'acqua e salatela. Non appena raggiungerà il bollore buttate le linguine nell'acqua. Nel frattempo che la pasta cuoce versate il burro, tagliato a cubetti in una padella e lasciatelo sciogliere.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Tenete da parte quattro filetti di alici che utilizzerete per la decorazione finale e aggiungete i restanti nel burro fuso. Aggiungete la scorza grattugiata di mezzo limone e mescolate delicatamente fino a far sciogliere completamente i filetti di alici, ottenendo una crema omogenea.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Non appena le linguine saranno al dente scolatele e trasferitele direttamente nella padella con il condimento. Aggiungete un mestolino di acqua di cottura e il succo di limone. Proseguite la cottura per 1-2 minuti. Mescolate continuamente per favorire la mantecatura e ottenere una salsa cremosa che avvolga perfettamente la pasta. Assaggiate e regolate il sale soltanto se necessario, considerando che le alici apportano già una spiccata sapidità.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Distribuite infine le linguine nei piatti e completate ogni porzione con un po' di sughetto, un po' di scorza di limone e un filetto di alici 12 . Servite subito le vostre linguine burro e alici.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29429/pasta-burro-e-alici_12.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-burro-e-alici.html",
+      "source_hash": "e7fa529e48c598f9feb3baed61acf3ef3ecac8113b03f311c1fa30d77190220d",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-04T05:34:04.379223+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 4,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-04T05:34:04.379243+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/294-29429/Pasta-burro-e-alici_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-04T05:34:35.119452+00:00"
+    },
+    "source_cook_minutes": 10,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:48.446926+00:00"
+  },
+  {
+    "id": 253281801617693,
+    "name": "Albero pizza",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Piatto unico",
+    "time": 75,
+    "ingredients_display": [
+      "Farina Manitoba 160 g",
+      "Farina 00 200 g",
+      "Acqua 230 g",
+      "Olio extravergine d'oliva 30 g",
+      "Sale fino 10 g",
+      "Lievito di birra secco 7 g",
+      "Zucchero 2 cucchiaini",
+      "Spinaci 500 g",
+      "Ricotta vaccina 250 g",
+      "Aglio 1 spicchio",
+      "Grana Padano DOP 80 g",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Noce moscata q.b.",
+      "Mandorle in scaglie q.b.",
+      "Grana Padano DOP q.b.",
+      "Olio extravergine d'oliva q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Albero-pizza.html",
+    "image_url": "https://www.giallozafferano.it/images/224-22480/Albero-pizza_780x520_wm.jpg",
+    "servings": 11,
+    "kcal": 263.8,
+    "protein": null,
+    "carbs": 30.8,
+    "fats": 11.6,
+    "cost": null,
+    "ingredients": [
+      [
+        "Farina Manitoba",
+        160,
+        "g"
+      ],
+      [
+        "Farina 00",
+        200,
+        "g"
+      ],
+      [
+        "Acqua",
+        230,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        30,
+        "g"
+      ],
+      [
+        "Sale fino",
+        10,
+        "g"
+      ],
+      [
+        "Lievito di birra secco",
+        7,
+        "g"
+      ],
+      [
+        "Zucchero",
+        2,
+        "cucchiaini"
+      ],
+      [
+        "Spinaci",
+        500,
+        "g"
+      ],
+      [
+        "Ricotta vaccina",
+        250,
+        "g"
+      ],
+      [
+        "Aglio",
+        1,
+        "spicchio"
+      ],
+      [
+        "Grana Padano DOP",
+        80,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Noce moscata",
+        null,
+        "q.b."
+      ],
+      [
+        "Mandorle in scaglie",
+        null,
+        "q.b."
+      ],
+      [
+        "Grana Padano DOP",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per realizzare l'albero pizza per prima cosa iniziate a preparare l’impasto. In una ciotola larga versate le due farine, lo zucchero e il lievito di birra secco.",
+      "Versate l’acqua a filo e iniziate a impastare con le mani. Incorporate anche l'olio, infine il sale.",
+      "Impastate fino a quando le polveri non avranno assorbito tutti i liquidi, quindi trasferite l'impasto su una spianatoia e lavoratelo per circa 5 minuti. Pirlate l'impasto per formare un panetto liscio e omogeneo, trasferitelo in una ciotola, coprite con pellicola e lasciate lievitare per 2 ore a una temperatura di 26-28°.",
+      "Mentre l’impasto lievita, lavate gli spinaci, poi in una casseruola capiente versate un filo di olio, un spicchio di aglio e aggiungete gli spinaci poco per volta. Cuocete a fuoco moderato con il coperchio 12 finchè non saranno completamente appassiti, ci vorranno pochi minuti.",
+      "Una volta pronti, scolateli e pressateli così che perdano tutto il loro liquido. In una ciotola versate la ricotta e il formaggio grattugiato.",
+      "Insaporite con sale, pepe e noce moscata a piacere. Versate nella ricotta gli spinaci strizzati molto bene.",
+      "Mescolate per amalgamare il ripieno. Trascorso il tempo di lievitazione prendete l’impasto, stendetelo su una spianatoia, se preferite potete tenere sotto un foglio di carta da forno che vi faciliterà in seguito per arrotolarlo. Con un matterello stendete l'impasto per creare un rettangolo di 40x30 cm.",
+      "Farcite con il ripieno lasciando intorno un bordo di 1 cm. Spolverizzate con del formaggio grattugiato e spennellate il bordo con poca acqua, che vi aiuterà a sigillare la pasta. Arrotolate la sfoglia dal lato più lungo.",
+      "Fino a creare un rotolo ben compatto. Tenete conto che questo impasto è molto morbido e dovrete arrotolare con delicatezza. Con un coltello liscio tagliate via le estremità poco farcite, poi tagliate delle fette di circa 3 cm, dovete ottenere 11 fette. Dopo il taglio risulteranno un po' schiacciate, quindi dovrete renderle nuovamente tondeggianti con una leggera pressione.",
+      "Adagiate le rondelle su una leccarda con carta forno così da formare l’albero, disponetele secondo l'immagine. Lasciate lievitare per circa 45-60 minuti senza coprire e a temperatura ambiente. Ora guarnite con le mandorle a lamelle, pepe e un filo d'olio. Cuocete in forno statico preriscaldate a 200° per 35 minuti. Trascorso il tempo di cottura lasciate intiepidire e servite."
+    ],
+    "steps_raw": [
+      "Per realizzare l'albero pizza per prima cosa iniziate a preparare l’impasto. In una ciotola larga versate le due farine 1 , lo zucchero 2 e il lievito di birra secco 3 .",
+      "Versate l’acqua a filo e iniziate a impastare con le mani 4 . Incorporate anche l'olio 5 , infine il sale 6 .",
+      "Impastate fino a quando le polveri non avranno assorbito tutti i liquidi, quindi trasferite l'impasto su una spianatoia e lavoratelo per circa 5 minuti. Pirlate l'impasto per formare un panetto liscio e omogeneo 8 , trasferitelo in una ciotola, coprite con pellicola e lasciate lievitare per 2 ore a una temperatura di 26-28°.",
+      "Mentre l’impasto lievita, lavate gli spinaci, poi in una casseruola capiente versate un filo di olio, un spicchio di aglio 10 e aggiungete gli spinaci poco per volta 11 . Cuocete a fuoco moderato con il coperchio 12 finchè non saranno completamente appassiti, ci vorranno pochi minuti.",
+      "Una volta pronti 13 , scolateli e pressateli così che perdano tutto il loro liquido 14 . In una ciotola versate la ricotta e il formaggio grattugiato 15 .",
+      "Insaporite con sale 16 , pepe e noce moscata 17 a piacere. Versate nella ricotta gli spinaci strizzati molto bene 18 .",
+      "Mescolate per amalgamare il ripieno 19 . Trascorso il tempo di lievitazione prendete l’impasto 20 , stendetelo su una spianatoia, se preferite potete tenere sotto un foglio di carta da forno che vi faciliterà in seguito per arrotolarlo. Con un matterello stendete l'impasto per creare un rettangolo di 40x30 cm 21 .",
+      "Farcite con il ripieno lasciando intorno un bordo di 1 cm. Spolverizzate con del formaggio grattugiato 22 e spennellate il bordo con poca acqua 23 , che vi aiuterà a sigillare la pasta. Arrotolate la sfoglia dal lato più lungo 24 .",
+      "Fino a creare un rotolo ben compatto 25 . Tenete conto che questo impasto è molto morbido e dovrete arrotolare con delicatezza. Con un coltello liscio tagliate via le estremità poco farcite, poi tagliate delle fette di circa 3 cm 26 , dovete ottenere 11 fette 27 . Dopo il taglio risulteranno un po' schiacciate, quindi dovrete renderle nuovamente tondeggianti con una leggera pressione.",
+      "Adagiate le rondelle su una leccarda con carta forno così da formare l’albero, disponetele secondo l'immagine 28 . Lasciate lievitare per circa 45-60 minuti senza coprire e a temperatura ambiente. Ora guarnite con le mandorle a lamelle, pepe e un filo d'olio 29 . Cuocete in forno statico preriscaldate a 200° per 35 minuti. Trascorso il tempo di cottura lasciate intiepidire e servite 30 ."
+    ],
+    "needs_review": false,
+    "source_category": "Lievitati",
+    "source_cost": null,
+    "imported_at": "2026-12-04T05:33:54.680114+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Piatto unico",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Lievitati (pizza/panino)",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Piatto unico",
+      "tools": [
+        "Forno",
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_13-15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_16-18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_19-21.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_22-24.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_25-27.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_28-30.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per realizzare l'albero pizza per prima cosa iniziate a preparare l’impasto. In una ciotola larga versate le due farine, lo zucchero e il lievito di birra secco.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate l’acqua a filo e iniziate a impastare con le mani. Incorporate anche l'olio, infine il sale.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Impastate fino a quando le polveri non avranno assorbito tutti i liquidi, quindi trasferite l'impasto su una spianatoia e lavoratelo per circa 5 minuti. Pirlate l'impasto per formare un panetto liscio e omogeneo, trasferitelo in una ciotola, coprite con pellicola e lasciate lievitare per 2 ore a una temperatura di 26-28°.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mentre l’impasto lievita, lavate gli spinaci, poi in una casseruola capiente versate un filo di olio, un spicchio di aglio e aggiungete gli spinaci poco per volta. Cuocete a fuoco moderato con il coperchio 12 finchè non saranno completamente appassiti, ci vorranno pochi minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Una volta pronti, scolateli e pressateli così che perdano tutto il loro liquido. In una ciotola versate la ricotta e il formaggio grattugiato.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_13-15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Insaporite con sale, pepe e noce moscata a piacere. Versate nella ricotta gli spinaci strizzati molto bene.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_16-18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mescolate per amalgamare il ripieno. Trascorso il tempo di lievitazione prendete l’impasto, stendetelo su una spianatoia, se preferite potete tenere sotto un foglio di carta da forno che vi faciliterà in seguito per arrotolarlo. Con un matterello stendete l'impasto per creare un rettangolo di 40x30 cm.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_19-21.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Farcite con il ripieno lasciando intorno un bordo di 1 cm. Spolverizzate con del formaggio grattugiato e spennellate il bordo con poca acqua, che vi aiuterà a sigillare la pasta. Arrotolate la sfoglia dal lato più lungo.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_22-24.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Fino a creare un rotolo ben compatto. Tenete conto che questo impasto è molto morbido e dovrete arrotolare con delicatezza. Con un coltello liscio tagliate via le estremità poco farcite, poi tagliate delle fette di circa 3 cm, dovete ottenere 11 fette. Dopo il taglio risulteranno un po' schiacciate, quindi dovrete renderle nuovamente tondeggianti con una leggera pressione.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_25-27.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Adagiate le rondelle su una leccarda con carta forno così da formare l’albero, disponetele secondo l'immagine. Lasciate lievitare per circa 45-60 minuti senza coprire e a temperatura ambiente. Ora guarnite con le mandorle a lamelle, pepe e un filo d'olio. Cuocete in forno statico preriscaldate a 200° per 35 minuti. Trascorso il tempo di cottura lasciate intiepidire e servite.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22480/22480_albero_pizza_strip_28-30.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Albero-pizza.html",
+      "source_hash": "327ba67af670a3d67b51a319d9c06ef07854896949a257b34a84b7cd6ca2ece9",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-04T05:33:56.199331+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 10,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-04T05:33:56.199347+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/224-22480/Albero-pizza_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-04T05:34:35.119452+00:00"
+    },
+    "source_cook_minutes": 35,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:54.157680+00:00"
   }
 ]

@@ -87968,7 +87968,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/177/17762/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-04T05:34:35.119452+00:00"
-    }
+    },
+    "source_cook_minutes": 25,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:59.635709+00:00"
   },
   {
     "id": 144049339070510,
@@ -88717,7 +88720,10 @@
       "precedente": "https://www.giallozafferano.it/images/332-33229/Bouillabaisse-con-focaccia-genovese_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-04T05:34:35.119452+00:00"
-    }
+    },
+    "source_cook_minutes": 120,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:51.313555+00:00"
   },
   {
     "id": 270148557618763,
@@ -88947,7 +88953,10 @@
       "precedente": "https://www.giallozafferano.it/images/234-23476/Pasta-c-anciova_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-04T05:34:35.119452+00:00"
-    }
+    },
+    "source_cook_minutes": 30,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:56.992078+00:00"
   },
   {
     "id": 8499805575612,
@@ -89344,7 +89353,10 @@
       "precedente": "https://www.giallozafferano.it/images/222-22283/Bombette-di-pizza-alle-melanzane_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-04T05:34:35.119452+00:00"
-    }
+    },
+    "source_cook_minutes": 45,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:45.787234+00:00"
   },
   {
     "id": 223950573501691,
@@ -89530,7 +89542,10 @@
       "precedente": "https://www.giallozafferano.it/images/294-29429/Pasta-burro-e-alici_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-04T05:34:35.119452+00:00"
-    }
+    },
+    "source_cook_minutes": 10,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:48.446926+00:00"
   },
   {
     "id": 166277468735853,
@@ -89957,6 +89972,9 @@
       "precedente": "https://www.giallozafferano.it/images/224-22480/Albero-pizza_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-04T05:34:35.119452+00:00"
-    }
+    },
+    "source_cook_minutes": 35,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-04T18:07:54.157680+00:00"
   }
 ]

@@ -90248,7 +90248,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/178/17858/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-07T16:15:14.714253+00:00"
-    }
+    },
+    "source_cook_minutes": 25,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:01.111466+00:00"
   },
   {
     "id": 24496050505041,
@@ -90433,7 +90436,10 @@
       "precedente": "https://www.giallozafferano.it/images/226-22667/Peposo_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-07T16:15:14.714253+00:00"
-    }
+    },
+    "source_cook_minutes": 240,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T22:59:58.286991+00:00"
   },
   {
     "id": 124912657159332,
@@ -90847,7 +90853,10 @@
       "precedente": "https://www.giallozafferano.it/images/305-30595/Pasta-alla-pizzaiola_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-07T16:15:14.714253+00:00"
-    }
+    },
+    "source_cook_minutes": 60,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:12.273743+00:00"
   },
   {
     "id": 160495508885238,
@@ -91000,7 +91009,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/221/22135/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-07T16:15:14.714253+00:00"
-    }
+    },
+    "source_cook_minutes": 25,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:09.469435+00:00"
   },
   {
     "id": 76773104418570,
@@ -91138,7 +91150,10 @@
     "copertina_verifica": {
       "esito": "ok",
       "verificata_il": "2026-12-07T16:15:14.714253+00:00"
-    }
+    },
+    "source_cook_minutes": 80,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:03.827563+00:00"
   },
   {
     "id": 165504608449999,
@@ -91357,7 +91372,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/223/22352/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-07T16:15:14.714253+00:00"
-    }
+    },
+    "source_cook_minutes": 15,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:15.030097+00:00"
   },
   {
     "id": 115844584789895,
@@ -91560,7 +91578,10 @@
       "precedente": "https://www.giallozafferano.it/images/265-26585/Uova-alla-carrettiera_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-07T16:15:14.714253+00:00"
-    }
+    },
+    "source_cook_minutes": 10,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:06.649698+00:00"
   },
   {
     "id": 244256866668840,
@@ -91825,6 +91846,9 @@
       "precedente": "https://www.giallozafferano.it/images/304-30478/Peperoni-ripieni-senza-carne_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-07T16:15:14.714253+00:00"
-    }
+    },
+    "source_cook_minutes": 40,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:17.759279+00:00"
   }
 ]

@@ -14674,7 +14674,7 @@
       "Unite anche i fagiolini con le zucchine e i pomodorini. Mescolate il tutto e servite la vostra insalata di orzo con pesto di rucola, fagiolini e zucchine!"
     ],
     "images_import_version": 8,
-    "step_images_checked_at": "2026-11-29T17:57:59.337978+00:00",
+    "step_images_checked_at": "2026-12-06T17:58:46.938800+00:00",
     "source_category": "Primi piatti",
     "source_cost": "Basso",
     "source_cook_minutes": 20,
@@ -14683,9 +14683,9 @@
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Insalata-di-orzo-con-pesto-di-rucola-fagiolini-e-zucchine.html",
-      "source_hash": "d99ec6faab4f4f80051746c4b3370e62606b865f7a7e9420c4e6579a1ea1dc05",
+      "source_hash": "81a43c5174bb91cdbd6039cfcee8ca5148ac551f65c2784a65961d9c592718ab",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-11-29T17:57:59.337956+00:00",
+      "checked_at": "2026-12-06T17:58:46.938759+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -22530,7 +22530,7 @@
       "validation_version": 1
     },
     "images_import_version": 6,
-    "step_images_checked_at": "2026-11-27T19:03:39.310212+00:00",
+    "step_images_checked_at": "2026-12-05T18:09:33.771459+00:00",
     "step_images": [
       [
         "https://ricette.giallozafferano.it/images/ricette/167/16741/16741_pasta_con_la_trota_strip_1-3.jpg"
@@ -22568,9 +22568,9 @@
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-la-trota.html",
-      "source_hash": "61ea7eb13176917ee37abb64161dcacca01e5b98418e9e31a30f01130e18ed6d",
+      "source_hash": "5f5861b6bcb46529c3299b57ebd3c185c130c35dabe605fd1a2f061f3cf7ddb2",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-11-27T19:03:39.310192+00:00",
+      "checked_at": "2026-12-05T18:09:33.771431+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -49100,13 +49100,13 @@
       "Aggiungete i pomodorini arrostiti e guarnite con qualche fogliolina di basilico. Servite subito la vostra pasta con crema di melanzane e ricotta salata!"
     ],
     "images_import_version": 7,
-    "step_images_checked_at": "2026-11-27T19:03:36.403484+00:00",
+    "step_images_checked_at": "2026-12-05T18:09:30.562824+00:00",
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-crema-di-melanzane-e-ricotta-salata.html",
-      "source_hash": "a445c59ff9620072309e847e9f8557de5982249d040af876339c259817088212",
+      "source_hash": "a4c15dfde9f33916a5fc00e249a23d3906c433ded4387ed1fcf5c965227f997a",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-11-27T19:03:36.403462+00:00",
+      "checked_at": "2026-12-05T18:09:30.562765+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -51229,13 +51229,13 @@
       "Consumate la pasta appena pronta; se dovesse avanzare, conservatela in frigorifero per un giorno al massimo. La crema di fagioli si conserva in frigo per un paio di giorni."
     ],
     "images_import_version": 7,
-    "step_images_checked_at": "2026-11-27T19:03:33.505436+00:00",
+    "step_images_checked_at": "2026-12-05T18:09:27.751710+00:00",
     "media_extraction": {
       "status": "partial",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-crema-di-fagioli-e-funghi.html",
-      "source_hash": "d1a857f36b8165f64db871213b906e5aa5e61a182a45fdaeab03e55e6f02f854",
+      "source_hash": "152ba5c13a0ba1c627c426bc5b65c42c539fec8f29a6c628235f059d51c5d195",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-11-27T19:03:33.505412+00:00",
+      "checked_at": "2026-12-05T18:09:27.751679+00:00",
       "existing_preserved": true,
       "candidate_differs": false,
       "updated": false,
@@ -65449,5 +65449,1556 @@
     "source_cook_minutes": 35,
     "source_sync_version": 1,
     "source_synced_at": "2026-12-04T18:07:54.157680+00:00"
+  },
+  {
+    "id": 54443566370685,
+    "name": "Pasta alla spirulina",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 40,
+    "ingredients_display": [
+      "Alga Spirulina in polvere 10 g",
+      "Farina 00 200 g",
+      "Uova ( 2 medie) 100 g",
+      "Zucchine ( circa 1) 100 g",
+      "Pomodorini datterini 100 g",
+      "Carote (circa 2) 100 g",
+      "Salmone affumicato 80 g",
+      "Cipollotto fresco 60 g",
+      "Olive taggiasche 30 g",
+      "Basilico q.b.",
+      "Menta q.b.",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Acqua q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-alla-spirulina.html",
+    "image_url": "https://www.giallozafferano.it/images/178-17858/Pasta-alla-spirulina_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 308.4,
+    "protein": null,
+    "carbs": 45.5,
+    "fats": 7.7,
+    "cost": null,
+    "ingredients": [
+      [
+        "Alga Spirulina in polvere",
+        10,
+        "g"
+      ],
+      [
+        "Farina 00",
+        200,
+        "g"
+      ],
+      [
+        "Uova ( 2 medie)",
+        100,
+        "g"
+      ],
+      [
+        "Zucchine ( circa 1)",
+        100,
+        "g"
+      ],
+      [
+        "Pomodorini datterini",
+        100,
+        "g"
+      ],
+      [
+        "Carote (circa 2)",
+        100,
+        "g"
+      ],
+      [
+        "Salmone affumicato",
+        80,
+        "g"
+      ],
+      [
+        "Cipollotto fresco",
+        60,
+        "g"
+      ],
+      [
+        "Olive taggiasche",
+        30,
+        "g"
+      ],
+      [
+        "Basilico",
+        null,
+        "q.b."
+      ],
+      [
+        "Menta",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Acqua",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta alla spirulina iniziate preparando la pasta fresca: setacciate la farina in una ciotola, aggiungete poi la spirulina e le uova.",
+      "Impastate fino ad amalgamare per bene gli ingredienti. Infarinate il piano di lavoro e continuate a lavorare qui la pasta. Formate una palla e avvolgetela con la pellicola. Lasciate riposare l’impasto in frigorifero per almeno 30 minuti.",
+      "Trascorsi i 30 minuti di riposo della pasta, trasferite il panetto su un piano ben infarinato e stendetelo con un mattarello fino a raggiungere 1 millimetro di spessore (non lesinate, al bisogno, con la quantità di farina poiché la spirulina tende a inumidire parecchio l’impasto). Aggiungete altra farina sulla superficie della sfoglia che avrete tirato,",
+      "arrotolatela per creare un salsicciotto e poi con un tarocco o un coltello a lama liscia realizzate delle tagliatelle di mezzo centimetro di spessore. Srotolate le vostre tagliatelle e adagiatele su un vassoio.",
+      "Ora occupatevi del condimento: tagliate a rondelle il cipollotto, le carote precedentemente pelate e le zucchine.",
+      "In una padella fate soffriggere dolcemente per qualche minuto il cipollotto con un filo d’olio, aggiungete i pomodorini interi e alzando la fiamma versate poca acqua (circa una tazzina da caffè).",
+      "Abbassate la fiamma e iniziate a schiacciare i pomodorini. A fiamma media aggiungete le zucchine, le carote e le olive. Salate e pepate il condimento e aggiungete un’altra tazzina da caffè d’acqua. Abbassate nuovamente la fiamma e fate cuocere il condimento per circa 20 minuti, avendo cura di aggiungere ancora un po’ d’acqua se il condimento dovesse asciugarsi troppo. Intanto ponete sul fuoco una pentola colma di acqua salata che servirà per la cottura della pasta.",
+      "Trascorso il tempo di cottura del condimento, spegnete la fiamma e aggiungete il salmone affumicato spezzettato con le mani (il salmone si aggiunge a fiamma spenta perché basterà che sfrutti il calore del condimento), poi profumate con le foglioline di basilico e di menta. Cuocete la pasta per circa 4-5 minuti al massimo",
+      "e scolatela direttamente nella padella per unirla al condimento. Saltatela a fiamma dolce, aggiungendo mezzo mestolo d’acqua di cottura. Servite la vostra pasta con del pepe nero e un filo d’olio di oliva."
+    ],
+    "steps_raw": [
+      "Per preparare la pasta alla spirulina iniziate preparando la pasta fresca: setacciate la farina in una ciotola 1 , aggiungete poi la spirulina 2 e le uova 3 .",
+      "Impastate fino ad amalgamare per bene gli ingredienti 4 . Infarinate il piano di lavoro e continuate a lavorare qui la pasta 5 . Formate una palla e avvolgetela con la pellicola 6 . Lasciate riposare l’impasto in frigorifero per almeno 30 minuti.",
+      "Trascorsi i 30 minuti di riposo della pasta, trasferite il panetto su un piano ben infarinato 7 e stendetelo con un mattarello 8 fino a raggiungere 1 millimetro di spessore (non lesinate, al bisogno, con la quantità di farina poiché la spirulina tende a inumidire parecchio l’impasto). Aggiungete altra farina sulla superficie della sfoglia che avrete tirato 9 ,",
+      "arrotolatela per creare un salsicciotto 10 e poi con un tarocco o un coltello a lama liscia realizzate delle tagliatelle di mezzo centimetro di spessore 11 . Srotolate le vostre tagliatelle e adagiatele su un vassoio 12 .",
+      "Ora occupatevi del condimento: tagliate a rondelle il cipollotto 13 , le carote precedentemente pelate 14 e le zucchine 15 .",
+      "In una padella fate soffriggere dolcemente per qualche minuto il cipollotto con un filo d’olio 16 , aggiungete i pomodorini interi 17 e alzando la fiamma versate poca acqua (circa una tazzina da caffè) 18 .",
+      "Abbassate la fiamma e iniziate a schiacciare i pomodorini. A fiamma media aggiungete le zucchine, le carote 19 e le olive 20 . Salate e pepate il condimento e aggiungete un’altra tazzina da caffè d’acqua. Abbassate nuovamente la fiamma e fate cuocere il condimento per circa 20 minuti, avendo cura di aggiungere ancora un po’ d’acqua se il condimento dovesse asciugarsi troppo 21 . Intanto ponete sul fuoco una pentola colma di acqua salata che servirà per la cottura della pasta.",
+      "Trascorso il tempo di cottura del condimento, spegnete la fiamma e aggiungete il salmone affumicato spezzettato con le mani 22 (il salmone si aggiunge a fiamma spenta perché basterà che sfrutti il calore del condimento), poi profumate con le foglioline di basilico e di menta 23 . Cuocete la pasta 24 per circa 4-5 minuti al massimo",
+      "e scolatela direttamente nella padella per unirla al condimento 25 . Saltatela a fiamma dolce, aggiungendo mezzo mestolo d’acqua di cottura 26 . Servite la vostra pasta con del pepe nero e un filo d’olio di oliva 27 ."
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Medio",
+    "imported_at": "2026-12-07T16:14:05.117203+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_def_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_13-15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_16-18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_19-21.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_22-24.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_25-27.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta alla spirulina iniziate preparando la pasta fresca: setacciate la farina in una ciotola, aggiungete poi la spirulina e le uova.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_def_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Impastate fino ad amalgamare per bene gli ingredienti. Infarinate il piano di lavoro e continuate a lavorare qui la pasta. Formate una palla e avvolgetela con la pellicola. Lasciate riposare l’impasto in frigorifero per almeno 30 minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Trascorsi i 30 minuti di riposo della pasta, trasferite il panetto su un piano ben infarinato e stendetelo con un mattarello fino a raggiungere 1 millimetro di spessore (non lesinate, al bisogno, con la quantità di farina poiché la spirulina tende a inumidire parecchio l’impasto). Aggiungete altra farina sulla superficie della sfoglia che avrete tirato,",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "arrotolatela per creare un salsicciotto e poi con un tarocco o un coltello a lama liscia realizzate delle tagliatelle di mezzo centimetro di spessore. Srotolate le vostre tagliatelle e adagiatele su un vassoio.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Ora occupatevi del condimento: tagliate a rondelle il cipollotto, le carote precedentemente pelate e le zucchine.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_13-15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "In una padella fate soffriggere dolcemente per qualche minuto il cipollotto con un filo d’olio, aggiungete i pomodorini interi e alzando la fiamma versate poca acqua (circa una tazzina da caffè).",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_16-18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Abbassate la fiamma e iniziate a schiacciare i pomodorini. A fiamma media aggiungete le zucchine, le carote e le olive. Salate e pepate il condimento e aggiungete un’altra tazzina da caffè d’acqua. Abbassate nuovamente la fiamma e fate cuocere il condimento per circa 20 minuti, avendo cura di aggiungere ancora un po’ d’acqua se il condimento dovesse asciugarsi troppo. Intanto ponete sul fuoco una pentola colma di acqua salata che servirà per la cottura della pasta.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_19-21.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Trascorso il tempo di cottura del condimento, spegnete la fiamma e aggiungete il salmone affumicato spezzettato con le mani (il salmone si aggiunge a fiamma spenta perché basterà che sfrutti il calore del condimento), poi profumate con le foglioline di basilico e di menta. Cuocete la pasta per circa 4-5 minuti al massimo",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_22-24.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e scolatela direttamente nella padella per unirla al condimento. Saltatela a fiamma dolce, aggiungendo mezzo mestolo d’acqua di cottura. Servite la vostra pasta con del pepe nero e un filo d’olio di oliva.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/178/17858/17858_pasta_alla_spirulina_strip_25-27.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-alla-spirulina.html",
+      "source_hash": "caae375df6f4e6967af45b56806ae622772385afe9a600f84690a87a063bf280",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-07T16:14:38.202401+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 9,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-07T16:14:38.202424+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/ricette/178/17858/foto_hd/hd650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-07T16:15:14.714253+00:00"
+    },
+    "source_cook_minutes": 25,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:01.111466+00:00"
+  },
+  {
+    "id": 24496050505041,
+    "name": "Peposo",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Secondo",
+    "time": 260,
+    "ingredients_display": [
+      "Cappello del prete 1400 g",
+      "Vino rosso (Chianti) 500 g",
+      "Pepe nero in grani 10",
+      "Aglio 4 spicchi",
+      "Olio extravergine d'oliva q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Peposo.html",
+    "image_url": "https://www.giallozafferano.it/images/226-22667/Peposo_780x520_wm.jpg",
+    "servings": 6,
+    "kcal": 447.1,
+    "protein": null,
+    "carbs": 3.2,
+    "fats": 18.6,
+    "cost": null,
+    "ingredients": [
+      [
+        "Cappello del prete",
+        1400,
+        "g"
+      ],
+      [
+        "Vino rosso (Chianti)",
+        500,
+        "g"
+      ],
+      [
+        "Pepe nero in grani",
+        10,
+        "pezzi"
+      ],
+      [
+        "Aglio",
+        4,
+        "spicchi"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare il peposo come prima cosa sistemate i granelli di pepe in una garza e realizzate un pacchettino chiudendolo con dello spago. Passate ora alla carne, tagliatela prima a fette spesse circa 3 cm",
+      "e poi a listarelle lunghe 4 cm. Non rifilate la carne dal grasso, a meno che non sia eccessivo. Ponete sul fuoco una pentola, possibilmente di ghisa, aggiungete la carne, gli spicchi d'aglio sbucciati",
+      "e la garza con il pepe. Mescolate e rosolate la carne per almeno 10 minuti. A questo punto versate il vino rosso",
+      "e coprite con il coperchio. Lasciate cuocere a fiamma bassa per 2 ore. Togliete quindi il coperchio regolate di sale, mescolate e lasciate cuocere per altre due ore sempre a fiamma bassa, mescolando di tanto in tanto.",
+      "Quando il sughetto si sarà ritirato eliminate la garza con il pepe. Il vostro peposo è pronto, assaggiate la carne per verificarne la cottura, se dovesse essere necessario regolate di sale e servitelo."
+    ],
+    "steps_raw": [
+      "Per preparare il peposo come prima cosa sistemate i granelli di pepe in una garza 1 e realizzate un pacchettino chiudendolo con dello spago 2 . Passate ora alla carne, tagliatela prima a fette spesse circa 3 cm 3",
+      "e poi a listarelle lunghe 4 cm 4 . Non rifilate la carne dal grasso, a meno che non sia eccessivo. Ponete sul fuoco una pentola, possibilmente di ghisa, aggiungete la carne 5 , gli spicchi d'aglio sbucciati 6",
+      "e la garza con il pepe 7 . Mescolate 8 e rosolate la carne per almeno 10 minuti. A questo punto versate il vino rosso 9",
+      "e coprite con il coperchio 10 . Lasciate cuocere a fiamma bassa per 2 ore. Togliete quindi il coperchio regolate di sale 11 , mescolate 12 e lasciate cuocere per altre due ore sempre a fiamma bassa, mescolando di tanto in tanto.",
+      "Quando il sughetto si sarà ritirato eliminate la garza con il pepe 13 . Il vostro peposo è pronto 14 , assaggiate la carne per verificarne la cottura, se dovesse essere necessario regolate di sale e servitelo 15 ."
+    ],
+    "needs_review": false,
+    "source_category": "Secondi piatti",
+    "source_cost": "Medio",
+    "imported_at": "2026-12-07T16:14:08.030575+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Secondo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Secondi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Secondo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_15.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare il peposo come prima cosa sistemate i granelli di pepe in una garza e realizzate un pacchettino chiudendolo con dello spago. Passate ora alla carne, tagliatela prima a fette spesse circa 3 cm",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e poi a listarelle lunghe 4 cm. Non rifilate la carne dal grasso, a meno che non sia eccessivo. Ponete sul fuoco una pentola, possibilmente di ghisa, aggiungete la carne, gli spicchi d'aglio sbucciati",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e la garza con il pepe. Mescolate e rosolate la carne per almeno 10 minuti. A questo punto versate il vino rosso",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e coprite con il coperchio. Lasciate cuocere a fiamma bassa per 2 ore. Togliete quindi il coperchio regolate di sale, mescolate e lasciate cuocere per altre due ore sempre a fiamma bassa, mescolando di tanto in tanto.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Quando il sughetto si sarà ritirato eliminate la garza con il pepe. Il vostro peposo è pronto, assaggiate la carne per verificarne la cottura, se dovesse essere necessario regolate di sale e servitelo.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/226/22667/peposo_15.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Peposo.html",
+      "source_hash": "99c7d6253fc91188f44d87e0fbb166f673c79b23df3dd08692733e240b0f4e55",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-07T16:14:46.345409+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 5,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-07T16:14:46.345429+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/226-22667/Peposo_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-07T16:15:14.714253+00:00"
+    },
+    "source_cook_minutes": 240,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T22:59:58.286991+00:00"
+  },
+  {
+    "id": 161659141958163,
+    "name": "Pasta alla pizzaiola",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 70,
+    "ingredients_display": [
+      "Rigatoni 320 g",
+      "Passata di pomodoro 1 kg",
+      "Mozzarella per pizza 250 g",
+      "Parmigiano Reggiano DOP (da grattugiare) 100 g",
+      "Aglio 1 spicchio",
+      "Basilico q.b.",
+      "Origano secco q.b.",
+      "Olio extravergine d'oliva 30 g",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-alla-pizzaiola.html",
+    "image_url": "https://www.giallozafferano.it/images/305-30595/Pasta-alla-pizzaiola_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 746.1,
+    "protein": null,
+    "carbs": 85.2,
+    "fats": 29.3,
+    "cost": null,
+    "ingredients": [
+      [
+        "Rigatoni",
+        320,
+        "g"
+      ],
+      [
+        "Passata di pomodoro",
+        1,
+        "kg"
+      ],
+      [
+        "Mozzarella per pizza",
+        250,
+        "g"
+      ],
+      [
+        "Parmigiano Reggiano DOP (da grattugiare)",
+        100,
+        "g"
+      ],
+      [
+        "Aglio",
+        1,
+        "spicchio"
+      ],
+      [
+        "Basilico",
+        null,
+        "q.b."
+      ],
+      [
+        "Origano secco",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        30,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta alla pizzaiola per prima cosa lasciate soffriggere uno spicchio d’aglio con un giro d’olio in una padella. Versate la passata di pomodoro, salate e pepate.",
+      "Aromatizzate con il basilico fresco e l’origano secco, poi coprite con il coperchio e cuocete a fuoco dolce per circa 30 minuti.",
+      "Verso la fine del tempo di cottura, lessate la pasta in acqua bollente salata. Scolate la pasta molto al dente e mettetela in una ciotola. A questo punto il sugo sarà cotto, quindi spegnete il fuoco ed eliminate l’aglio.",
+      "Versate il sugo nella ciotola con la pasta e mescolate per condirla uniformemente. Aggiungete metà del Parmigiano Reggiano grattugiato e metà della mozzarella sfilacciata.",
+      "Mescolate bene, poi trasferite la pasta così condita in una pirofila. Distribuite sulla superficie la mozzarella rimanente.",
+      "Cospargete anche il resto del formaggio grattugiato e condite con un filo d’olio. Cuocete in forno statico preriscaldato a 200° per 15 minuti, poi azionate la modalità grill e proseguite la cottura per altri 10 minuti. Sfornate e lasciate riposare per un paio di minuti prima di servire la vostra pasta alla pizzaiola!"
+    ],
+    "steps_raw": [
+      "Per preparare la pasta alla pizzaiola per prima cosa lasciate soffriggere uno spicchio d’aglio con un giro d’olio in una padella 1 . Versate la passata di pomodoro 2 , salate 3 e pepate.",
+      "Aromatizzate con il basilico fresco 4 e l’origano secco 5 , poi coprite con il coperchio 6 e cuocete a fuoco dolce per circa 30 minuti.",
+      "Verso la fine del tempo di cottura, lessate la pasta in acqua bollente salata 7 . Scolate la pasta molto al dente e mettetela in una ciotola 8 . A questo punto il sugo sarà cotto, quindi spegnete il fuoco ed eliminate l’aglio 9 .",
+      "Versate il sugo nella ciotola con la pasta 10 e mescolate per condirla uniformemente. Aggiungete metà del Parmigiano Reggiano grattugiato 11 e metà della mozzarella sfilacciata 12 .",
+      "Mescolate bene 13 , poi trasferite la pasta così condita in una pirofila 14 . Distribuite sulla superficie la mozzarella rimanente 15 .",
+      "Cospargete anche il resto del formaggio grattugiato 16 e condite con un filo d’olio. Cuocete in forno statico preriscaldato a 200° per 15 minuti, poi azionate la modalità grill e proseguite la cottura per altri 10 minuti 17 . Sfornate e lasciate riposare per un paio di minuti prima di servire la vostra pasta alla pizzaiola 18 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-07T16:14:17.386640+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Forno",
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_18.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta alla pizzaiola per prima cosa lasciate soffriggere uno spicchio d’aglio con un giro d’olio in una padella. Versate la passata di pomodoro, salate e pepate.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aromatizzate con il basilico fresco e l’origano secco, poi coprite con il coperchio e cuocete a fuoco dolce per circa 30 minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Verso la fine del tempo di cottura, lessate la pasta in acqua bollente salata. Scolate la pasta molto al dente e mettetela in una ciotola. A questo punto il sugo sarà cotto, quindi spegnete il fuoco ed eliminate l’aglio.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate il sugo nella ciotola con la pasta e mescolate per condirla uniformemente. Aggiungete metà del Parmigiano Reggiano grattugiato e metà della mozzarella sfilacciata.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mescolate bene, poi trasferite la pasta così condita in una pirofila. Distribuite sulla superficie la mozzarella rimanente.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Cospargete anche il resto del formaggio grattugiato e condite con un filo d’olio. Cuocete in forno statico preriscaldato a 200° per 15 minuti, poi azionate la modalità grill e proseguite la cottura per altri 10 minuti. Sfornate e lasciate riposare per un paio di minuti prima di servire la vostra pasta alla pizzaiola!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30595/pasta-alla-pizzaiola_18.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-alla-pizzaiola.html",
+      "source_hash": "9623acae762bf6f234d5c23d256292c39879ed16c6b14005ae45ed32f9c5f03b",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-07T16:14:35.480564+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 6,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-07T16:14:35.480586+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/305-30595/Pasta-alla-pizzaiola_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-07T16:15:14.714253+00:00"
+    },
+    "source_cook_minutes": 60,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:12.273743+00:00"
+  },
+  {
+    "id": 160495508885238,
+    "name": "Uova alla contadina",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Secondo",
+    "time": 30,
+    "ingredients_display": [
+      "Uova 4",
+      "Passata di pomodoro 300 g",
+      "Tomini 130 g",
+      "Rosmarino 3 rametti",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Uova-alla-contadina.html",
+    "image_url": "https://www.giallozafferano.it/images/221-22135/Uova-alla-contadina_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 224.7,
+    "protein": null,
+    "carbs": 8.3,
+    "fats": 15.7,
+    "cost": null,
+    "ingredients": [
+      [
+        "Uova",
+        4,
+        "pezzi"
+      ],
+      [
+        "Passata di pomodoro",
+        300,
+        "g"
+      ],
+      [
+        "Tomini",
+        130,
+        "g"
+      ],
+      [
+        "Rosmarino",
+        3,
+        "rametti"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Pe realizzare le uova alla contadina per prima cosa tagliate a cubetti il tomino, quindi prendete una pirofila da forno distribuite un primo strato di passata di pomodoro sul fondo, condite con un filo d’olio.",
+      "Ora adagiate nella teglia un uovo alla volta, per aiutarvi consigliamo di rompere l’uovo a parte in una ciotolina facendo attenzione a mantenere intatto il tuorlo. Adagiate le 4 uova una accanto all’altra e distribuite la restante parte di passata di pomodoro 6 salate e pepate.",
+      "Aggiungete i cubetti di tomino e profumate con i rametti di rosmarino. Cuocete in forno statico preriscaldato a 180° per 20-25 minuti, a seconda del grado di cottura delle uova desiderato. Trascorso il tempo di cottura, sfornate le vostre uova alla contadina e servitele calde."
+    ],
+    "steps_raw": [
+      "Pe realizzare le uova alla contadina per prima cosa tagliate a cubetti il tomino 1 , quindi prendete una pirofila da forno distribuite un primo strato di passata di pomodoro sul fondo 2 , condite con un filo d’olio 3 .",
+      "Ora adagiate nella teglia un uovo alla volta 4 , per aiutarvi consigliamo di rompere l’uovo a parte in una ciotolina facendo attenzione a mantenere intatto il tuorlo. Adagiate le 4 uova una accanto all’altra 5 e distribuite la restante parte di passata di pomodoro 6 salate e pepate.",
+      "Aggiungete i cubetti di tomino 7 e profumate con i rametti di rosmarino 8 . Cuocete in forno statico preriscaldato a 180° per 20-25 minuti, a seconda del grado di cottura delle uova desiderato. Trascorso il tempo di cottura, sfornate le vostre uova alla contadina e servitele calde 9 ."
+    ],
+    "needs_review": false,
+    "source_category": "Secondi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-07T16:14:20.063699+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Secondo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Secondi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Secondo",
+      "tools": [
+        "Forno"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/221/22135/1.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/221/22135/2.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/221/22135/3.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Pe realizzare le uova alla contadina per prima cosa tagliate a cubetti il tomino, quindi prendete una pirofila da forno distribuite un primo strato di passata di pomodoro sul fondo, condite con un filo d’olio.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/221/22135/1.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Ora adagiate nella teglia un uovo alla volta, per aiutarvi consigliamo di rompere l’uovo a parte in una ciotolina facendo attenzione a mantenere intatto il tuorlo. Adagiate le 4 uova una accanto all’altra e distribuite la restante parte di passata di pomodoro 6 salate e pepate.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/221/22135/2.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete i cubetti di tomino e profumate con i rametti di rosmarino. Cuocete in forno statico preriscaldato a 180° per 20-25 minuti, a seconda del grado di cottura delle uova desiderato. Trascorso il tempo di cottura, sfornate le vostre uova alla contadina e servitele calde.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/221/22135/3.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Uova-alla-contadina.html",
+      "source_hash": "b0ca7e233ed0bae64f6f92759a2bbc9943d715ab05b89a212d50468966bd7d88",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-07T16:14:51.775350+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 3,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-07T16:14:51.775374+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/ricette/221/22135/foto_hd/hd650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-07T16:15:14.714253+00:00"
+    },
+    "source_cook_minutes": 25,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:09.469435+00:00"
+  },
+  {
+    "id": 165504608449999,
+    "name": "Pasta alla paolina",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 25,
+    "ingredients_display": [
+      "Bucatini 320 g",
+      "Polpa di pomodoro 300 g",
+      "Pangrattato 100 g",
+      "Aglio 1 spicchio",
+      "Acciughe sott'olio 20 g",
+      "Chiodi di garofano 3",
+      "Cannella in polvere 1 cucchiaino",
+      "Basilico q.b.",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino 1 cucchiaino"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-alla-paolina.html",
+    "image_url": "https://www.giallozafferano.it/images/223-22352/Pasta-alla-paolina_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 412.9,
+    "protein": null,
+    "carbs": 75.9,
+    "fats": 5.3,
+    "cost": null,
+    "ingredients": [
+      [
+        "Bucatini",
+        320,
+        "g"
+      ],
+      [
+        "Polpa di pomodoro",
+        300,
+        "g"
+      ],
+      [
+        "Pangrattato",
+        100,
+        "g"
+      ],
+      [
+        "Aglio",
+        1,
+        "spicchio"
+      ],
+      [
+        "Acciughe sott'olio",
+        20,
+        "g"
+      ],
+      [
+        "Chiodi di garofano",
+        3,
+        "pezzi"
+      ],
+      [
+        "Cannella in polvere",
+        1,
+        "cucchiaini"
+      ],
+      [
+        "Basilico",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        1,
+        "cucchiaini"
+      ]
+    ],
+    "steps": [
+      "Per realizzare la pasta alla paolina prima cosa su un tagliere riducete in polvere i chiodi di garofano con l'aiuto di un batticarne e tenete da parte. In un pentolino scaldate un giro di olio.",
+      "Versate il pangrattato e tostatelo fino a doratura. In un’altra padella scaldate un filo di olio extra vergine d'oliva, poi aggiungete lo spicchio di aglio intero e fatelo rosolare.",
+      "Eliminate l’aglio e aggiungete le acciughe scolate. Scaldate a fuco moderato mescolando, fino a quando non si saranno sciolte.",
+      "Versate la polpa di pomodoro, aggiungete un cucchiaino di sale e i chiodi di garofano tritati.",
+      "Insaporite anche con un cucchiaino raso di cannella in polvere. Coprite con il coperchio e lasciate cuocere a fiamma bassa per circa 10 minuti. Intanto tritate le foglie di basilico.",
+      "Ponete sul fuoco un tegame colmo di acqua di cottura salata e quando raggiungerà il bollore versate gli spaghetti e cuocetela al dente. Quando il sugo sarà pronto, insaporite con il basilico. Scolate poi la pasta nel tegame con il sugo.",
+      "Mescolate e fate cuocere ancora un paio di minuti a fiamma bassissima. Versate la pasta in un piatto e spolverizzate con il pangrattato tostato. Completate la pasta alla Paolina con un pizzico di basilico tritato fresco, poi servitela ben calda."
+    ],
+    "steps_raw": [
+      "Per realizzare la pasta alla paolina prima cosa su un tagliere riducete in polvere i chiodi di garofano con l'aiuto di un batticarne 1 2 e tenete da parte. In un pentolino scaldate un giro di olio 3 .",
+      "Versate il pangrattato 4 e tostatelo fino a doratura 5 . In un’altra padella scaldate un filo di olio extra vergine d'oliva, poi aggiungete lo spicchio di aglio intero 6 e fatelo rosolare.",
+      "Eliminate l’aglio 7 e aggiungete le acciughe scolate 8 . Scaldate a fuco moderato mescolando, fino a quando non si saranno sciolte 9 .",
+      "Versate la polpa di pomodoro 10 , aggiungete un cucchiaino di sale 11 e i chiodi di garofano tritati 12 .",
+      "Insaporite anche con un cucchiaino raso di cannella in polvere 13 . Coprite con il coperchio 14 e lasciate cuocere a fiamma bassa per circa 10 minuti. Intanto tritate le foglie di basilico 15 .",
+      "Ponete sul fuoco un tegame colmo di acqua di cottura salata e quando raggiungerà il bollore versate gli spaghetti 16 e cuocetela al dente. Quando il sugo sarà pronto, insaporite con il basilico 17 . Scolate poi la pasta nel tegame con il sugo 18 .",
+      "Mescolate e fate cuocere ancora un paio di minuti a fiamma bassissima 19 . Versate la pasta in un piatto e spolverizzate con il pangrattato tostato 20 . Completate la pasta alla Paolina con un pizzico di basilico tritato fresco, poi servitela ben calda 21 ."
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-07T16:14:25.433310+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/223/22352/22352_pasta-alla-paolina_strip_13-15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_16-18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_19-21.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per realizzare la pasta alla paolina prima cosa su un tagliere riducete in polvere i chiodi di garofano con l'aiuto di un batticarne e tenete da parte. In un pentolino scaldate un giro di olio.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate il pangrattato e tostatelo fino a doratura. In un’altra padella scaldate un filo di olio extra vergine d'oliva, poi aggiungete lo spicchio di aglio intero e fatelo rosolare.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Eliminate l’aglio e aggiungete le acciughe scolate. Scaldate a fuco moderato mescolando, fino a quando non si saranno sciolte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate la polpa di pomodoro, aggiungete un cucchiaino di sale e i chiodi di garofano tritati.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Insaporite anche con un cucchiaino raso di cannella in polvere. Coprite con il coperchio e lasciate cuocere a fiamma bassa per circa 10 minuti. Intanto tritate le foglie di basilico.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/223/22352/22352_pasta-alla-paolina_strip_13-15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Ponete sul fuoco un tegame colmo di acqua di cottura salata e quando raggiungerà il bollore versate gli spaghetti e cuocetela al dente. Quando il sugo sarà pronto, insaporite con il basilico. Scolate poi la pasta nel tegame con il sugo.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_16-18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mescolate e fate cuocere ancora un paio di minuti a fiamma bassissima. Versate la pasta in un piatto e spolverizzate con il pangrattato tostato. Completate la pasta alla Paolina con un pizzico di basilico tritato fresco, poi servitela ben calda.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/223/22352/22072_pasta_alla_paolina_strip_19-21.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-alla-paolina.html",
+      "source_hash": "070fccf228f9406f192b73a6c15f0d1125a7a76c481ca2e820fd616167d0bd9d",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-07T16:14:32.760101+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 7,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-07T16:14:32.760121+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/ricette/223/22352/foto_hd/hd650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-07T16:15:14.714253+00:00"
+    },
+    "source_cook_minutes": 15,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:15.030097+00:00"
+  },
+  {
+    "id": 115844584789895,
+    "name": "Uova alla carrettiera",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Secondo",
+    "time": 25,
+    "ingredients_display": [
+      "Uova 4",
+      "Pangrattato 15 g",
+      "Pecorino Romano DOP 15 g",
+      "Aglio piccolo 1 spicchio",
+      "Prezzemolo q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Olio extravergine d'oliva q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Uova-alla-carrettiera.html",
+    "image_url": "https://www.giallozafferano.it/images/265-26585/Uova-alla-carrettiera_780x520_wm.jpg",
+    "servings": 2,
+    "kcal": 190.8,
+    "protein": null,
+    "carbs": 5.4,
+    "fats": 12.1,
+    "cost": null,
+    "ingredients": [
+      [
+        "Uova",
+        4,
+        "pezzi"
+      ],
+      [
+        "Pangrattato",
+        15,
+        "g"
+      ],
+      [
+        "Pecorino Romano DOP",
+        15,
+        "g"
+      ],
+      [
+        "Aglio piccolo",
+        1,
+        "spicchio"
+      ],
+      [
+        "Prezzemolo",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare le uova alla carrettiera come prima cosa tritate finemente l'aglio e unitelo al pangrattato in una ciotola. Aggiungete il sale.",
+      "Unite anche il pepe e mescolate. Prendete il prezzemolo, tritate le foglie e lasciate insaporire i gambi in una padella con un filo d'olio. Estraete poi i gambi di prezzemolo dopo 1-2 minuti.",
+      "Aggiungete il pangrattato e mescolate con un mestolo di legno. Cuocete pochi minuti sino a che non risulterà ben tostato e leggermente abbrustolito. Trasferitelo poi in una ciotola.",
+      "Aggiungete poi il Pecorino, il prezzemolo tritato, mescolate e tenete da parte la vostra panatura.",
+      "In una padella scaldate un po’ d’olio e poi rompete le uova in una ciotola prima di versarle in padella. Unite subito la panatura, distribuendola in maniera uniforme sulle uova e lasciate cuocere 2-3 minuti a fiamma non troppo alta. Servite a piacere con del pane."
+    ],
+    "steps_raw": [
+      "Per preparare le uova alla carrettiera come prima cosa tritate finemente l'aglio 1 e unitelo al pangrattato in una ciotola. Aggiungete il sale 3 .",
+      "Unite anche il pepe e mescolate 4 . Prendete il prezzemolo, tritate le foglie e lasciate insaporire i gambi in una padella con un filo d'olio 5 . Estraete poi i gambi di prezzemolo dopo 1-2 minuti 6 .",
+      "Aggiungete il pangrattato 7 e mescolate con un mestolo di legno 8 . Cuocete pochi minuti sino a che non risulterà ben tostato e leggermente abbrustolito. Trasferitelo poi in una ciotola 9 .",
+      "Aggiungete poi il Pecorino 10 , il prezzemolo tritato 11 , mescolate 12 e tenete da parte la vostra panatura.",
+      "In una padella scaldate un po’ d’olio e poi rompete le uova in una ciotola prima di versarle in padella 14 . Unite subito la panatura, distribuendola in maniera uniforme sulle uova 14 e lasciate cuocere 2-3 minuti a fiamma non troppo alta 15 . Servite a piacere con del pane."
+    ],
+    "needs_review": false,
+    "source_category": "Secondi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-07T16:14:28.583087+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Secondo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Secondi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Secondo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_15.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare le uova alla carrettiera come prima cosa tritate finemente l'aglio e unitelo al pangrattato in una ciotola. Aggiungete il sale.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Unite anche il pepe e mescolate. Prendete il prezzemolo, tritate le foglie e lasciate insaporire i gambi in una padella con un filo d'olio. Estraete poi i gambi di prezzemolo dopo 1-2 minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete il pangrattato e mescolate con un mestolo di legno. Cuocete pochi minuti sino a che non risulterà ben tostato e leggermente abbrustolito. Trasferitelo poi in una ciotola.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete poi il Pecorino, il prezzemolo tritato, mescolate e tenete da parte la vostra panatura.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "In una padella scaldate un po’ d’olio e poi rompete le uova in una ciotola prima di versarle in padella. Unite subito la panatura, distribuendola in maniera uniforme sulle uova 14 e lasciate cuocere 2-3 minuti a fiamma non troppo alta. Servite a piacere con del pane.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/265/26585/uova-alla-carrettiera_15.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Uova-alla-carrettiera.html",
+      "source_hash": "0ecfc79c450f007915572a9097f0d676124197f8387593a81178d0c6ce7daabe",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-07T16:14:49.062855+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 5,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-07T16:14:49.062878+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/265-26585/Uova-alla-carrettiera_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-07T16:15:14.714253+00:00"
+    },
+    "source_cook_minutes": 10,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:06.649698+00:00"
+  },
+  {
+    "id": 244256866668840,
+    "name": "Peperoni ripieni senza carne al forno",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Secondo",
+    "time": 70,
+    "ingredients_display": [
+      "Peperoni verdi 2",
+      "Pane mollica 200 g",
+      "Provola 100 g",
+      "Parmigiano Reggiano DOP (da grattugiare) 50 g",
+      "Olive taggiasche denocciolate 50 g",
+      "Capperi sotto sale 15 g",
+      "Uova 2",
+      "Basilico q.b.",
+      "Prezzemolo q.b.",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino q.b.",
+      "Pangrattato 20 g",
+      "Parmigiano Reggiano DOP (da grattugiare) 10 g"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Peperoni-ripieni-senza-carne.html",
+    "image_url": "https://www.giallozafferano.it/images/304-30478/Peperoni-ripieni-senza-carne_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 367.6,
+    "protein": null,
+    "carbs": 31.8,
+    "fats": 17.4,
+    "cost": null,
+    "ingredients": [
+      [
+        "Peperoni verdi",
+        2,
+        "pezzi"
+      ],
+      [
+        "Pane mollica",
+        200,
+        "g"
+      ],
+      [
+        "Provola",
+        100,
+        "g"
+      ],
+      [
+        "Parmigiano Reggiano DOP (da grattugiare)",
+        50,
+        "g"
+      ],
+      [
+        "Olive taggiasche denocciolate",
+        50,
+        "g"
+      ],
+      [
+        "Capperi sotto sale",
+        15,
+        "g"
+      ],
+      [
+        "Uova",
+        2,
+        "pezzi"
+      ],
+      [
+        "Basilico",
+        null,
+        "q.b."
+      ],
+      [
+        "Prezzemolo",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pangrattato",
+        20,
+        "g"
+      ],
+      [
+        "Parmigiano Reggiano DOP (da grattugiare)",
+        10,
+        "g"
+      ]
+    ],
+    "steps": [
+      "Per preparare i peperoni ripieni senza carne, per prima cosa eliminate la crosta dal pane e tagliate la mollica a cubotti. Trasferite il pane in un mixer insieme alle foglie di basilico e di prezzemolo.",
+      "Versate le uova e frullate per ottenere un composto omogeneo. A questo punto unite i capperi dissalati.",
+      "Aggiungete anche le olive, il Parmigiano Reggiano grattugiato e un pizzico di sale.",
+      "Infine unite la provola tagliata a piccoli cubetti. Mescolate bene per amalgamare il tutto.",
+      "Passate ai peperoni: divideteli a metà, poi rifinite i bordi ed eliminate semi e filamenti interni. Adagiate i peperoni in una teglia abbastanza capiente da contenerli e farciteli con il ripieno.",
+      "Spolverizzate la superficie con il pangrattato e condite con un filo d’olio, poi aggiungete anche il formaggio grattugiato.",
+      "Coprite la teglia con l’alluminio e cuocete in forno statico a 190° per 30 minuti, poi rimuovete l’alluminio e proseguite la cottura a 210° in modalità grill per altri 10 minuti. Sfornate e guarnite con prezzemolo fresco a piacere. I vostri peperoni ripieni senza carne sono pronti per essere serviti!"
+    ],
+    "steps_raw": [
+      "Per preparare i peperoni ripieni senza carne, per prima cosa eliminate la crosta dal pane e tagliate la mollica a cubotti. Trasferite il pane in un mixer 1 insieme alle foglie di basilico 2 e di prezzemolo 3 .",
+      "Versate le uova 4 e frullate 5 per ottenere un composto omogeneo. A questo punto unite i capperi dissalati 6 .",
+      "Aggiungete anche le olive 7 , il Parmigiano Reggiano grattugiato 8 e un pizzico di sale 9 .",
+      "Infine unite la provola tagliata a piccoli cubetti 10 . Mescolate bene 11 per amalgamare il tutto 12 .",
+      "Passate ai peperoni: divideteli a metà 13 , poi rifinite i bordi ed eliminate semi e filamenti interni 14 . Adagiate i peperoni in una teglia abbastanza capiente da contenerli e farciteli con il ripieno 15 .",
+      "Spolverizzate la superficie con il pangrattato 16 e condite con un filo d’olio 17 , poi aggiungete anche il formaggio grattugiato 18 .",
+      "Coprite la teglia con l’alluminio 19 e cuocete in forno statico a 190° per 30 minuti, poi rimuovete l’alluminio e proseguite la cottura a 210° in modalità grill per altri 10 minuti. Sfornate e guarnite con prezzemolo fresco a piacere 20 . I vostri peperoni ripieni senza carne sono pronti per essere serviti 21 !"
+    ],
+    "needs_review": false,
+    "source_category": "Secondi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-07T16:14:31.390966+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Secondo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Secondi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Secondo",
+      "tools": [
+        "Forno"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_19.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_20.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_21.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare i peperoni ripieni senza carne, per prima cosa eliminate la crosta dal pane e tagliate la mollica a cubotti. Trasferite il pane in un mixer insieme alle foglie di basilico e di prezzemolo.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate le uova e frullate per ottenere un composto omogeneo. A questo punto unite i capperi dissalati.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete anche le olive, il Parmigiano Reggiano grattugiato e un pizzico di sale.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Infine unite la provola tagliata a piccoli cubetti. Mescolate bene per amalgamare il tutto.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Passate ai peperoni: divideteli a metà, poi rifinite i bordi ed eliminate semi e filamenti interni. Adagiate i peperoni in una teglia abbastanza capiente da contenerli e farciteli con il ripieno.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Spolverizzate la superficie con il pangrattato e condite con un filo d’olio, poi aggiungete anche il formaggio grattugiato.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Coprite la teglia con l’alluminio e cuocete in forno statico a 190° per 30 minuti, poi rimuovete l’alluminio e proseguite la cottura a 210° in modalità grill per altri 10 minuti. Sfornate e guarnite con prezzemolo fresco a piacere. I vostri peperoni ripieni senza carne sono pronti per essere serviti!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_19.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_20.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/304/30478/peperoni-ripieni-senza-carne_21.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Peperoni-ripieni-senza-carne.html",
+      "source_hash": "e899f93b0c8b3a8e2ab4a31ff2501c67ff258dd43371cc712fa4947177181d7b",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-07T16:14:40.921907+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 7,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-07T16:14:40.921929+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/304-30478/Peperoni-ripieni-senza-carne_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-07T16:15:14.714253+00:00"
+    },
+    "source_cook_minutes": 40,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-07T23:00:17.759279+00:00"
   }
 ]

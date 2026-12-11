@@ -92062,7 +92062,10 @@
       "precedente": "https://www.giallozafferano.it/images/163-16327/Pasta-alla-zucca-gorgonzola-e-amaretto_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-10T20:12:20.608449+00:00"
-    }
+    },
+    "source_cook_minutes": 35,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-11T02:44:07.575951+00:00"
   },
   {
     "id": 259114036460871,
@@ -92300,7 +92303,10 @@
       "precedente": "https://www.giallozafferano.it/images/234-23450/Uova-alla-flamenca_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-10T20:12:20.608449+00:00"
-    }
+    },
+    "source_cook_minutes": 50,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-11T02:44:18.494260+00:00"
   },
   {
     "id": 7504210059067,
@@ -92514,7 +92520,10 @@
       "precedente": "https://www.giallozafferano.it/images/158-15834/Peperoni-ripieni-di-riso_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-10T20:12:20.608449+00:00"
-    }
+    },
+    "source_cook_minutes": 65,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-11T02:43:58.462655+00:00"
   },
   {
     "id": 229282958422506,
@@ -92709,7 +92718,10 @@
       "precedente": "https://www.giallozafferano.it/images/219-21901/Pasta-alla-zozzona_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-10T20:12:20.608449+00:00"
-    }
+    },
+    "source_cook_minutes": 25,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-11T02:44:15.777447+00:00"
   },
   {
     "id": 139805301345274,
@@ -93095,7 +93107,10 @@
       "precedente": "https://www.giallozafferano.it/images/298-29889/Pasta-alla-vignarola_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-10T20:12:20.608449+00:00"
-    }
+    },
+    "source_cook_minutes": 30,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-11T02:44:13.017888+00:00"
   },
   {
     "id": 341295488162,
@@ -93333,7 +93348,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/179/17921/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-10T20:12:20.608449+00:00"
-    }
+    },
+    "source_cook_minutes": 55,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-11T02:43:55.691951+00:00"
   },
   {
     "id": 186401352203052,
@@ -93564,7 +93582,10 @@
       "precedente": "https://www.giallozafferano.it/images/178-17824/Pasta-alla-vesuviana_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-10T20:12:20.608449+00:00"
-    }
+    },
+    "source_cook_minutes": 25,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-11T02:44:10.260866+00:00"
   },
   {
     "id": 141839282999298,
@@ -93818,7 +93839,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/213/21382/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-10T20:12:20.608449+00:00"
-    }
+    },
+    "source_cook_minutes": 50,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-11T02:44:04.815124+00:00"
   },
   {
     "id": 39053101737436,
@@ -94044,6 +94068,9 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/221/22139/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-10T20:12:20.608449+00:00"
-    }
+    },
+    "source_cook_minutes": 60,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-11T02:44:01.615974+00:00"
   }
 ]

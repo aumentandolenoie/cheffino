@@ -81037,9 +81037,9 @@
     "media_extraction": {
       "status": "unknown",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-broccoli.html",
-      "source_hash": "707a158f5a12fdfadcfafe19bdb624738737493a5caaf3fe1222654f3b3a8c19",
+      "source_hash": "963363737eb8d7c8c1cee05d619aa96d9c631d29f426957a204fac0f30a1869b",
       "method": null,
-      "checked_at": "2026-12-04T05:34:15.431664+00:00",
+      "checked_at": "2026-12-12T02:35:52.905406+00:00",
       "existing_preserved": false,
       "candidate_differs": false,
       "updated": false,
@@ -81049,7 +81049,7 @@
     },
     "images_import_version": 12,
     "media_extraction_version": 12,
-    "step_images_checked_at": "2026-12-04T05:34:15.431685+00:00",
+    "step_images_checked_at": "2026-12-12T02:35:52.905429+00:00",
     "copertina_verifica": {
       "esito": "ok",
       "verificata_il": "2026-11-19T13:53:52.219455+00:00"
@@ -84386,9 +84386,9 @@
     "media_extraction": {
       "status": "unknown",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-asparagi-e-pancetta.html",
-      "source_hash": "9073cceca5ccf8213f7adc45eb0b7f1bfc5d253358172250c6e0e9bf1ab4141f",
+      "source_hash": "4eadbee0eb8e32a546adbeefa99da3ca7c4ca9753bb28159514b36dcd48058f9",
       "method": null,
-      "checked_at": "2026-12-04T05:34:12.537359+00:00",
+      "checked_at": "2026-12-12T02:35:50.168967+00:00",
       "existing_preserved": false,
       "candidate_differs": false,
       "updated": false,
@@ -84398,7 +84398,7 @@
     },
     "images_import_version": 12,
     "media_extraction_version": 12,
-    "step_images_checked_at": "2026-12-04T05:34:12.537379+00:00",
+    "step_images_checked_at": "2026-12-12T02:35:50.168984+00:00",
     "copertina_verifica": {
       "esito": "ok",
       "verificata_il": "2026-11-26T14:26:15.269936+00:00"

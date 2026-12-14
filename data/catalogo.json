@@ -91134,9 +91134,9 @@
     "media_extraction": {
       "status": "unknown",
       "source_url": "https://ricette.giallozafferano.it/Peperoni-ripieni-vegetariani.html",
-      "source_hash": "452cd2cbf46246f0b91f09ec98b51dc5f5a88da733814e63622a714eb5c2021c",
+      "source_hash": "46066c27c8929a387d550f43205a871c5f75666e53fabc956e01b1cd620370b7",
       "method": null,
-      "checked_at": "2026-12-07T16:14:43.637743+00:00",
+      "checked_at": "2026-12-14T21:35:12.708696+00:00",
       "existing_preserved": false,
       "candidate_differs": false,
       "updated": false,
@@ -91146,7 +91146,7 @@
     },
     "images_import_version": 12,
     "media_extraction_version": 12,
-    "step_images_checked_at": "2026-12-07T16:14:43.637767+00:00",
+    "step_images_checked_at": "2026-12-14T21:35:12.708709+00:00",
     "copertina_verifica": {
       "esito": "ok",
       "verificata_il": "2026-12-07T16:15:14.714253+00:00"
@@ -94072,5 +94072,1913 @@
     "source_cook_minutes": 60,
     "source_sync_version": 1,
     "source_synced_at": "2026-12-11T02:44:01.615974+00:00"
+  },
+  {
+    "id": 214836557606431,
+    "name": "Pasta alla crema di porri e patate con speck croccante",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 45,
+    "ingredients_display": [
+      "Mezze Maniche Rigate 320 g",
+      "Porri ½",
+      "Patate 150 g",
+      "Speck 130 g",
+      "Latte intero 200 g",
+      "Prezzemolo q.b.",
+      "Sale fino q.b.",
+      "Olio extravergine d'oliva q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-alla-crema-di-porri-e-patate-con-speck-croccante.html",
+    "image_url": "https://www.giallozafferano.it/images/220-22044/Pasta-alla-crema-di-porri-e-patate-con-speck-croccante_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 452.5,
+    "protein": null,
+    "carbs": 70.5,
+    "fats": 8.5,
+    "cost": null,
+    "ingredients": [
+      [
+        "Mezze Maniche Rigate",
+        320,
+        "g"
+      ],
+      [
+        "Porri",
+        0.5,
+        "pezzi"
+      ],
+      [
+        "Patate",
+        150,
+        "g"
+      ],
+      [
+        "Speck",
+        130,
+        "g"
+      ],
+      [
+        "Latte intero",
+        200,
+        "g"
+      ],
+      [
+        "Prezzemolo",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta alla crema di porri e patate con speck croccante iniziate mondando e il porro. Affettatelo a rondelle sottili e poi passate alle patate, sbucciate anche queste.",
+      "Riducetele a cubetti molto piccoli per facilitare la cottura in breve tempo. Ponete sul fuoco una padella con un giro d'olio, fate scaldare leggermente, quindi versate i porri e poi le patate. Lasciate rosolare il tutto per un paio di minuti.",
+      "È il momento di aggiungere il latte, così potrete prolungare la cottura per altri 8-10 minuti. Regolate di sale. Quando le verdure saranno cotte trasferitele nel boccale di un mixer",
+      "e azionatelo fino ad ottenere una crema liscia. Tornate ai fornelli, in una padella antiaderente versate lo speck tagliato a striscioline larghe circa 1 cm.",
+      "Scottatele per renderle croccanti e dorate e passate alla cottura della pasta in acqua bollente e salata. Scolate le mezze maniche in una padella, aggiungete la crema di porri",
+      "e mescolate a fiamma spenta aggiungendo anche le strisciolne di speck. Ultimo tocco sminuzzate il prezzemolo e aggiungetelo direttamente sui piatti della vostra pasta alla crema di porri e patate con speck croccante!"
+    ],
+    "steps_raw": [
+      "Per preparare la pasta alla crema di porri e patate con speck croccante iniziate mondando e il porro 1 . Affettatelo a rondelle sottili 2 e poi passate alle patate, sbucciate anche queste 3 .",
+      "Riducetele a cubetti molto piccoli per facilitare la cottura in breve tempo 4 . Ponete sul fuoco una padella con un giro d'olio, fate scaldare leggermente, quindi versate i porri 5 e poi le patate 6 . Lasciate rosolare il tutto per un paio di minuti.",
+      "È il momento di aggiungere il latte 7 , così potrete prolungare la cottura per altri 8-10 minuti. Regolate di sale 8 . Quando le verdure saranno cotte trasferitele nel boccale di un mixer 9",
+      "e azionatelo 10 fino ad ottenere una crema liscia 11 . Tornate ai fornelli, in una padella antiaderente versate lo speck tagliato a striscioline larghe circa 1 cm 12 .",
+      "Scottatele per renderle croccanti e dorate 13 e passate alla cottura della pasta in acqua bollente e salata. Scolate le mezze maniche in una padella 14 , aggiungete la crema di porri 15",
+      "e mescolate a fiamma spenta aggiungendo anche le strisciolne di speck 16 . Ultimo tocco sminuzzate il prezzemolo 17 e aggiungetelo direttamente sui piatti della vostra pasta alla crema di porri e patate con speck croccante 18 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Medio",
+    "imported_at": "2026-12-14T21:34:35.714522+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_13-15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_16-18.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta alla crema di porri e patate con speck croccante iniziate mondando e il porro. Affettatelo a rondelle sottili e poi passate alle patate, sbucciate anche queste.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Riducetele a cubetti molto piccoli per facilitare la cottura in breve tempo. Ponete sul fuoco una padella con un giro d'olio, fate scaldare leggermente, quindi versate i porri e poi le patate. Lasciate rosolare il tutto per un paio di minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "È il momento di aggiungere il latte, così potrete prolungare la cottura per altri 8-10 minuti. Regolate di sale. Quando le verdure saranno cotte trasferitele nel boccale di un mixer",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e azionatelo fino ad ottenere una crema liscia. Tornate ai fornelli, in una padella antiaderente versate lo speck tagliato a striscioline larghe circa 1 cm.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Scottatele per renderle croccanti e dorate e passate alla cottura della pasta in acqua bollente e salata. Scolate le mezze maniche in una padella, aggiungete la crema di porri",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_13-15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e mescolate a fiamma spenta aggiungendo anche le strisciolne di speck. Ultimo tocco sminuzzate il prezzemolo e aggiungetelo direttamente sui piatti della vostra pasta alla crema di porri e patate con speck croccante!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/220/22044/22044_pasta_sciattella_strip_16-18.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-alla-crema-di-porri-e-patate-con-speck-croccante.html",
+      "source_hash": "014d31621de5aa45759b042d6c229d912e950d3b8e7e85f179c87f9b5f760ec1",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-14T21:35:09.712086+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 6,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-14T21:35:09.712101+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/220-22044/Pasta-alla-crema-di-porri-e-patate-con-speck-croccante_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-14T21:35:52.018836+00:00"
+    }
+  },
+  {
+    "id": 260976780353311,
+    "name": "Tonno in padella",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Secondo",
+    "time": 21,
+    "ingredients_display": [
+      "Filetti di tonno (2 da 200 g) 400 g",
+      "Aglio 1 spicchio",
+      "Pomodori di Pachino 12",
+      "Prezzemolo 1 mazzetto",
+      "Olio extravergine d'oliva q.b.",
+      "Olive taggiasche 40 g",
+      "Capperi sotto sale 10 g",
+      "Vino bianco 50 g",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Tonno-in-padella.html",
+    "image_url": "https://www.giallozafferano.it/images/299-29906/Tonno-in-padella_780x520_wm.jpg",
+    "servings": 2,
+    "kcal": null,
+    "protein": null,
+    "carbs": null,
+    "fats": null,
+    "cost": null,
+    "ingredients": [
+      [
+        "Filetti di tonno (2 da 200 g)",
+        400,
+        "g"
+      ],
+      [
+        "Aglio",
+        1,
+        "spicchio"
+      ],
+      [
+        "Pomodori di Pachino",
+        12,
+        "pezzi"
+      ],
+      [
+        "Prezzemolo",
+        1,
+        "mazzetti"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Olive taggiasche",
+        40,
+        "g"
+      ],
+      [
+        "Capperi sotto sale",
+        10,
+        "g"
+      ],
+      [
+        "Vino bianco",
+        50,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare il tonno in padella per prima cosa tritate grossolanamente le olive taggiasche e i capperi dissalati. Lavate e dividete a metà i pomodorini. In una padella scaldate un giro d'olio con uno spicchio d'aglio in camicia.",
+      "Adagiate qui i filetti di tonno e rosolateli 3 minuti per ciascun lato. Sfumate con il vino bianco e lasciate evaporare l'alcol.",
+      "Versate i pomodorini, salate e pepate.",
+      "Completate con il trito di olive e capperi, quindi coprite con il coperchio e cuocete per 10 minuti a fiamma media. Una volta pronto, servite subito i filetti di tonno.",
+      "Completate con il sughetto di pomodorini e una spolverata di prezzemolo fresco tritato. Il vostro tonno in padella è pronto da gustare!"
+    ],
+    "steps_raw": [
+      "Per preparare il tonno in padella per prima cosa tritate grossolanamente le olive taggiasche e i capperi dissalati 1 . Lavate e dividete a metà i pomodorini 2 . In una padella scaldate un giro d'olio con uno spicchio d'aglio in camicia 3 .",
+      "Adagiate qui i filetti di tonno 4 e rosolateli 3 minuti per ciascun lato 5 . Sfumate con il vino bianco 6 e lasciate evaporare l'alcol.",
+      "Versate i pomodorini 7 , salate 8 e pepate 9 .",
+      "Completate con il trito di olive e capperi 10 , quindi coprite con il coperchio e cuocete per 10 minuti a fiamma media 11 . Una volta pronto, servite subito i filetti di tonno 12 .",
+      "Completate con il sughetto di pomodorini 13 e una spolverata di prezzemolo fresco tritato 14 . Il vostro tonno in padella è pronto da gustare 15 !"
+    ],
+    "needs_review": false,
+    "source_category": "Secondi piatti",
+    "source_cost": "Elevato",
+    "imported_at": "2026-12-14T21:34:38.675610+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Secondo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Secondi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Secondo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_15.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare il tonno in padella per prima cosa tritate grossolanamente le olive taggiasche e i capperi dissalati. Lavate e dividete a metà i pomodorini. In una padella scaldate un giro d'olio con uno spicchio d'aglio in camicia.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Adagiate qui i filetti di tonno e rosolateli 3 minuti per ciascun lato. Sfumate con il vino bianco e lasciate evaporare l'alcol.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate i pomodorini, salate e pepate.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Completate con il trito di olive e capperi, quindi coprite con il coperchio e cuocete per 10 minuti a fiamma media. Una volta pronto, servite subito i filetti di tonno.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Completate con il sughetto di pomodorini e una spolverata di prezzemolo fresco tritato. Il vostro tonno in padella è pronto da gustare!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/299/29906/tonno-in-padella_15.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Tonno-in-padella.html",
+      "source_hash": "55f794290a27ddf71f31774ebbc88cdc60aadc1c492aaf0ce02a025087d7bc74",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-14T21:35:21.086690+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 5,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-14T21:35:21.086710+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/299-29906/Tonno-in-padella_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-14T21:35:52.018836+00:00"
+    }
+  },
+  {
+    "id": 81533048159462,
+    "name": "Zuppa d'orzo verdure e curcuma",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 60,
+    "ingredients_display": [
+      "Acqua 2,5 l",
+      "Orzo perlato 200 g",
+      "Verza pulita 300 g",
+      "Cavolo nero pulito 250 g",
+      "Zucchine pulite 280 g",
+      "Piselli secchi 50 g",
+      "Scalogno 1",
+      "Curcuma in polvere 15 g",
+      "Scorza d'arancia 1",
+      "Olio extravergine d'oliva 20 g",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Zuppa-d-orzo-verdure-e-curcuma.html",
+    "image_url": "https://www.giallozafferano.it/images/174-17494/Zuppa-d-orzo-verdure-e-curcuma_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 307.5,
+    "protein": null,
+    "carbs": 55.6,
+    "fats": 6.8,
+    "cost": null,
+    "ingredients": [
+      [
+        "Acqua",
+        2.5,
+        "l"
+      ],
+      [
+        "Orzo perlato",
+        200,
+        "g"
+      ],
+      [
+        "Verza pulita",
+        300,
+        "g"
+      ],
+      [
+        "Cavolo nero pulito",
+        250,
+        "g"
+      ],
+      [
+        "Zucchine pulite",
+        280,
+        "g"
+      ],
+      [
+        "Piselli secchi",
+        50,
+        "g"
+      ],
+      [
+        "Scalogno",
+        1,
+        "pezzi"
+      ],
+      [
+        "Curcuma in polvere",
+        15,
+        "g"
+      ],
+      [
+        "Scorza d'arancia",
+        1,
+        "pezzi"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        20,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per realizzare la zuppa d’orzo verdure e curcuma, per prima cosa dividete a metà la verza, quindi tagliatela a listarelle e sciacquatela sotto l’acqua corrente: vi serviranno 300 g di verza pulita.",
+      "Fate lo stesso con il cavolo nero, quindi riducetelo a listarelle e lavate le foglie sotto l’acqua: ve ne occorreranno 250 g. Lavate, spuntate e tagliate a rondelle le zucchine (ve ne serviranno 280 g), poi mondate lo scalogno e affettatelo.",
+      "A parte sciacquate l’orzo perlato e lasciatelo scolare nel colino. In un tegame scaldate l’olio di oliva, unite lo scalogno e lasciatelo soffriggere a fiamma bassa per un paio di minuti. Unite poi il cavolo nero",
+      "e la verza, lasciateli appassire qualche istante quindi versate l’acqua fino a ricoprire le verdure, chiudete con il coperchio e cuocete per 2 minuti.",
+      "A questo punto unite anche le zucchine, l’orzo perlato e i piselli secchi.",
+      "Insaporite con la curcuma in polvere e mescolate gli ingredienti, quindi salate, coprite con il coperchio e cuocete per 45 minuti rimestando di tanto in tanto. In caso dovesse ridursi l’acqua durante la cottura, aggiungetene dell’altra all’occorrenza. Una volta che sarà pronta la zuppa,",
+      "servitela calda con un filo di olio di oliva a crudo, un pizzico di pepe e aromatizzate a piacere con della scorza di arancia. La vostra zuppa d’orzo verdure e curcuma è pronta da gustare."
+    ],
+    "steps_raw": [
+      "Per realizzare la zuppa d’orzo verdure e curcuma, per prima cosa dividete a metà la verza 1 , quindi tagliatela a listarelle 2 e sciacquatela sotto l’acqua corrente 3 : vi serviranno 300 g di verza pulita.",
+      "Fate lo stesso con il cavolo nero, quindi riducetelo a listarelle 4 e lavate le foglie sotto l’acqua: ve ne occorreranno 250 g. Lavate, spuntate e tagliate a rondelle le zucchine (ve ne serviranno 280 g) 5 , poi mondate lo scalogno e affettatelo 6 .",
+      "A parte sciacquate l’orzo perlato 7 e lasciatelo scolare nel colino. In un tegame scaldate l’olio di oliva, unite lo scalogno 8 e lasciatelo soffriggere a fiamma bassa per un paio di minuti. Unite poi il cavolo nero 9",
+      "e la verza 10 , lasciateli appassire qualche istante quindi versate l’acqua fino a ricoprire le verdure 11 , chiudete con il coperchio 12 e cuocete per 2 minuti.",
+      "A questo punto unite anche le zucchine 13 , l’orzo perlato 14 e i piselli secchi 15 .",
+      "Insaporite con la curcuma in polvere 16 e mescolate gli ingredienti, quindi salate, coprite con il coperchio 17 e cuocete per 45 minuti rimestando di tanto in tanto. In caso dovesse ridursi l’acqua durante la cottura, aggiungetene dell’altra all’occorrenza. Una volta che sarà pronta la zuppa 18 ,",
+      "servitela calda 19 con un filo di olio di oliva a crudo, un pizzico di pepe e aromatizzate a piacere con della scorza di arancia 20 . La vostra zuppa d’orzo verdure e curcuma è pronta da gustare 21 ."
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-14T21:34:41.525353+00:00",
+    "quantita_dedotte": [
+      {
+        "testo_fonte": "Scorza d'arancia 1",
+        "interpretato": [
+          "Scorza d'arancia",
+          1,
+          "pezzi"
+        ],
+        "regola": "agrumi_contati"
+      }
+    ],
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_13-15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_16-18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_19-21.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per realizzare la zuppa d’orzo verdure e curcuma, per prima cosa dividete a metà la verza, quindi tagliatela a listarelle e sciacquatela sotto l’acqua corrente: vi serviranno 300 g di verza pulita.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Fate lo stesso con il cavolo nero, quindi riducetelo a listarelle e lavate le foglie sotto l’acqua: ve ne occorreranno 250 g. Lavate, spuntate e tagliate a rondelle le zucchine (ve ne serviranno 280 g), poi mondate lo scalogno e affettatelo.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "A parte sciacquate l’orzo perlato e lasciatelo scolare nel colino. In un tegame scaldate l’olio di oliva, unite lo scalogno e lasciatelo soffriggere a fiamma bassa per un paio di minuti. Unite poi il cavolo nero",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e la verza, lasciateli appassire qualche istante quindi versate l’acqua fino a ricoprire le verdure, chiudete con il coperchio e cuocete per 2 minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "A questo punto unite anche le zucchine, l’orzo perlato e i piselli secchi.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_13-15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Insaporite con la curcuma in polvere e mescolate gli ingredienti, quindi salate, coprite con il coperchio e cuocete per 45 minuti rimestando di tanto in tanto. In caso dovesse ridursi l’acqua durante la cottura, aggiungetene dell’altra all’occorrenza. Una volta che sarà pronta la zuppa,",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_16-18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "servitela calda con un filo di olio di oliva a crudo, un pizzico di pepe e aromatizzate a piacere con della scorza di arancia. La vostra zuppa d’orzo verdure e curcuma è pronta da gustare.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/174/17494/17494_zuppa_orzo_verdure_e_curcuma_strip_19-21.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Zuppa-d-orzo-verdure-e-curcuma.html",
+      "source_hash": "fc09b0fafe6c9a74363e204ff9789fc8f52c001f5fb38ddee287934dffc27a21",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-14T21:35:26.679109+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 7,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-14T21:35:26.679128+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/174-17494/Zuppa-d-orzo-verdure-e-curcuma_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-14T21:35:52.018836+00:00"
+    }
+  },
+  {
+    "id": 203555970108460,
+    "name": "Pavesini mummia",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Da classificare",
+    "time": 45,
+    "ingredients_display": [
+      "Pavesini classici (3 pacchetti) 33",
+      "Pavesini al cacao (3 pacchetti) 33",
+      "Cioccolato bianco 325 g",
+      "Panna fresca liquida 125 g",
+      "Burro a temperatura ambiente 35 g",
+      "Coloranti alimentari rosso q.b.",
+      "Cioccolato bianco 400 g",
+      "Caramelle di zucchero colorate occhietti q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pavesini-mummia.html",
+    "image_url": "https://www.giallozafferano.it/images/238-23850/Pavesini-mummia_650x433_wm.jpg",
+    "servings": 33,
+    "kcal": 219.2,
+    "protein": null,
+    "carbs": 26.8,
+    "fats": 11.1,
+    "cost": null,
+    "ingredients": [
+      [
+        "Pavesini classici (3 pacchetti)",
+        33,
+        "g"
+      ],
+      [
+        "Pavesini al cacao (3 pacchetti)",
+        33,
+        "g"
+      ],
+      [
+        "Cioccolato bianco",
+        325,
+        "g"
+      ],
+      [
+        "Panna fresca liquida",
+        125,
+        "g"
+      ],
+      [
+        "Burro a temperatura ambiente",
+        35,
+        "g"
+      ],
+      [
+        "Coloranti alimentari rosso",
+        null,
+        "q.b."
+      ],
+      [
+        "Cioccolato bianco",
+        400,
+        "g"
+      ],
+      [
+        "Caramelle di zucchero colorate occhietti",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per realizzare i Pavesini mummia per prima cosa preparate la ganache: versate la panna in un pentolino e portatela a sfiorare il bollore. Nel frattempo tritate finemente il cioccolato bianco al coltello.",
+      "Trasferite il cioccolato tritato in una ciotola e aggiungete la panna calda in 3 volte, mescolando bene con una marisa. Quando il cioccolato si sarà completamente sciolto unite il burro ammorbidito a cubetti e mescolate per amalgamarlo in modo omogeneo.",
+      "Dividete la ganache in 2 ciotole e aggiungete il colorante in una di queste, poi mescolate regolando al bisogno la quantità di colorante per ottenere un bel rosso acceso. Trasferite le ganache in 2 sac-à-poche e lasciate raffreddare in frigorifero per circa 10 minuti.",
+      "Intanto versate il cioccolato bianco per la decorazione in un pentolino e scioglietelo a bagnomaria oppure in microonde, poi tenetelo da parte. Ora posizionate i Pavesini classici su un vassoio con la parte piatta rivolta verso l’alto e realizzate 2 strisce laterali esterne con la ganache bianca.",
+      "Completate con una striscia centrale di ganache rossa e ricoprite con un Pavesino al cacao, poi inserite uno stecco in una delle estremità. Procedete in questo modo con tutti i Pavesini e riponete in frigorifero a rassodare per circa 30 minuti.",
+      "Nel frattempo trasferite 100 g di cioccolato bianco fuso in un sac-à-poche e versate la parte restante in un bicchiere. Una volta rassodati, immergete gli stecchi di Pavesini nel cioccolato bianco fuso così da glassarli per metà e adagiateli su un vassoio foderato con carta forno.",
+      "Realizzate delle strisce di glassa con il sac-à-poche per ricreare le bende della mummia. Infine aggiungete gli occhietti sia da un lato che dall'altro e lasciate riposare in frigorifero per almeno 10 minuti. Trascorso questo tempo rimuovete gli stecchi e servite i vostri Pavesini mummia!"
+    ],
+    "steps_raw": [
+      "Per realizzare i Pavesini mummia per prima cosa preparate la ganache: versate la panna in un pentolino 1 e portatela a sfiorare il bollore. Nel frattempo tritate finemente il cioccolato bianco al coltello 2 3 .",
+      "Trasferite il cioccolato tritato in una ciotola e aggiungete la panna calda in 3 volte, mescolando bene con una marisa 4 . Quando il cioccolato si sarà completamente sciolto unite il burro ammorbidito a cubetti 5 e mescolate per amalgamarlo in modo omogeneo 6 .",
+      "Dividete la ganache in 2 ciotole e aggiungete il colorante in una di queste 7 , poi mescolate regolando al bisogno la quantità di colorante per ottenere un bel rosso acceso 8 . Trasferite le ganache in 2 sac-à-poche 9 e lasciate raffreddare in frigorifero per circa 10 minuti.",
+      "Intanto versate il cioccolato bianco per la decorazione in un pentolino 10 e scioglietelo a bagnomaria 11 oppure in microonde, poi tenetelo da parte. Ora posizionate i Pavesini classici su un vassoio con la parte piatta rivolta verso l’alto e realizzate 2 strisce laterali esterne con la ganache bianca 12 .",
+      "Completate con una striscia centrale di ganache rossa 13 e ricoprite con un Pavesino al cacao 14 , poi inserite uno stecco in una delle estremità. Procedete in questo modo con tutti i Pavesini e riponete in frigorifero a rassodare per circa 30 minuti 15 .",
+      "Nel frattempo trasferite 100 g di cioccolato bianco fuso in un sac-à-poche e versate la parte restante in un bicchiere 16 . Una volta rassodati, immergete gli stecchi di Pavesini nel cioccolato bianco fuso 17 così da glassarli per metà e adagiateli su un vassoio foderato con carta forno 18 .",
+      "Realizzate delle strisce di glassa con il sac-à-poche per ricreare le bende della mummia 19 . Infine aggiungete gli occhietti sia da un lato che dall'altro 20 e lasciate riposare in frigorifero per almeno 10 minuti. Trascorso questo tempo rimuovete gli stecchi e servite i vostri Pavesini mummia 21 !"
+    ],
+    "needs_review": true,
+    "source_category": "Dolci",
+    "source_cost": null,
+    "imported_at": "2026-12-14T21:34:44.819817+00:00",
+    "quantita_dedotte": [
+      {
+        "testo_fonte": "Pavesini classici (3 pacchetti) 33",
+        "interpretato": [
+          "Pavesini classici (3 pacchetti)",
+          33,
+          "g"
+        ],
+        "regola": "grammi_come_le_altre_dosi"
+      },
+      {
+        "testo_fonte": "Pavesini al cacao (3 pacchetti) 33",
+        "interpretato": [
+          "Pavesini al cacao (3 pacchetti)",
+          33,
+          "g"
+        ],
+        "regola": "grammi_come_le_altre_dosi"
+      }
+    ],
+    "classificazione_automatica": {
+      "tipo_proposto": "Dolce o colazione",
+      "esito": "escluso",
+      "criterio": "categoria fonte: Dolci",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": false,
+      "reasons": [
+        "non_candidato"
+      ],
+      "type": "Dolce o colazione",
+      "tools": [
+        "Forno",
+        "Fornelli",
+        "Microonde"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "esclusa_dal_piano": {
+      "tipo": "Dolce o colazione",
+      "motivo": "categoria fonte: Dolci"
+    }
+  },
+  {
+    "id": 261097373130761,
+    "name": "Pasta alla cenere",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 25,
+    "ingredients_display": [
+      "Rigatoni 320 g",
+      "Gorgonzola dolce 180 g",
+      "Olive nere (denocciolate) 40 g",
+      "Panna fresca liquida 120 g",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-alla-cenere.html",
+    "image_url": "https://www.giallozafferano.it/images/185-18523/Pasta-alla-cenere_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 556.1,
+    "protein": null,
+    "carbs": 62.6,
+    "fats": 24.5,
+    "cost": null,
+    "ingredients": [
+      [
+        "Rigatoni",
+        320,
+        "g"
+      ],
+      [
+        "Gorgonzola dolce",
+        180,
+        "g"
+      ],
+      [
+        "Olive nere (denocciolate)",
+        40,
+        "g"
+      ],
+      [
+        "Panna fresca liquida",
+        120,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta alla cenere cominciate dalle olive. Versatele nel boccale di un mixer e frullatele grossolanamente. Potete realizzare la stessa operazione al coltello.",
+      "Dopodiché mettete sul fuoco una pentola d’acqua da salare a bollore, per cuocere la pasta e, mentre raggiunge il bollore, occupatevi del gorgonzola. Eliminate la crosta e tagliate a dadini. Poi versatelo in una padella insieme alla panna fresca liquida.",
+      "Accendete il fuoco dolce e lasciate sciogliere, mescolando di continuo con una paletta di legno. A questo punto cuocete la pasta; dovrete scolarla 2-3 minuti prima di quanto indicato sulla confezione. Quindi non appena sarà pronta, scolatela direttamente nel condimento.",
+      "aggiungete un mestolo d’acqua della pasta e ultimate la cottura in padella mescolando spesso. A fine cottura unite il battuto di olive e mescolate per bene. Impiattate la vostra pasta alla cenere e servite con una grattata di pepe nero: buon appetito!"
+    ],
+    "steps_raw": [
+      "Per preparare la pasta alla cenere cominciate dalle olive. Versatele nel boccale di un mixer 1 e frullatele grossolanamente (2-3). Potete realizzare la stessa operazione al coltello.",
+      "Dopodiché mettete sul fuoco una pentola d’acqua da salare a bollore, per cuocere la pasta e, mentre raggiunge il bollore, occupatevi del gorgonzola. Eliminate la crosta 4 e tagliate a dadini 5 . Poi versatelo in una padella insieme alla panna fresca liquida 6 .",
+      "Accendete il fuoco dolce e lasciate sciogliere, mescolando di continuo con una paletta di legno 7 . A questo punto cuocete la pasta; dovrete scolarla 2-3 minuti prima di quanto indicato sulla confezione 8 . Quindi non appena sarà pronta, scolatela direttamente nel condimento 9 .",
+      "aggiungete un mestolo d’acqua della pasta e ultimate la cottura in padella mescolando spesso 10 . A fine cottura unite il battuto di olive 11 e mescolate per bene. Impiattate la vostra pasta alla cenere e servite con una grattata di pepe nero: buon appetito 12 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Molto basso",
+    "imported_at": "2026-12-14T21:34:47.762977+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/185/18523/18523_pasta_alla_cenere_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/185/18523/18523_pasta_alla_cenere_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/185/18523/18523_pasta_alla_cenere_senza_pack_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/185/18523/18523_pasta_alla_cenere_strip_10-12.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta alla cenere cominciate dalle olive. Versatele nel boccale di un mixer e frullatele grossolanamente. Potete realizzare la stessa operazione al coltello.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/185/18523/18523_pasta_alla_cenere_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Dopodiché mettete sul fuoco una pentola d’acqua da salare a bollore, per cuocere la pasta e, mentre raggiunge il bollore, occupatevi del gorgonzola. Eliminate la crosta e tagliate a dadini. Poi versatelo in una padella insieme alla panna fresca liquida.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/185/18523/18523_pasta_alla_cenere_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Accendete il fuoco dolce e lasciate sciogliere, mescolando di continuo con una paletta di legno. A questo punto cuocete la pasta; dovrete scolarla 2-3 minuti prima di quanto indicato sulla confezione. Quindi non appena sarà pronta, scolatela direttamente nel condimento.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/185/18523/18523_pasta_alla_cenere_senza_pack_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "aggiungete un mestolo d’acqua della pasta e ultimate la cottura in padella mescolando spesso. A fine cottura unite il battuto di olive e mescolate per bene. Impiattate la vostra pasta alla cenere e servite con una grattata di pepe nero: buon appetito!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/185/18523/18523_pasta_alla_cenere_strip_10-12.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-alla-cenere.html",
+      "source_hash": "922b7fcfa192572952c22ee509fdc53a5fcf71bc072949de0605a6d6c877284e",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-14T21:35:06.940558+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 4,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-14T21:35:06.940577+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/ricette/185/18523/foto_hd/hd650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-14T21:35:52.018836+00:00"
+    }
+  },
+  {
+    "id": 56960184188638,
+    "name": "Tonno glassato alla salsa di soia",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Secondo",
+    "time": 30,
+    "ingredients_display": [
+      "Tonno filetto 400 g",
+      "Cavolo cappuccio rosso 500 g",
+      "Salsa di soia 50 g",
+      "Aceto di vino bianco 100 g",
+      "Sale fino 30 g",
+      "Olio extravergine d'oliva 20 g",
+      "Basilico 4 foglie",
+      "Semi di sesamo 30 g"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Tonno-glassato-alla-salsa-di-soia.html",
+    "image_url": "https://www.giallozafferano.it/images/163-16393/Tonno-glassato-alla-salsa-di-soia_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 246.2,
+    "protein": null,
+    "carbs": 11.6,
+    "fats": 9.5,
+    "cost": null,
+    "ingredients": [
+      [
+        "Tonno filetto",
+        400,
+        "g"
+      ],
+      [
+        "Cavolo cappuccio rosso",
+        500,
+        "g"
+      ],
+      [
+        "Salsa di soia",
+        50,
+        "g"
+      ],
+      [
+        "Aceto di vino bianco",
+        100,
+        "g"
+      ],
+      [
+        "Sale fino",
+        30,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        20,
+        "g"
+      ],
+      [
+        "Basilico",
+        4,
+        "foglie"
+      ],
+      [
+        "Semi di sesamo",
+        30,
+        "g"
+      ]
+    ],
+    "steps": [
+      "Per preparare il tonno glassato alla salsa di soia iniziate dalla verdura: tagliate alla julienne il cavolo cappuccio e mettetelo in una ciotola, irrorando con l’aceto di vino bianco e insaporendo con il sale.",
+      "Mescolate bene gli ingredienti e lasciate macerare per almeno 1 ora coprendo con pellicola alimentare trasparente. Trascorso questo tempo scolate e sciacquate accuratamente il cavolo sotto abbondante acqua corrente. Poi cuocetelo in una padella antiaderente in cui avete scaldato 15 g di olio.",
+      "Aromatizzate con delle foglioline di basilico ben lavate e asciugate e coprite con coperchio, facendo cuocere a fuoco basso per circa 10 minuti. A fine cottura il cavolo dovrà risultare ancora croccante. Mentre il cavolo cuoce dedicatevi al tonno. Prendete una ciotolina e versate la salsa di soia.",
+      "Occupatevi del tonno: assicuratevi di avere un filetto già abbattuto; vi consigliamo di congelare il filetto per almeno 96 ore a -18 gradi e poi scongelare per la preparazione. Tagliate il tonno a fette di circa 4 cm di spessore. Dopodiché disponete accanto alla salsa di soia una ciotolina in cui avrete versato i semi di sesamo bianco. Prendete una fettina di tonno e bagnatela su tutti i lati con la salsa di soia, poi ricoprite totalmente con i semi di sesamo i lati lunghi della fettina di tonno. Ripetete l’operazione con tutte le fettine di tonno.",
+      "Ora prendete una padella antiaderente e versate 5 g di olio: fatelo scaldare e adagiate le fettine di tonno nei lati lunghi. Scottate le fette di tonno 2 minuti circa, poi giratele per cuocerle anche dall’altro lato ulteriori 2 minuti. Per una cottura uniforme, potete scottare anche lateralmente le fette di tonno, 1 minuto per parte.",
+      "Adagiate un letto di cavolo sul piatto da portata e disponete le fettine di tonno sopra ad esso accompagnando con la salsa di soia. Il vostro tonno glassato alla salsa di soia è quindi pronto per poter essere portato in tavola e gustato"
+    ],
+    "steps_raw": [
+      "Per preparare il tonno glassato alla salsa di soia iniziate dalla verdura: tagliate alla julienne il cavolo cappuccio 1 e mettetelo in una ciotola, irrorando con l’aceto di vino bianco 2 e insaporendo con il sale 3 .",
+      "Mescolate bene gli ingredienti e lasciate macerare per almeno 1 ora coprendo con pellicola alimentare trasparente 4 . Trascorso questo tempo scolate e sciacquate accuratamente il cavolo sotto abbondante acqua corrente 5 . Poi cuocetelo in una padella antiaderente in cui avete scaldato 15 g di olio 6 .",
+      "Aromatizzate con delle foglioline di basilico ben lavate e asciugate 7 e coprite con coperchio 8 , facendo cuocere a fuoco basso per circa 10 minuti. A fine cottura il cavolo dovrà risultare ancora croccante. Mentre il cavolo cuoce dedicatevi al tonno. Prendete una ciotolina e versate la salsa di soia 9 .",
+      "Occupatevi del tonno: assicuratevi di avere un filetto già abbattuto; vi consigliamo di congelare il filetto per almeno 96 ore a -18 gradi e poi scongelare per la preparazione. Tagliate il tonno a fette di circa 4 cm di spessore 10 . Dopodiché disponete accanto alla salsa di soia una ciotolina in cui avrete versato i semi di sesamo bianco. Prendete una fettina di tonno e bagnatela su tutti i lati con la salsa di soia 11 , poi ricoprite totalmente con i semi di sesamo i lati lunghi della fettina di tonno 12 . Ripetete l’operazione con tutte le fettine di tonno.",
+      "Ora prendete una padella antiaderente e versate 5 g di olio: fatelo scaldare e adagiate le fettine di tonno nei lati lunghi 13 . Scottate le fette di tonno 2 minuti circa, poi giratele per cuocerle anche dall’altro lato ulteriori 2 minuti 14 . Per una cottura uniforme, potete scottare anche lateralmente le fette di tonno, 1 minuto per parte 15 .",
+      "Adagiate un letto di cavolo sul piatto da portata 16 e disponete le fettine di tonno sopra ad esso accompagnando con la salsa di soia 17 . Il vostro tonno glassato alla salsa di soia è quindi pronto per poter essere portato in tavola e gustato 18"
+    ],
+    "needs_review": false,
+    "source_category": "Secondi piatti",
+    "source_cost": "Medio",
+    "imported_at": "2026-12-14T21:34:50.572298+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Secondo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Secondi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Secondo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_salsa_soia_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_salsa_soia_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_alla_salsa_di_soia_senza_pack_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_salsa_soia_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_salsa_soia_strip_13-15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_salsa_soia_strip_16-18.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare il tonno glassato alla salsa di soia iniziate dalla verdura: tagliate alla julienne il cavolo cappuccio e mettetelo in una ciotola, irrorando con l’aceto di vino bianco e insaporendo con il sale.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_salsa_soia_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mescolate bene gli ingredienti e lasciate macerare per almeno 1 ora coprendo con pellicola alimentare trasparente. Trascorso questo tempo scolate e sciacquate accuratamente il cavolo sotto abbondante acqua corrente. Poi cuocetelo in una padella antiaderente in cui avete scaldato 15 g di olio.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_salsa_soia_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aromatizzate con delle foglioline di basilico ben lavate e asciugate e coprite con coperchio, facendo cuocere a fuoco basso per circa 10 minuti. A fine cottura il cavolo dovrà risultare ancora croccante. Mentre il cavolo cuoce dedicatevi al tonno. Prendete una ciotolina e versate la salsa di soia.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_alla_salsa_di_soia_senza_pack_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Occupatevi del tonno: assicuratevi di avere un filetto già abbattuto; vi consigliamo di congelare il filetto per almeno 96 ore a -18 gradi e poi scongelare per la preparazione. Tagliate il tonno a fette di circa 4 cm di spessore. Dopodiché disponete accanto alla salsa di soia una ciotolina in cui avrete versato i semi di sesamo bianco. Prendete una fettina di tonno e bagnatela su tutti i lati con la salsa di soia, poi ricoprite totalmente con i semi di sesamo i lati lunghi della fettina di tonno. Ripetete l’operazione con tutte le fettine di tonno.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_salsa_soia_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Ora prendete una padella antiaderente e versate 5 g di olio: fatelo scaldare e adagiate le fettine di tonno nei lati lunghi. Scottate le fette di tonno 2 minuti circa, poi giratele per cuocerle anche dall’altro lato ulteriori 2 minuti. Per una cottura uniforme, potete scottare anche lateralmente le fette di tonno, 1 minuto per parte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_salsa_soia_strip_13-15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Adagiate un letto di cavolo sul piatto da portata e disponete le fettine di tonno sopra ad esso accompagnando con la salsa di soia. Il vostro tonno glassato alla salsa di soia è quindi pronto per poter essere portato in tavola e gustato",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/163/16393/16393_tonno_glasato_salsa_soia_strip_16-18.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Tonno-glassato-alla-salsa-di-soia.html",
+      "source_hash": "522dcc44c5761fe4656bfea34413cc4e997667ca459fa1bc6dcf4a2f6156c3dc",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-14T21:35:18.308353+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 6,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-14T21:35:18.308368+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/163-16393/Tonno-glassato-alla-salsa-di-soia_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-14T21:35:52.018836+00:00"
+    }
+  },
+  {
+    "id": 151217871819302,
+    "name": "Zuppa cremosa di fagioli cannellini con maltagliati",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 130,
+    "ingredients_display": [
+      "Maltagliati 320 g",
+      "Fagioli cannellini secchi 400 g",
+      "Carote 110 g",
+      "Cipolle dorate 70 g",
+      "Sedano (1 costa) 70 g",
+      "Brodo vegetale 500 g",
+      "Bacche di ginepro 1",
+      "Peperoncino fresco q.b.",
+      "Semi di finocchio 3 g",
+      "Alloro 1 foglia",
+      "Finocchietto selvatico q.b.",
+      "Olio extravergine d'oliva 20 g",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Sedano (le foglie) 5 g",
+      "Olio extravergine d'oliva 20 g"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Zuppa-cremosa-di-fagioli-cannellini-con-maltagliati.html",
+    "image_url": "https://www.giallozafferano.it/images/359-35968/Zuppa-cremosa-di-fagioli-cannellini-con-maltagliati_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 744.0,
+    "protein": null,
+    "carbs": 125.7,
+    "fats": 12.3,
+    "cost": null,
+    "ingredients": [
+      [
+        "Maltagliati",
+        320,
+        "g"
+      ],
+      [
+        "Fagioli cannellini secchi",
+        400,
+        "g"
+      ],
+      [
+        "Carote",
+        110,
+        "g"
+      ],
+      [
+        "Cipolle dorate",
+        70,
+        "g"
+      ],
+      [
+        "Sedano (1 costa)",
+        70,
+        "g"
+      ],
+      [
+        "Brodo vegetale",
+        500,
+        "g"
+      ],
+      [
+        "Bacche di ginepro",
+        1,
+        "pezzi"
+      ],
+      [
+        "Peperoncino fresco",
+        null,
+        "q.b."
+      ],
+      [
+        "Semi di finocchio",
+        3,
+        "g"
+      ],
+      [
+        "Alloro",
+        1,
+        "foglie"
+      ],
+      [
+        "Finocchietto selvatico",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        20,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Sedano (le foglie)",
+        5,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        20,
+        "g"
+      ]
+    ],
+    "steps": [
+      "Per preparare la zuppa cremosa di fagioli cannellini con maltagliati, per prima cosa mettete i fagioli cannellini secchi in una ciotola capiente, copriteli con abbondante acqua fredda e lasciateli in ammollo per una notte. Il giorno successivo sciacquateli, scolateli e teneteli da parte. A questo punto preparate il brodo vegetale. Una volta pronto, filtratelo se necessario e tenetelo in caldo, in modo da averlo pronto da utilizzare durante la cottura. Pelate la carota e tagliatela a cubetti di mezzo cm. Fate la stessa cosa con la cipolla e le coste di sedano. Tenete da parte anche una manciata di foglie verdi di sedano, le useremo successivamente.",
+      "Versate un filo di olio extravergine d’oliva in una casseruola capiente e fatelo scaldare a fuoco dolce. Aggiungete la carota, il sedano e la cipolla. Unite anche una foglia di alloro e lasciate rosolare dolcemente il soffritto, mescolando di tanto in tanto, finché le verdure risulteranno morbide e profumate, senza prendere colore. Unite quindi i fagioli cannellini scolati.",
+      "Mescolate per farli insaporire, aggiungete il sale e coprite con il brodo vegetale caldo. Aggiungete 1 o 2 bacche di ginepro.",
+      "Unite anche i semi di finocchio, mescolate e proseguite la cottura a fuoco molto basso per circa un'ora e mezza, mescolando di tanto in tanto e bagnando con brodo al bisogno. Per ottenere una zuppa molto cremosa potete prolungare la cottura fino a 3 ore, aggiungendo altro brodo. Nel frattempo preparate l’olio al sedano: raccogliete le foglie verdi del sedano nel bicchiere di un mixer e unite l'olio extravergine d’oliva.",
+      "Frullate fino a ottenere un composto omogeneo. Filtrate l’olio ottenuto con un colino a maglie fini e tenetelo da parte.",
+      "La zuppa sarà pronta quando i fagioli si saranno sciolti contribuendo a rendere la zuppa naturalmente densa e cremosa. A questo punto, aggiungete i maltagliati direttamente nella casseruola e lasciateli cuocere nel liquido della zuppa, mescolando di tanto in tanto; ci vorranno circa 6 minuti. Al bisogno aggiungete altro brodo. Unite anche un pizzico di peperoncino.",
+      "A fine cottura regolate di sale e pepe. Aggiungete anche del finocchietto tritato e mescolate ancora.",
+      "Impiattate e completate con qualche goccia di olio al sedano, una macinata di pepe nero e, a piacere, del finocchietto. Servite la zuppa cremosa di fagioli cannellini con maltagliati ben calda!"
+    ],
+    "steps_raw": [
+      "Per preparare la zuppa cremosa di fagioli cannellini con maltagliati, per prima cosa mettete i fagioli cannellini secchi in una ciotola capiente, copriteli con abbondante acqua fredda e lasciateli in ammollo per una notte. Il giorno successivo sciacquateli, scolateli e teneteli da parte. A questo punto preparate il brodo vegetale . Una volta pronto, filtratelo se necessario e tenetelo in caldo, in modo da averlo pronto da utilizzare durante la cottura. Pelate la carota e tagliatela a cubetti di mezzo cm 1 . Fate la stessa cosa con la cipolla 2 e le coste di sedano 3 . Tenete da parte anche una manciata di foglie verdi di sedano, le useremo successivamente.",
+      "Versate un filo di olio extravergine d’oliva in una casseruola capiente e fatelo scaldare a fuoco dolce. Aggiungete la carota, il sedano e la cipolla 4 . Unite anche una foglia di alloro 5 e lasciate rosolare dolcemente il soffritto, mescolando di tanto in tanto, finché le verdure risulteranno morbide e profumate, senza prendere colore. Unite quindi i fagioli cannellini scolati 6 .",
+      "Mescolate per farli insaporire, aggiungete il sale 7 e coprite con il brodo vegetale caldo 8 . Aggiungete 1 o 2 bacche di ginepro 9 .",
+      "Unite anche i semi di finocchio 10 , mescolate 11 e proseguite la cottura a fuoco molto basso per circa un'ora e mezza, mescolando di tanto in tanto e bagnando con brodo al bisogno. Per ottenere una zuppa molto cremosa potete prolungare la cottura fino a 3 ore, aggiungendo altro brodo. Nel frattempo preparate l’olio al sedano: raccogliete le foglie verdi del sedano nel bicchiere di un mixer e unite l'olio extravergine d’oliva 12 .",
+      "Frullate fino a ottenere un composto omogeneo 13 . Filtrate l’olio ottenuto con un colino a maglie fini 14 e tenetelo da parte 15 .",
+      "La zuppa sarà pronta quando i fagioli si saranno sciolti contribuendo a rendere la zuppa naturalmente densa e cremosa 16 . A questo punto, aggiungete i maltagliati direttamente nella casseruola 17 e lasciateli cuocere nel liquido della zuppa, mescolando di tanto in tanto; ci vorranno circa 6 minuti. Al bisogno aggiungete altro brodo. Unite anche un pizzico di peperoncino 18 .",
+      "A fine cottura regolate di sale 19 e pepe 20 . Aggiungete anche del finocchietto tritato e mescolate ancora 21 .",
+      "Impiattate e completate con qualche goccia di olio al sedano 22 , una macinata di pepe nero e, a piacere, del finocchietto 23 . Servite la zuppa cremosa di fagioli cannellini con maltagliati ben calda 24 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-14T21:34:53.522337+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_19.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_20.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_21.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_22.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_23.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_24.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la zuppa cremosa di fagioli cannellini con maltagliati, per prima cosa mettete i fagioli cannellini secchi in una ciotola capiente, copriteli con abbondante acqua fredda e lasciateli in ammollo per una notte. Il giorno successivo sciacquateli, scolateli e teneteli da parte. A questo punto preparate il brodo vegetale. Una volta pronto, filtratelo se necessario e tenetelo in caldo, in modo da averlo pronto da utilizzare durante la cottura. Pelate la carota e tagliatela a cubetti di mezzo cm. Fate la stessa cosa con la cipolla e le coste di sedano. Tenete da parte anche una manciata di foglie verdi di sedano, le useremo successivamente.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate un filo di olio extravergine d’oliva in una casseruola capiente e fatelo scaldare a fuoco dolce. Aggiungete la carota, il sedano e la cipolla. Unite anche una foglia di alloro e lasciate rosolare dolcemente il soffritto, mescolando di tanto in tanto, finché le verdure risulteranno morbide e profumate, senza prendere colore. Unite quindi i fagioli cannellini scolati.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mescolate per farli insaporire, aggiungete il sale e coprite con il brodo vegetale caldo. Aggiungete 1 o 2 bacche di ginepro.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Unite anche i semi di finocchio, mescolate e proseguite la cottura a fuoco molto basso per circa un'ora e mezza, mescolando di tanto in tanto e bagnando con brodo al bisogno. Per ottenere una zuppa molto cremosa potete prolungare la cottura fino a 3 ore, aggiungendo altro brodo. Nel frattempo preparate l’olio al sedano: raccogliete le foglie verdi del sedano nel bicchiere di un mixer e unite l'olio extravergine d’oliva.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Frullate fino a ottenere un composto omogeneo. Filtrate l’olio ottenuto con un colino a maglie fini e tenetelo da parte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "La zuppa sarà pronta quando i fagioli si saranno sciolti contribuendo a rendere la zuppa naturalmente densa e cremosa. A questo punto, aggiungete i maltagliati direttamente nella casseruola e lasciateli cuocere nel liquido della zuppa, mescolando di tanto in tanto; ci vorranno circa 6 minuti. Al bisogno aggiungete altro brodo. Unite anche un pizzico di peperoncino.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "A fine cottura regolate di sale e pepe. Aggiungete anche del finocchietto tritato e mescolate ancora.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_19.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_20.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_21.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Impiattate e completate con qualche goccia di olio al sedano, una macinata di pepe nero e, a piacere, del finocchietto. Servite la zuppa cremosa di fagioli cannellini con maltagliati ben calda!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_22.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_23.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/359/35968/zuppa-cremosa-di-fagioli-cannellini-con-pasta-fresca_24.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Zuppa-cremosa-di-fagioli-cannellini-con-maltagliati.html",
+      "source_hash": "92fd4658e3e2d5ba583736e779d746a7a3f5d4d3b6e3021d64671430f27bdbde",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-14T21:35:23.896659+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 8,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-14T21:35:23.896675+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/359-35968/Zuppa-cremosa-di-fagioli-cannellini-con-maltagliati_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-14T21:35:52.018836+00:00"
+    }
+  },
+  {
+    "id": 59842932596828,
+    "name": "Pavesini crime",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Da classificare",
+    "time": 25,
+    "ingredients_display": [
+      "Pavesini al cacao 12",
+      "Pavesini 12",
+      "Cioccolato bianco 50 g",
+      "Cioccolato fondente 50 g",
+      "Panna fresca liquida fredda 250 g",
+      "Confettura di fragole 100 g",
+      "Amarene sciroppate 250 g",
+      "Acqua 100 g"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pavesini-crime.html",
+    "image_url": "https://www.giallozafferano.it/images/258-25804/Pavesini-crime_650x433_wm.jpg",
+    "servings": 8,
+    "kcal": 336.5,
+    "protein": null,
+    "carbs": 40.8,
+    "fats": 17.4,
+    "cost": null,
+    "ingredients": [
+      [
+        "Pavesini al cacao",
+        12,
+        "pezzi"
+      ],
+      [
+        "Pavesini",
+        12,
+        "pezzi"
+      ],
+      [
+        "Cioccolato bianco",
+        50,
+        "g"
+      ],
+      [
+        "Cioccolato fondente",
+        50,
+        "g"
+      ],
+      [
+        "Panna fresca liquida fredda",
+        250,
+        "g"
+      ],
+      [
+        "Confettura di fragole",
+        100,
+        "g"
+      ],
+      [
+        "Amarene sciroppate",
+        250,
+        "g"
+      ],
+      [
+        "Acqua",
+        100,
+        "g"
+      ]
+    ],
+    "steps": [
+      "Per preparare i Pavesini crime partite dal coulis: in un pentolino versate le amarene sciroppate e l’acqua, portate a ebollizione e poi abbassate la fiamma. Lasciate cuocere fino a che le amarene non si saranno ammorbidite.",
+      "Frullate con un mixer a immersione e tenete da parte. In una ciotola capiente versate la panna fresca fredda e montatela con le fruste a velocità alta per renderla spumosa.",
+      "Versate la confettura in una ciotola. Incorporate poco alla volta la panna mescolando delicatamente dal basso verso l'alto per non smontarla, fino a ottenere una mousse.",
+      "Trasferitela in un sac-à-poche usa e getta senza bocchetta e ponetela in frigo. Tritate il cioccolato bianco e scioglietelo a bagnomaria o nel microonde.",
+      "Una volta pronto, versate il cioccolato in un conetto di carta. Fate lo stesso con il cioccolato fondente. Disegnate sui Pavesini al cacao delle faccine spaventose con il cioccolato bianco, poi aspettate che il cioccolato si raffreddi. Procedete nello stesso modo con i Pavesini classici, utilizzando il cioccolato fondente. Passate all’impiattamento: su un piatto bianco piano fate cadere delle gocce di coulis di amarene per formare delle macchie, poi scrollate il cucchiaio per simulare gli schizzi di sangue.",
+      "Con il sac-à poche 16 create 3 spumoni di mousse e adagiatevi sopra i pavesini decorati in precedenza, spezzettandone alcuni. Ed ecco qua, i vostri Pavesini crime sono pronti per essere serviti!"
+    ],
+    "steps_raw": [
+      "Per preparare i Pavesini crime partite dal coulis: in un pentolino versate le amarene sciroppate 1 e l’acqua 2 , portate a ebollizione e poi abbassate la fiamma. Lasciate cuocere fino a che le amarene non si saranno ammorbidite 3 .",
+      "Frullate con un mixer a immersione 4 e tenete da parte. In una ciotola capiente versate la panna fresca fredda e montatela con le fruste a velocità alta 5 per renderla spumosa 6 .",
+      "Versate la confettura in una ciotola 7 . Incorporate poco alla volta la panna 8 mescolando delicatamente dal basso verso l'alto per non smontarla, fino a ottenere una mousse 9 .",
+      "Trasferitela in un sac-à-poche usa e getta senza bocchetta 10 e ponetela in frigo. Tritate il cioccolato bianco 11 e scioglietelo a bagnomaria 12 o nel microonde.",
+      "Una volta pronto 13 , versate il cioccolato in un conetto di carta. Fate lo stesso con il cioccolato fondente. Disegnate sui Pavesini al cacao delle faccine spaventose 14 con il cioccolato bianco, poi aspettate che il cioccolato si raffreddi. Procedete nello stesso modo con i Pavesini classici, utilizzando il cioccolato fondente. Passate all’impiattamento: su un piatto bianco piano fate cadere delle gocce di coulis di amarene per formare delle macchie, poi scrollate il cucchiaio per simulare gli schizzi di sangue 15 .",
+      "Con il sac-à poche 16 create 3 spumoni di mousse 17 e adagiatevi sopra i pavesini decorati in precedenza, spezzettandone alcuni. Ed ecco qua, i vostri Pavesini crime sono pronti per essere serviti 18 !"
+    ],
+    "needs_review": true,
+    "source_category": "Dolci",
+    "source_cost": null,
+    "imported_at": "2026-12-14T21:34:56.827355+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Dolce o colazione",
+      "esito": "escluso",
+      "criterio": "categoria fonte: Dolci",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": false,
+      "reasons": [
+        "non_candidato"
+      ],
+      "type": "Dolce o colazione",
+      "tools": [
+        "Fornelli",
+        "Microonde"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "esclusa_dal_piano": {
+      "tipo": "Dolce o colazione",
+      "motivo": "categoria fonte: Dolci"
+    }
+  },
+  {
+    "id": 244653523862380,
+    "name": "Pasta alla carbonara di zucchine",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 25,
+    "ingredients_display": [
+      "Farfalle 320 g",
+      "Zucchine 200 g",
+      "Tuorli (freschissimi) 5",
+      "Pecorino (da grattugiare) 100 g",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Pecorino in scaglie q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-alla-carbonara-di-zucchine.html",
+    "image_url": "https://www.giallozafferano.it/images/224-22408/Pasta-alla-carbonara-di-zucchine_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 478.2,
+    "protein": null,
+    "carbs": 63.2,
+    "fats": 14.9,
+    "cost": null,
+    "ingredients": [
+      [
+        "Farfalle",
+        320,
+        "g"
+      ],
+      [
+        "Zucchine",
+        200,
+        "g"
+      ],
+      [
+        "Tuorli (freschissimi)",
+        5,
+        "pezzi"
+      ],
+      [
+        "Pecorino (da grattugiare)",
+        100,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Pecorino in scaglie",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per realizzare la pasta alla carbonara di zucchine per prima cosa lavate e spuntate le zucchine, quindi tagliatele a bastoncini e da questi ricavate dei dadini. Nel frattempo ponete sul fuoco una pentola colma di acqua salata e portate al bollore, servirà per la cottura della pasta. In un tegame scaldate l'olio di oliva.",
+      "Aggiungete le zucchine e rosolatele per circa 6-7 minuti a fuoco vivace, devono rimanere croccanti. In una ciotola versate i tuorli e il pecorino e mescolate con la frusta.",
+      "Versate un mestolo di acqua di cottura della pasta e mescolate per ottenere un composto cremoso. Intanto cuocete la pasta per il tempo indicato sulla confezione.",
+      "Salate e pepate le zucchine rosolate e quando la pasta sarà pronta, scolatela direttamente nel tegame. A fuoco spento incorporate il composto di tuorli e formaggio.",
+      "Mescolate per amalgamare, servite la pasta alla carbonara di zucchine guarnendo i piatti con scaglie di pecorino a piacere."
+    ],
+    "steps_raw": [
+      "Per realizzare la pasta alla carbonara di zucchine per prima cosa lavate e spuntate le zucchine, quindi tagliatele a bastoncini 1 e da questi ricavate dei dadini 2 . Nel frattempo ponete sul fuoco una pentola colma di acqua salata e portate al bollore, servirà per la cottura della pasta. In un tegame scaldate l'olio di oliva 3 .",
+      "Aggiungete le zucchine 4 e rosolatele per circa 6-7 minuti a fuoco vivace, devono rimanere croccanti. In una ciotola versate i tuorli e il pecorino 5 e mescolate con la frusta 6 .",
+      "Versate un mestolo di acqua di cottura della pasta 7 e mescolate per ottenere un composto cremoso 8 . Intanto cuocete la pasta per il tempo indicato sulla confezione 9 .",
+      "Salate e pepate le zucchine rosolate 10 e quando la pasta sarà pronta, scolatela direttamente nel tegame 11 . A fuoco spento incorporate il composto di tuorli e formaggio 12 .",
+      "Mescolate per amalgamare 13 , servite la pasta alla carbonara di zucchine 14 guarnendo i piatti con scaglie di pecorino a piacere 15 ."
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-14T21:34:59.972174+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22408/20729_pasta_carbonara_zucchine_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22408/20729_pasta_carbonara_zucchine_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22408/20729_pasta_carbonara_zucchine_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22408/20729_pasta_carbonara_zucchine_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/224/22408/20729_pasta_carbonara_zucchine_strip_13-15.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per realizzare la pasta alla carbonara di zucchine per prima cosa lavate e spuntate le zucchine, quindi tagliatele a bastoncini e da questi ricavate dei dadini. Nel frattempo ponete sul fuoco una pentola colma di acqua salata e portate al bollore, servirà per la cottura della pasta. In un tegame scaldate l'olio di oliva.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22408/20729_pasta_carbonara_zucchine_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete le zucchine e rosolatele per circa 6-7 minuti a fuoco vivace, devono rimanere croccanti. In una ciotola versate i tuorli e il pecorino e mescolate con la frusta.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22408/20729_pasta_carbonara_zucchine_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate un mestolo di acqua di cottura della pasta e mescolate per ottenere un composto cremoso. Intanto cuocete la pasta per il tempo indicato sulla confezione.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22408/20729_pasta_carbonara_zucchine_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Salate e pepate le zucchine rosolate e quando la pasta sarà pronta, scolatela direttamente nel tegame. A fuoco spento incorporate il composto di tuorli e formaggio.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22408/20729_pasta_carbonara_zucchine_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mescolate per amalgamare, servite la pasta alla carbonara di zucchine guarnendo i piatti con scaglie di pecorino a piacere.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/224/22408/20729_pasta_carbonara_zucchine_strip_13-15.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-alla-carbonara-di-zucchine.html",
+      "source_hash": "40cc4f8b054a721537c20a01aed78b604f4abf326ebba6ad26169fe53fdc8703",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-14T21:35:04.171797+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 5,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-14T21:35:04.171810+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/224-22408/Pasta-alla-carbonara-di-zucchine_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-14T21:35:52.018836+00:00"
+    }
+  },
+  {
+    "id": 141788918999743,
+    "name": "Tonno fagioli e cipolla",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Piatto unico",
+    "time": 65,
+    "ingredients_display": [
+      "Tonno sott'olio sgocciolato 120 g",
+      "Fagioli bianchi secchi 250 g",
+      "Cipolle rosse di Tropea 170 g",
+      "Olio extravergine d'oliva 30 g",
+      "Sale fino q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Tonno-fagioli-e-cipolla.html",
+    "image_url": "https://www.giallozafferano.it/images/169-16977/Tonno-fagioli-e-cipolla_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 350.8,
+    "protein": null,
+    "carbs": 41.7,
+    "fats": 10.5,
+    "cost": null,
+    "ingredients": [
+      [
+        "Tonno sott'olio sgocciolato",
+        120,
+        "g"
+      ],
+      [
+        "Fagioli bianchi secchi",
+        250,
+        "g"
+      ],
+      [
+        "Cipolle rosse di Tropea",
+        170,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        30,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare tonno, fagioli e cipolla partite dai fagioli bianchi: metteteli in una ciotola piena d'acqua e lasciateli in ammollo per 12 ore. Una volta trascorso questo tempo, scolateli e sciacquateli sotto l'acqua corrente. A questo punto trasferiteli in una pentola con acqua (non salata): l'acqua deve ricoprire completamente i fagioli.",
+      "Fate cuocere i fagioli per 50 minuti con un coperchio, controllandone la cottura di tanto in tanto: i fagioli dovranno risultare teneri, ma non dovranno spappolarsi. Quando mancano o 4 minuti alla fine della cottura aggiungete il sale. Una volta che i fagioli saranno cotti scolateli bene e lasciateli raffreddare.",
+      "Passate alla cipolla di Tropea: tagliatene le estremità, sbucciatela e tagliatela a rondelle molto sottili. Se preferite un sapore più delicato della cipolla, potete metterla a bagno in acqua fredda per almeno 1 ora (meglio se alcune ore); altrimenti proseguite con la ricetta.",
+      "versate i fagioli oramai freddi in una ciotola capiente, unite la cipolla e il tonno sgocciolato. Condite con olio extravergine d'oliva,",
+      "salate a piacere e mescolate bene il tutto aiutandovi con una forchetta e un cucchiaio. Trasferite in un piatto da portata: i vostri tonno fagioli e cipolla sono pronti per essere gustati!"
+    ],
+    "steps_raw": [
+      "Per preparare tonno, fagioli e cipolla partite dai fagioli bianchi: metteteli in una ciotola piena d'acqua e lasciateli in ammollo per 12 ore 1 . Una volta trascorso questo tempo, scolateli e sciacquateli sotto l'acqua corrente 2 . A questo punto trasferiteli in una pentola con acqua (non salata): l'acqua deve ricoprire completamente i fagioli 3 .",
+      "Fate cuocere i fagioli per 50 minuti con un coperchio 4 , controllandone la cottura di tanto in tanto: i fagioli dovranno risultare teneri, ma non dovranno spappolarsi. Quando mancano 3 o 4 minuti alla fine della cottura aggiungete il sale 5 . Una volta che i fagioli saranno cotti scolateli bene 6 e lasciateli raffreddare.",
+      "Passate alla cipolla di Tropea: tagliatene le estremità 7 , sbucciatela 8 e tagliatela a rondelle molto sottili 9 . Se preferite un sapore più delicato della cipolla, potete metterla a bagno in acqua fredda per almeno 1 ora (meglio se alcune ore); altrimenti proseguite con la ricetta.",
+      "versate i fagioli oramai freddi in una ciotola capiente, unite la cipolla 10 e il tonno sgocciolato 11 . Condite con olio extravergine d'oliva 12 ,",
+      "salate a piacere 13 e mescolate bene il tutto aiutandovi con una forchetta e un cucchiaio 14 . Trasferite in un piatto da portata 15 : i vostri tonno fagioli e cipolla sono pronti per essere gustati!"
+    ],
+    "needs_review": false,
+    "source_category": "Piatti Unici",
+    "source_cost": "Molto basso",
+    "imported_at": "2026-12-14T21:35:02.727742+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Piatto unico",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Piatti Unici",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Piatto unico",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/169/16977/16977_tonno_fagioli_e_cipolla_strip_1-3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/169/16977/16977_tonno_fagioli_e_cipolla_strip_4-6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/169/16977/16977_tonno_fagioli_e_cipolla_strip_7-9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/169/16977/16977_tonno_fagioli_e_cipolla_strip_10-12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/169/16977/16977_tonno_fagioli_e_cipolla_strip_13-15.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare tonno, fagioli e cipolla partite dai fagioli bianchi: metteteli in una ciotola piena d'acqua e lasciateli in ammollo per 12 ore. Una volta trascorso questo tempo, scolateli e sciacquateli sotto l'acqua corrente. A questo punto trasferiteli in una pentola con acqua (non salata): l'acqua deve ricoprire completamente i fagioli.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/169/16977/16977_tonno_fagioli_e_cipolla_strip_1-3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Fate cuocere i fagioli per 50 minuti con un coperchio, controllandone la cottura di tanto in tanto: i fagioli dovranno risultare teneri, ma non dovranno spappolarsi. Quando mancano 3 o 4 minuti alla fine della cottura aggiungete il sale. Una volta che i fagioli saranno cotti scolateli bene e lasciateli raffreddare.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/169/16977/16977_tonno_fagioli_e_cipolla_strip_4-6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Passate alla cipolla di Tropea: tagliatene le estremità, sbucciatela e tagliatela a rondelle molto sottili. Se preferite un sapore più delicato della cipolla, potete metterla a bagno in acqua fredda per almeno 1 ora (meglio se alcune ore); altrimenti proseguite con la ricetta.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/169/16977/16977_tonno_fagioli_e_cipolla_strip_7-9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "versate i fagioli oramai freddi in una ciotola capiente, unite la cipolla e il tonno sgocciolato. Condite con olio extravergine d'oliva,",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/169/16977/16977_tonno_fagioli_e_cipolla_strip_10-12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "salate a piacere e mescolate bene il tutto aiutandovi con una forchetta e un cucchiaio. Trasferite in un piatto da portata: i vostri tonno fagioli e cipolla sono pronti per essere gustati!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/169/16977/16977_tonno_fagioli_e_cipolla_strip_13-15.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Tonno-fagioli-e-cipolla.html",
+      "source_hash": "601885a43ca9cb87610fd974624b14d2e950bb861e78f973e0b3e9503037fbd3",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-14T21:35:15.512385+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 5,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-14T21:35:15.512398+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/169-16977/Tonno-fagioli-e-cipolla_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-14T21:35:52.018836+00:00"
+    }
   }
 ]

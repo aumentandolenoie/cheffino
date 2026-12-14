@@ -21368,7 +21368,7 @@
       "Unite anche i fagiolini con le zucchine e i pomodorini. Mescolate il tutto e servite la vostra insalata di orzo con pesto di rucola, fagiolini e zucchine!"
     ],
     "images_import_version": 8,
-    "step_images_checked_at": "2026-12-06T17:58:46.938800+00:00",
+    "step_images_checked_at": "2026-12-14T01:05:57.577372+00:00",
     "source_category": "Primi piatti",
     "source_cost": "Basso",
     "source_cook_minutes": 20,
@@ -21377,9 +21377,9 @@
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Insalata-di-orzo-con-pesto-di-rucola-fagiolini-e-zucchine.html",
-      "source_hash": "81a43c5174bb91cdbd6039cfcee8ca5148ac551f65c2784a65961d9c592718ab",
+      "source_hash": "e31a58c2450d8d30c2ce1016e144014300a9cd36286dccf75eed6f5ada6baf55",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-06T17:58:46.938759+00:00",
+      "checked_at": "2026-12-14T01:05:57.577346+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,

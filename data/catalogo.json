@@ -94266,7 +94266,10 @@
       "precedente": "https://www.giallozafferano.it/images/220-22044/Pasta-alla-crema-di-porri-e-patate-con-speck-croccante_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-14T21:35:52.018836+00:00"
-    }
+    },
+    "source_cook_minutes": 20,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-15T06:48:58.259267+00:00"
   },
   {
     "id": 260976780353311,
@@ -94481,7 +94484,10 @@
       "precedente": "https://www.giallozafferano.it/images/299-29906/Tonno-in-padella_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-14T21:35:52.018836+00:00"
-    }
+    },
+    "source_cook_minutes": 16,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-15T06:49:03.722700+00:00"
   },
   {
     "id": 81533048159462,
@@ -94723,7 +94729,10 @@
       "precedente": "https://www.giallozafferano.it/images/174-17494/Zuppa-d-orzo-verdure-e-curcuma_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-14T21:35:52.018836+00:00"
-    }
+    },
+    "source_cook_minutes": 50,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-15T06:48:49.423628+00:00"
   },
   {
     "id": 203555970108460,
@@ -95021,7 +95030,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/185/18523/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-14T21:35:52.018836+00:00"
-    }
+    },
+    "source_cook_minutes": 10,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-15T06:49:06.406010+00:00"
   },
   {
     "id": 56960184188638,
@@ -95216,7 +95228,10 @@
       "precedente": "https://www.giallozafferano.it/images/163-16393/Tonno-glassato-alla-salsa-di-soia_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-14T21:35:52.018836+00:00"
-    }
+    },
+    "source_cook_minutes": 15,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-15T06:48:46.629365+00:00"
   },
   {
     "id": 151217871819302,
@@ -95515,7 +95530,10 @@
       "precedente": "https://www.giallozafferano.it/images/359-35968/Zuppa-cremosa-di-fagioli-cannellini-con-maltagliati_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-14T21:35:52.018836+00:00"
-    }
+    },
+    "source_cook_minutes": 110,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-15T06:48:54.913079+00:00"
   },
   {
     "id": 59842932596828,
@@ -95814,7 +95832,10 @@
       "precedente": "https://www.giallozafferano.it/images/224-22408/Pasta-alla-carbonara-di-zucchine_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-14T21:35:52.018836+00:00"
-    }
+    },
+    "source_cook_minutes": 15,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-15T06:49:01.017078+00:00"
   },
   {
     "id": 141788918999743,
@@ -95979,6 +96000,9 @@
       "precedente": "https://www.giallozafferano.it/images/169-16977/Tonno-fagioli-e-cipolla_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-14T21:35:52.018836+00:00"
-    }
+    },
+    "source_cook_minutes": 50,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-15T06:48:52.231620+00:00"
   }
 ]

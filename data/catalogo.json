@@ -96334,7 +96334,10 @@
       "precedente": "https://www.giallozafferano.it/images/294-29451/Tonno-scottato-con-ratatouille-invernale_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-17T11:15:55.109088+00:00"
-    }
+    },
+    "source_cook_minutes": 60,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-17T15:53:15.342400+00:00"
   },
   {
     "id": 204971614773073,
@@ -96515,7 +96518,10 @@
       "precedente": "https://www.giallozafferano.it/images/236-23656/Zucchine-alla-pizzaiola_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-17T11:15:55.109088+00:00"
-    }
+    },
+    "source_cook_minutes": 40,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-17T15:53:18.175948+00:00"
   },
   {
     "id": 148294278479681,
@@ -96843,7 +96849,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/160/16053/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-17T11:15:55.109088+00:00"
-    }
+    },
+    "source_cook_minutes": 60,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-17T15:53:06.642940+00:00"
   },
   {
     "id": 159135279444718,
@@ -97265,7 +97274,10 @@
       "precedente": "https://www.giallozafferano.it/images/294-29468/Pasta-alla-boscaiola-al-forno_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-17T11:15:55.109088+00:00"
-    }
+    },
+    "source_cook_minutes": 35,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-17T15:53:23.833579+00:00"
   },
   {
     "id": 149669742249281,
@@ -97442,7 +97454,10 @@
       "precedente": "https://www.giallozafferano.it/images/167-16742/Vellutata-di-zucchine_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-17T11:15:55.109088+00:00"
-    }
+    },
+    "source_cook_minutes": 40,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-17T15:53:12.502017+00:00"
   },
   {
     "id": 124409813099884,
@@ -97765,7 +97780,10 @@
       "precedente": "https://www.giallozafferano.it/images/304-30463/Pasta-alla-barbabietola-su-crema-di-spinaci-e-speck_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-17T11:15:55.109088+00:00"
-    }
+    },
+    "source_cook_minutes": 80,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-17T15:53:09.812134+00:00"
   },
   {
     "id": 255307990981460,
@@ -98047,7 +98065,10 @@
       "precedente": "https://www.giallozafferano.it/images/292-29269/Vellutata-di-zucchine-e-patate_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-17T11:15:55.109088+00:00"
-    }
+    },
+    "source_cook_minutes": 40,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-17T15:53:21.000001+00:00"
   },
   {
     "id": 12393843772997,
@@ -98242,6 +98263,9 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/156/15687/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-17T11:15:55.109088+00:00"
-    }
+    },
+    "source_cook_minutes": 35,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-17T15:53:03.818561+00:00"
   }
 ]

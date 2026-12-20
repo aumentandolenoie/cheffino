@@ -2046,14 +2046,14 @@
       "validation_version": 1
     },
     "step_images": [],
-    "step_images_checked_at": "2026-12-13T01:18:03.027904+00:00",
+    "step_images_checked_at": "2026-12-20T15:18:21.950280+00:00",
     "images_import_version": 12,
     "media_extraction": {
       "status": "unknown",
       "source_url": "https://ricette.giallozafferano.it/Zuppa-di-lenticchie.html",
-      "source_hash": "da52647523fbeff7d28582d5012ab52b1be3b613f3846f32699498a18b6fa257",
+      "source_hash": "4d743966947b0fcce222ada6602739678f9b87718680a271136f8b58e68013df",
       "method": null,
-      "checked_at": "2026-12-13T01:18:03.027891+00:00",
+      "checked_at": "2026-12-20T15:18:21.950264+00:00",
       "existing_preserved": false,
       "candidate_differs": false,
       "updated": false,
@@ -32140,7 +32140,7 @@
       "validation_version": 1
     },
     "images_import_version": 6,
-    "step_images_checked_at": "2026-12-13T01:18:12.549367+00:00",
+    "step_images_checked_at": "2026-12-20T15:18:31.075618+00:00",
     "step_images": [
       [
         "https://ricette.giallozafferano.it/images/ricette/167/16741/16741_pasta_con_la_trota_strip_1-3.jpg"
@@ -32178,9 +32178,9 @@
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-la-trota.html",
-      "source_hash": "bb64183b60a7d36ad5e4fcaaa3deccc0091f81eca565af3af3ca8cbe577a1093",
+      "source_hash": "55875154aa9e2ba9350a1f0ea7a9471cd79066291cea8a63a9b0e444ecebeee8",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-13T01:18:12.549345+00:00",
+      "checked_at": "2026-12-20T15:18:31.075594+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -66690,13 +66690,13 @@
       "Aggiungete i pomodorini arrostiti e guarnite con qualche fogliolina di basilico. Servite subito la vostra pasta con crema di melanzane e ricotta salata!"
     ],
     "images_import_version": 7,
-    "step_images_checked_at": "2026-12-13T01:18:09.830992+00:00",
+    "step_images_checked_at": "2026-12-20T15:18:27.879200+00:00",
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-crema-di-melanzane-e-ricotta-salata.html",
-      "source_hash": "1e321d25607623ed9a2be8637b8b2ed28a8fe3416456d5c20e1a6fbc5f898d0b",
+      "source_hash": "dc46da3f5af630f5623a1d772953a8d44c460fa95697c24c3482b0fdde4530a0",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-13T01:18:09.830971+00:00",
+      "checked_at": "2026-12-20T15:18:27.879174+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -70727,13 +70727,13 @@
       "Consumate la pasta appena pronta; se dovesse avanzare, conservatela in frigorifero per un giorno al massimo. La crema di fagioli si conserva in frigo per un paio di giorni."
     ],
     "images_import_version": 7,
-    "step_images_checked_at": "2026-12-13T01:18:07.123022+00:00",
+    "step_images_checked_at": "2026-12-20T15:18:25.169388+00:00",
     "media_extraction": {
       "status": "partial",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-crema-di-fagioli-e-funghi.html",
-      "source_hash": "e56ad75453eff4d0ca6efa8d17a1bfd1fc418826f8d8c70d94cd4ab2d196ee02",
+      "source_hash": "6a5d9b4282637ea55060b3f34a8c5d231b47ddeeb0eab5e36189b9fdf857d2c4",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-13T01:18:07.123000+00:00",
+      "checked_at": "2026-12-20T15:18:25.169363+00:00",
       "existing_preserved": true,
       "candidate_differs": false,
       "updated": false,

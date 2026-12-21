@@ -98568,7 +98568,10 @@
       "precedente": "https://www.giallozafferano.it/images/268-26859/Pasta-al-ragu-bianco-di-pesce_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-21T12:20:23.028565+00:00"
-    }
+    },
+    "source_cook_minutes": 15,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:17.664140+00:00"
   },
   {
     "id": 106049849105602,
@@ -98967,7 +98970,10 @@
       "precedente": "https://www.giallozafferano.it/images/294-29459/Vellutata-di-patate_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-21T12:20:23.028565+00:00"
-    }
+    },
+    "source_cook_minutes": 25,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:14.872738+00:00"
   },
   {
     "id": 260363359924519,
@@ -99273,7 +99279,10 @@
     "copertina_verifica": {
       "esito": "ok",
       "verificata_il": "2026-12-21T12:20:23.028565+00:00"
-    }
+    },
+    "source_cook_minutes": 40,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:20.495546+00:00"
   },
   {
     "id": 161132319177117,
@@ -99448,7 +99457,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/161/16178/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-21T12:20:23.028565+00:00"
-    }
+    },
+    "source_cook_minutes": 0,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:12.095605+00:00"
   },
   {
     "id": 181605698512859,
@@ -99667,7 +99679,10 @@
       "precedente": "https://www.giallozafferano.it/images/166-16693/Vellutata-di-finocchi_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-21T12:20:23.028565+00:00"
-    }
+    },
+    "source_cook_minutes": 45,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:23.259219+00:00"
   },
   {
     "id": 59691750211712,
@@ -100019,7 +100034,10 @@
       "precedente": "https://www.giallozafferano.it/images/357-35771/Pasta-al-pomodoro-cremosa_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-21T12:20:23.028565+00:00"
-    }
+    },
+    "source_cook_minutes": 35,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:26.242997+00:00"
   },
   {
     "id": 58588000515428,
@@ -100160,6 +100178,9 @@
       "precedente": "https://www.giallozafferano.it/images/267-26780/Tartare-di-manzo_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-21T12:20:23.028565+00:00"
-    }
+    },
+    "source_cook_minutes": 0,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:09.261780+00:00"
   }
 ]

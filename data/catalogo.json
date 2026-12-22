@@ -91134,9 +91134,9 @@
     "media_extraction": {
       "status": "unknown",
       "source_url": "https://ricette.giallozafferano.it/Peperoni-ripieni-vegetariani.html",
-      "source_hash": "46066c27c8929a387d550f43205a871c5f75666e53fabc956e01b1cd620370b7",
+      "source_hash": "b39cf5a59426fd254202e94154681d227cf4016d773904b888e6c9041e3b0bcf",
       "method": null,
-      "checked_at": "2026-12-14T21:35:12.708696+00:00",
+      "checked_at": "2026-12-22T16:56:52.057984+00:00",
       "existing_preserved": false,
       "candidate_differs": false,
       "updated": false,
@@ -91146,7 +91146,7 @@
     },
     "images_import_version": 12,
     "media_extraction_version": 12,
-    "step_images_checked_at": "2026-12-14T21:35:12.708709+00:00",
+    "step_images_checked_at": "2026-12-22T16:56:52.058009+00:00",
     "copertina_verifica": {
       "esito": "ok",
       "verificata_il": "2026-12-07T16:15:14.714253+00:00"

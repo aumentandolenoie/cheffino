@@ -14674,7 +14674,7 @@
       "Unite anche i fagiolini con le zucchine e i pomodorini. Mescolate il tutto e servite la vostra insalata di orzo con pesto di rucola, fagiolini e zucchine!"
     ],
     "images_import_version": 8,
-    "step_images_checked_at": "2026-12-14T01:05:57.577372+00:00",
+    "step_images_checked_at": "2026-12-21T12:20:02.117594+00:00",
     "source_category": "Primi piatti",
     "source_cost": "Basso",
     "source_cook_minutes": 20,
@@ -14683,9 +14683,9 @@
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Insalata-di-orzo-con-pesto-di-rucola-fagiolini-e-zucchine.html",
-      "source_hash": "e31a58c2450d8d30c2ce1016e144014300a9cd36286dccf75eed6f5ada6baf55",
+      "source_hash": "70f3312cadc3024d8526dfecaf7ae78bcf8780196ee527732f9deda858f587dd",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-14T01:05:57.577346+00:00",
+      "checked_at": "2026-12-21T12:20:02.117566+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -22530,7 +22530,7 @@
       "validation_version": 1
     },
     "images_import_version": 6,
-    "step_images_checked_at": "2026-12-13T01:18:12.549367+00:00",
+    "step_images_checked_at": "2026-12-20T15:18:31.075618+00:00",
     "step_images": [
       [
         "https://ricette.giallozafferano.it/images/ricette/167/16741/16741_pasta_con_la_trota_strip_1-3.jpg"
@@ -22568,9 +22568,9 @@
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-la-trota.html",
-      "source_hash": "bb64183b60a7d36ad5e4fcaaa3deccc0091f81eca565af3af3ca8cbe577a1093",
+      "source_hash": "55875154aa9e2ba9350a1f0ea7a9471cd79066291cea8a63a9b0e444ecebeee8",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-13T01:18:12.549345+00:00",
+      "checked_at": "2026-12-20T15:18:31.075594+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -49100,13 +49100,13 @@
       "Aggiungete i pomodorini arrostiti e guarnite con qualche fogliolina di basilico. Servite subito la vostra pasta con crema di melanzane e ricotta salata!"
     ],
     "images_import_version": 7,
-    "step_images_checked_at": "2026-12-13T01:18:09.830992+00:00",
+    "step_images_checked_at": "2026-12-20T15:18:27.879200+00:00",
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-crema-di-melanzane-e-ricotta-salata.html",
-      "source_hash": "1e321d25607623ed9a2be8637b8b2ed28a8fe3416456d5c20e1a6fbc5f898d0b",
+      "source_hash": "dc46da3f5af630f5623a1d772953a8d44c460fa95697c24c3482b0fdde4530a0",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-13T01:18:09.830971+00:00",
+      "checked_at": "2026-12-20T15:18:27.879174+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -51229,13 +51229,13 @@
       "Consumate la pasta appena pronta; se dovesse avanzare, conservatela in frigorifero per un giorno al massimo. La crema di fagioli si conserva in frigo per un paio di giorni."
     ],
     "images_import_version": 7,
-    "step_images_checked_at": "2026-12-13T01:18:07.123022+00:00",
+    "step_images_checked_at": "2026-12-20T15:18:25.169388+00:00",
     "media_extraction": {
       "status": "partial",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-crema-di-fagioli-e-funghi.html",
-      "source_hash": "e56ad75453eff4d0ca6efa8d17a1bfd1fc418826f8d8c70d94cd4ab2d196ee02",
+      "source_hash": "6a5d9b4282637ea55060b3f34a8c5d231b47ddeeb0eab5e36189b9fdf857d2c4",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-13T01:18:07.123000+00:00",
+      "checked_at": "2026-12-20T15:18:25.169363+00:00",
       "existing_preserved": true,
       "candidate_differs": false,
       "updated": false,
@@ -72822,5 +72822,1016 @@
     "source_cook_minutes": 35,
     "source_sync_version": 1,
     "source_synced_at": "2026-12-17T15:53:03.818561+00:00"
+  },
+  {
+    "id": 124188111194681,
+    "name": "Pasta al ragù bianco di pesce",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 55,
+    "ingredients_display": [
+      "Spaghettoni 320 g",
+      "Filetto di merluzzo pulito 250 g",
+      "Dentice intero 400 g",
+      "Cipolle dorate 1",
+      "Olio extravergine d'oliva q.b.",
+      "Pepe nero q.b.",
+      "Prezzemolo q.b.",
+      "Maggiorana q.b.",
+      "Timo q.b.",
+      "Brandy 30 g",
+      "Scorza di limone 1",
+      "Peperoncino fresco q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-al-ragu-bianco-di-pesce.html",
+    "image_url": "https://www.giallozafferano.it/images/268-26859/Pasta-al-ragu-bianco-di-pesce_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 521.3,
+    "protein": null,
+    "carbs": 64.9,
+    "fats": 7.0,
+    "cost": null,
+    "ingredients": [
+      [
+        "Spaghettoni",
+        320,
+        "g"
+      ],
+      [
+        "Filetto di merluzzo pulito",
+        250,
+        "g"
+      ],
+      [
+        "Dentice intero",
+        400,
+        "g"
+      ],
+      [
+        "Cipolle dorate",
+        1,
+        "pezzi"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Prezzemolo",
+        null,
+        "q.b."
+      ],
+      [
+        "Maggiorana",
+        null,
+        "q.b."
+      ],
+      [
+        "Timo",
+        null,
+        "q.b."
+      ],
+      [
+        "Brandy",
+        30,
+        "g"
+      ],
+      [
+        "Scorza di limone",
+        1,
+        "pezzi"
+      ],
+      [
+        "Peperoncino fresco",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta al ragù bianco di pesce iniziate a pulire e sfilettare il dentice: per prima cosa incidete la pancia per eviscerarlo. Poi tagliate via le pinne e staccate la testa.",
+      "Tagliate il pesce a metà per ricavare i filetti, eliminate anche il pezzo della pancia. Non eliminate gli scarti della pulizia perché serviranno dopo per realizzare un brodo di pesce.",
+      "Una volta ricavati i due filetti, spellateli facendo passare la lame del coltello dalla coda tenendo tesa la pelle. Ora eliminate le lische con l'apposita pinzetta. Tagliate il dentice a cubetti di circa 2 cm.",
+      "Tagliate della stessa dimensione il merluzzo. Ponete le lische e gli scarti del dentice in una pentola.",
+      "Tostate bene gli scarti, poi coprite con 2 mestoli di acqua, salate e portate al bollore. Mondate e tritate la cipolla. In una padella versate l'olio, la cipolla, i rametti di prezzemolo e il peperoncino. Fate imbiondire la cipolla.",
+      "Versate i bocconcini di pesce e lasciate rosolare pochi minuti, quindi eliminate peperoncino e rametti di prezzemolo. Sfumate con il brandy.",
+      "Fiammeggiate con un cannello o con i fuochi del fornello. Salate e versate un mestolo di acqua, cuocete ancora 2 minuti. Lessate gli spaghettoni.",
+      "Mentre cuoce la pasta tritate le foglie del prezzemolo, il timo e la maggiorana. Scolate gli spaghetti tenendoli indietro di qualche minuto e versateli nel tegame con il pesce. Aggiungete il brodo di pesce filtrato e se serve acqua di cottura.",
+      "Terminate la pasta a fiamma spenta mantecando con olio, scorza di limone, trito di erbe e pepe. Impiattate la pasta al ragù bianco di pesce e decorate con maggiorana fresca."
+    ],
+    "steps_raw": [
+      "Per preparare la pasta al ragù bianco di pesce iniziate a pulire e sfilettare il dentice: per prima cosa incidete la pancia per eviscerarlo. Poi tagliate via le pinne 1 2 e staccate la testa 3 .",
+      "Tagliate il pesce a metà 4 per ricavare i filetti 5 , eliminate anche il pezzo della pancia 6 . Non eliminate gli scarti della pulizia perché serviranno dopo per realizzare un brodo di pesce.",
+      "Una volta ricavati i due filetti, spellateli facendo passare la lame del coltello dalla coda tenendo tesa la pelle 7 . Ora eliminate le lische con l'apposita pinzetta 8 . Tagliate il dentice a cubetti di circa 2 cm 9 .",
+      "Tagliate della stessa dimensione il merluzzo 10 11 . Ponete le lische e gli scarti del dentice in una pentola 12 .",
+      "Tostate bene gli scarti, poi coprite con 2 mestoli di acqua, salate e portate al bollore 13 . Mondate e tritate la cipolla 14 . In una padella versate l'olio, la cipolla, i rametti di prezzemolo e il peperoncino 15 . Fate imbiondire la cipolla.",
+      "Versate i bocconcini di pesce 16 e lasciate rosolare pochi minuti, quindi eliminate peperoncino e rametti di prezzemolo 17 . Sfumate con il brandy 18 .",
+      "Fiammeggiate con un cannello 19 o con i fuochi del fornello. Salate e versate un mestolo di acqua 20 , cuocete ancora 2 minuti. Lessate gli spaghettoni 21 .",
+      "Mentre cuoce la pasta tritate le foglie del prezzemolo, il timo e la maggiorana 22 . Scolate gli spaghetti tenendoli indietro di qualche minuto e versateli nel tegame con il pesce 23 . Aggiungete il brodo di pesce filtrato 24 e se serve acqua di cottura.",
+      "Terminate la pasta a fiamma spenta mantecando con olio, scorza di limone 25 , trito di erbe 26 e pepe. Impiattate la pasta al ragù bianco di pesce e decorate con maggiorana fresca 27 ."
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Medio",
+    "imported_at": "2026-12-21T12:19:22.119917+00:00",
+    "quantita_dedotte": [
+      {
+        "testo_fonte": "Scorza di limone 1",
+        "interpretato": [
+          "Scorza di limone",
+          1,
+          "pezzi"
+        ],
+        "regola": "agrumi_contati"
+      }
+    ],
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_19.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_20.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_21.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_22.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_23.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_24.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_25.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_26.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_27.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta al ragù bianco di pesce iniziate a pulire e sfilettare il dentice: per prima cosa incidete la pancia per eviscerarlo. Poi tagliate via le pinne e staccate la testa.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Tagliate il pesce a metà per ricavare i filetti, eliminate anche il pezzo della pancia. Non eliminate gli scarti della pulizia perché serviranno dopo per realizzare un brodo di pesce.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Una volta ricavati i due filetti, spellateli facendo passare la lame del coltello dalla coda tenendo tesa la pelle. Ora eliminate le lische con l'apposita pinzetta. Tagliate il dentice a cubetti di circa 2 cm.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Tagliate della stessa dimensione il merluzzo. Ponete le lische e gli scarti del dentice in una pentola.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Tostate bene gli scarti, poi coprite con 2 mestoli di acqua, salate e portate al bollore. Mondate e tritate la cipolla. In una padella versate l'olio, la cipolla, i rametti di prezzemolo e il peperoncino. Fate imbiondire la cipolla.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate i bocconcini di pesce e lasciate rosolare pochi minuti, quindi eliminate peperoncino e rametti di prezzemolo. Sfumate con il brandy.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Fiammeggiate con un cannello o con i fuochi del fornello. Salate e versate un mestolo di acqua, cuocete ancora 2 minuti. Lessate gli spaghettoni.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_19.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_20.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_21.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mentre cuoce la pasta tritate le foglie del prezzemolo, il timo e la maggiorana. Scolate gli spaghetti tenendoli indietro di qualche minuto e versateli nel tegame con il pesce. Aggiungete il brodo di pesce filtrato e se serve acqua di cottura.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_22.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_23.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_24.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Terminate la pasta a fiamma spenta mantecando con olio, scorza di limone, trito di erbe e pepe. Impiattate la pasta al ragù bianco di pesce e decorate con maggiorana fresca.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_25.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_26.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/268/26859/pasta-al-ragu-bianco-di-pesce_27.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-al-ragu-bianco-di-pesce.html",
+      "source_hash": "f4b7c03d8e6c065d5ae7363e7cc7d75f998caf762acc78c0d64d3da763c92211",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-21T12:19:53.790722+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 9,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-21T12:19:53.790735+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/268-26859/Pasta-al-ragu-bianco-di-pesce_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-21T12:20:23.028565+00:00"
+    },
+    "source_cook_minutes": 15,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:17.664140+00:00"
+  },
+  {
+    "id": 13918125495796,
+    "name": "Vellutata di patate",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 40,
+    "ingredients_display": [
+      "Patate gialle 600 g",
+      "Brodo vegetale 1 l",
+      "Panna fresca liquida 100 g",
+      "Burro 2 cucchiai",
+      "Rosmarino 2 rametti",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Pane casereccio 200 g",
+      "Aglio 1 spicchio",
+      "Olio extravergine d'oliva 2 cucchiai",
+      "Paprika dolce q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Vellutata-di-patate.html",
+    "image_url": "https://www.giallozafferano.it/images/294-29459/Vellutata-di-patate_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 460.0,
+    "protein": null,
+    "carbs": 55.4,
+    "fats": 23.5,
+    "cost": null,
+    "ingredients": [
+      [
+        "Patate gialle",
+        600,
+        "g"
+      ],
+      [
+        "Brodo vegetale",
+        1,
+        "l"
+      ],
+      [
+        "Panna fresca liquida",
+        100,
+        "g"
+      ],
+      [
+        "Burro",
+        2,
+        "cucchiai"
+      ],
+      [
+        "Rosmarino",
+        2,
+        "rametti"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Pane casereccio",
+        200,
+        "g"
+      ],
+      [
+        "Aglio",
+        1,
+        "spicchio"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        2,
+        "cucchiai"
+      ],
+      [
+        "Paprika dolce",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la vellutata di patate innanzitutto pelate le patate e tagliatele prima a fette e poi a cubetti di circa 1,5 cm. In un pentolino versate il burro.",
+      "Aggiungete il rosmarino e lasciate sciogliere il burro a fiamma dolce. Aggiungete le patate a cubetti e coprite con il brodo vegetale.",
+      "Chiudete con il coperchio, alzate la fiamma e portate a bollore, dopodiché abbassate il fuoco e lasciate cuocere per circa 20 minuti. Intanto tagliate il pane casereccio a cubetti di circa 2 cm.",
+      "In una padella scaldate lo spicchio d'aglio e il rosmarino in un giro d'olio. Versate i cubetti di pane, aromatizzate con la paprika e saltate a fuoco vivace fino a quando il pane non sarà croccante.",
+      "Nel frattempo le patate saranno giunte a cottura, quindi spegnete il fuoco e frullate con il mixer a immersione. Salate e unite la panna fresca.",
+      "Mescolate e impiattate la vellutata di patate. Completate con i crostini di pane, un giro d'olio di oliva a crudo e una macinata di pepe nero. La vostra vellutata di patate è pronta per essere servita!"
+    ],
+    "steps_raw": [
+      "Per preparare la vellutata di patate innanzitutto pelate le patate 1 e tagliatele prima a fette e poi a cubetti di circa 1,5 cm 2 . In un pentolino versate il burro 3 .",
+      "Aggiungete il rosmarino 4 e lasciate sciogliere il burro a fiamma dolce. Aggiungete le patate a cubetti 5 e coprite con il brodo vegetale 6 .",
+      "Chiudete con il coperchio, alzate la fiamma e portate a bollore, dopodiché abbassate il fuoco e lasciate cuocere per circa 20 minuti. Intanto tagliate il pane casereccio a cubetti di circa 2 cm 9 .",
+      "In una padella scaldate lo spicchio d'aglio e il rosmarino in un giro d'olio. Versate i cubetti di pane 10 , aromatizzate con la paprika 11 e saltate a fuoco vivace fino a quando il pane non sarà croccante 12 .",
+      "Nel frattempo le patate saranno giunte a cottura, quindi spegnete il fuoco e frullate con il mixer a immersione 13 . Salate e unite la panna fresca 15 .",
+      "Mescolate 16 e impiattate la vellutata di patate 17 . Completate con i crostini di pane, un giro d'olio di oliva a crudo e una macinata di pepe nero. La vostra vellutata di patate è pronta per essere servita 18 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-21T12:19:27.852930+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_18.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la vellutata di patate innanzitutto pelate le patate e tagliatele prima a fette e poi a cubetti di circa 1,5 cm. In un pentolino versate il burro.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete il rosmarino e lasciate sciogliere il burro a fiamma dolce. Aggiungete le patate a cubetti e coprite con il brodo vegetale.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Chiudete con il coperchio, alzate la fiamma e portate a bollore, dopodiché abbassate il fuoco e lasciate cuocere per circa 20 minuti. Intanto tagliate il pane casereccio a cubetti di circa 2 cm 9 .",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "In una padella scaldate lo spicchio d'aglio e il rosmarino in un giro d'olio. Versate i cubetti di pane 10 , aromatizzate con la paprika 11 e saltate a fuoco vivace fino a quando il pane non sarà croccante 12 .",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Nel frattempo le patate saranno giunte a cottura, quindi spegnete il fuoco e frullate con il mixer a immersione 13 . Salate e unite la panna fresca 15 .",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mescolate 16 e impiattate la vellutata di patate 17 . Completate con i crostini di pane, un giro d'olio di oliva a crudo e una macinata di pepe nero. La vostra vellutata di patate è pronta per essere servita 18 !",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/294/29459/vellutata-di-patate_18.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Vellutata-di-patate.html",
+      "source_hash": "b5d4f4bee2870eb03fb617c339dadb18d6a29b5cda396fd77f385df17de34c45",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-21T12:19:59.262312+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 6,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-21T12:19:59.262331+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/294-29459/Vellutata-di-patate_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-21T12:20:23.028565+00:00"
+    },
+    "source_cook_minutes": 25,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:14.872738+00:00"
+  },
+  {
+    "id": 181605698512859,
+    "name": "Vellutata di finocchi",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 60,
+    "ingredients_display": [
+      "Finocchi (da pulire) 1 kg",
+      "Scalogno 40 g",
+      "Zafferano (2 bustine da 0,15 g cad) 0,3 g",
+      "Brodo vegetale 300 g",
+      "Panna fresca liquida 30 g",
+      "Sale fino q.b.",
+      "Olio extravergine d'oliva 40 g",
+      "Finocchietto selvatico q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Vellutata-di-finocchi.html",
+    "image_url": "https://www.giallozafferano.it/images/166-16693/Vellutata-di-finocchi_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 199.2,
+    "protein": null,
+    "carbs": 21.1,
+    "fats": 12.9,
+    "cost": null,
+    "ingredients": [
+      [
+        "Finocchi (da pulire)",
+        1,
+        "kg"
+      ],
+      [
+        "Scalogno",
+        40,
+        "g"
+      ],
+      [
+        "Zafferano (2 bustine da 0,15 g cad)",
+        0.3,
+        "g"
+      ],
+      [
+        "Brodo vegetale",
+        300,
+        "g"
+      ],
+      [
+        "Panna fresca liquida",
+        30,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        40,
+        "g"
+      ],
+      [
+        "Finocchietto selvatico",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per realizzare la vellutata di finocchi per prima cosa preparate il brodo vegetale e tenetelo in caldo. Eliminate la base dei finocchi, poi divideteli a metà orizzontalmente e infine tagliateli a fettine.",
+      "Mondate e tritate finemente lo scalogno. In una pentola capiente versate l’olio e lo scalogno, poi salate e stufate a fuoco dolce per circa 5 minuti. Quando lo scalogno si sarà ammorbidito aggiungete i finocchi e rosolate a fuoco medio per una decina di minuti.",
+      "Quando i finocchi avranno preso colore, salate e coprite con il brodo. Mettete lo zafferano in una ciotolina a parte, aggiungete un dito di brodo tiepido e mescolate per scioglierlo.",
+      "Versate lo zafferano nella pentola, mescolate e cuocete con il coperchio per circa 30 minuti, sempre a fuoco medio. Trascorso questo tempo, trasferite il tutto in un boccale.",
+      "Frullate con un mixer a immersione per ottenere una purea, poi aggiustate di sale e unite la panna (conservate una piccola parte per la decorazione). Frullate nuovamente per amalgamare e rendere la consistenza omogenea.",
+      "Impiattate guarnendo con il finocchietto selvatico e qualche goccia di panna tenuta da parte. La vostra vellutata di finocchi è pronta per essere servita!"
+    ],
+    "steps_raw": [
+      "Per realizzare la vellutata di finocchi per prima cosa preparate il brodo vegetale e tenetelo in caldo. Eliminate la base dei finocchi 1 , poi divideteli a metà orizzontalmente 2 e infine tagliateli a fettine 3 .",
+      "Mondate e tritate finemente lo scalogno 4 . In una pentola capiente versate l’olio e lo scalogno, poi salate 5 e stufate a fuoco dolce per circa 5 minuti. Quando lo scalogno si sarà ammorbidito aggiungete i finocchi 6 e rosolate a fuoco medio per una decina di minuti.",
+      "Quando i finocchi avranno preso colore, salate e coprite con il brodo 7 . Mettete lo zafferano in una ciotolina a parte, aggiungete un dito di brodo tiepido 8 e mescolate per scioglierlo 9 .",
+      "Versate lo zafferano nella pentola 10 , mescolate e cuocete con il coperchio per circa 30 minuti, sempre a fuoco medio 11 . Trascorso questo tempo 12 , trasferite il tutto in un boccale.",
+      "Frullate con un mixer a immersione 13 per ottenere una purea, poi aggiustate di sale e unite la panna (conservate una piccola parte per la decorazione) 14 . Frullate nuovamente per amalgamare e rendere la consistenza omogenea 15 .",
+      "Impiattate guarnendo con il finocchietto selvatico 16 e qualche goccia di panna tenuta da parte 17 . La vostra vellutata di finocchi è pronta per essere servita 18 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": null,
+    "imported_at": "2026-12-21T12:19:39.109131+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_18.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per realizzare la vellutata di finocchi per prima cosa preparate il brodo vegetale e tenetelo in caldo. Eliminate la base dei finocchi, poi divideteli a metà orizzontalmente e infine tagliateli a fettine.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mondate e tritate finemente lo scalogno. In una pentola capiente versate l’olio e lo scalogno, poi salate e stufate a fuoco dolce per circa 5 minuti. Quando lo scalogno si sarà ammorbidito aggiungete i finocchi e rosolate a fuoco medio per una decina di minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Quando i finocchi avranno preso colore, salate e coprite con il brodo. Mettete lo zafferano in una ciotolina a parte, aggiungete un dito di brodo tiepido e mescolate per scioglierlo.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate lo zafferano nella pentola, mescolate e cuocete con il coperchio per circa 30 minuti, sempre a fuoco medio. Trascorso questo tempo, trasferite il tutto in un boccale.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Frullate con un mixer a immersione per ottenere una purea, poi aggiustate di sale e unite la panna (conservate una piccola parte per la decorazione). Frullate nuovamente per amalgamare e rendere la consistenza omogenea.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Impiattate guarnendo con il finocchietto selvatico e qualche goccia di panna tenuta da parte. La vostra vellutata di finocchi è pronta per essere servita!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/166/16693/vellutata-di-finocchi_18.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Vellutata-di-finocchi.html",
+      "source_hash": "101844c751044b4ffb53705380aaf6bc8bea5a6f21cafdb80d0ac53bc9f22b0c",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-21T12:19:56.476186+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 6,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-21T12:19:56.476199+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/166-16693/Vellutata-di-finocchi_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-21T12:20:23.028565+00:00"
+    },
+    "source_cook_minutes": 45,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:23.259219+00:00"
+  },
+  {
+    "id": 231014156530993,
+    "name": "Pasta al pomodoro cremosa",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 45,
+    "ingredients_display": [
+      "Paccheri rigati 320 g",
+      "Pomodorini datterini 500 g",
+      "Cipollotto fresco piccolo 1",
+      "Basilico q.b.",
+      "Scorza di limone non trattato q.b.",
+      "Bucce di pomodoro affumicate q.b.",
+      "Burro 30 g",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-al-pomodoro-cremosa.html",
+    "image_url": "https://www.giallozafferano.it/images/357-35771/Pasta-al-pomodoro-cremosa_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 413.0,
+    "protein": null,
+    "carbs": 66.2,
+    "fats": 11.3,
+    "cost": null,
+    "ingredients": [
+      [
+        "Paccheri rigati",
+        320,
+        "g"
+      ],
+      [
+        "Pomodorini datterini",
+        500,
+        "g"
+      ],
+      [
+        "Cipollotto fresco piccolo",
+        1,
+        "pezzi"
+      ],
+      [
+        "Basilico",
+        null,
+        "q.b."
+      ],
+      [
+        "Scorza di limone non trattato",
+        null,
+        "q.b."
+      ],
+      [
+        "Bucce di pomodoro affumicate",
+        null,
+        "q.b."
+      ],
+      [
+        "Burro",
+        30,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta al pomodoro cremosa, per prima cosa portate a bollore una pentola di acqua salata e cuocete la pasta al dente. Nel frattempo dedicatevi al condimento: dividete i datterini a metà e affettate finemente il cipollotto.",
+      "Versate il cipollotto in una padella capiente con un filo d’olio e fatelo rosolare dolcemente per una decina di minuti. Quando si sarà ammorbidito, grattugiate la scorza di limone e unite i pomodorini.",
+      "Salate e bagnate con un mestolo dell’acqua di cottura della pasta. Cuocete a fiamma media per circa 15 minuti, dopodiché profumate con le foglie di basilico e spegnete il fuoco.",
+      "Trasferite il sugo in un boccale e frullate con un mixer a immersione per ottenere una salsa omogenea. Se desiderate, potete passare la salsa con un colino per renderla ancora più liscia e vellutata.",
+      "Versate la salsa nella stessa padella, poi aromatizzate con un pizzico di buccia di pomodoro affumicata e altra scorza di limone grattugiata. Accendete il fuoco a fiamma bassa per farla restringere leggermente.",
+      "A questo punto la pasta sarà cotta, quindi scolatela direttamente nella padella con il sugo e mescolate delicatamente. In ultimo aggiungete ancora qualche foglia di basilico.",
+      "A fuoco spento, mantecate con un filo d’olio e un pezzetto di burro e amalgamate bene il tutto, aggiungendo se necessario poca acqua di cottura. Impiattate e servite la vostra pasta al pomodoro cremosa guarnendo con altro basilico a piacere!"
+    ],
+    "steps_raw": [
+      "Per preparare la pasta al pomodoro cremosa, per prima cosa portate a bollore una pentola di acqua salata e cuocete la pasta al dente 1 . Nel frattempo dedicatevi al condimento: dividete i datterini a metà 2 e affettate finemente il cipollotto 3 .",
+      "Versate il cipollotto in una padella capiente con un filo d’olio 4 e fatelo rosolare dolcemente per una decina di minuti. Quando si sarà ammorbidito, grattugiate la scorza di limone 5 e unite i pomodorini 6 .",
+      "Salate 7 e bagnate con un mestolo dell’acqua di cottura della pasta 8 . Cuocete a fiamma media per circa 15 minuti , dopodiché profumate con le foglie di basilico 9 e spegnete il fuoco.",
+      "Trasferite il sugo in un boccale 10 e frullate con un mixer a immersione 11 per ottenere una salsa omogenea 12 . Se desiderate, potete passare la salsa con un colino per renderla ancora più liscia e vellutata.",
+      "Versate la salsa nella stessa padella 13 , poi aromatizzate con un pizzico di buccia di pomodoro affumicata 14 e altra scorza di limone grattugiata 15 . Accendete il fuoco a fiamma bassa per farla restringere leggermente.",
+      "A questo punto la pasta sarà cotta, quindi scolatela direttamente nella padella con il sugo 16 e mescolate delicatamente 17 . In ultimo aggiungete ancora qualche foglia di basilico 18 .",
+      "A fuoco spento, mantecate con un filo d’olio e un pezzetto di burro 19 e amalgamate bene il tutto 20 , aggiungendo se necessario poca acqua di cottura. Impiattate e servite la vostra pasta al pomodoro cremosa guarnendo con altro basilico a piacere 21 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-21T12:19:44.420544+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_19.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_20.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_21.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta al pomodoro cremosa, per prima cosa portate a bollore una pentola di acqua salata e cuocete la pasta al dente. Nel frattempo dedicatevi al condimento: dividete i datterini a metà e affettate finemente il cipollotto.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate il cipollotto in una padella capiente con un filo d’olio e fatelo rosolare dolcemente per una decina di minuti. Quando si sarà ammorbidito, grattugiate la scorza di limone e unite i pomodorini.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Salate e bagnate con un mestolo dell’acqua di cottura della pasta. Cuocete a fiamma media per circa 15 minuti, dopodiché profumate con le foglie di basilico e spegnete il fuoco.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Trasferite il sugo in un boccale e frullate con un mixer a immersione per ottenere una salsa omogenea. Se desiderate, potete passare la salsa con un colino per renderla ancora più liscia e vellutata.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate la salsa nella stessa padella, poi aromatizzate con un pizzico di buccia di pomodoro affumicata e altra scorza di limone grattugiata. Accendete il fuoco a fiamma bassa per farla restringere leggermente.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "A questo punto la pasta sarà cotta, quindi scolatela direttamente nella padella con il sugo e mescolate delicatamente. In ultimo aggiungete ancora qualche foglia di basilico.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "A fuoco spento, mantecate con un filo d’olio e un pezzetto di burro e amalgamate bene il tutto, aggiungendo se necessario poca acqua di cottura. Impiattate e servite la vostra pasta al pomodoro cremosa guarnendo con altro basilico a piacere!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_19.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_20.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/357/35771/pasta-al-pomodoro-cremosa_21.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-al-pomodoro-cremosa.html",
+      "source_hash": "40abf7d8434787bea8d8416d44224619d5a63a33d8deb9e1babf78b15e3ee3a9",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-21T12:19:48.402859+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 7,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-21T12:19:48.402870+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/357-35771/Pasta-al-pomodoro-cremosa_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-21T12:20:23.028565+00:00"
+    },
+    "source_cook_minutes": 35,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-21T19:11:26.242997+00:00"
   }
 ]

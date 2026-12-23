@@ -99289,7 +99289,7 @@
     "name": "Tartare di salmone con crema di avocado e mandorle tostate",
     "emoji": "🍽️",
     "style": "Da classificare",
-    "type": "Da classificare",
+    "type": "Secondo",
     "time": 15,
     "ingredients_display": [
       "Filetto di salmone norvegese 400 g",
@@ -99408,7 +99408,7 @@
       "quindi uniteli alla polpa di avocado e mescolate per amalgamare il tutto 19 . Tostate anche le mandorle pelate 20 , prestando attenzione a non farle bruciare quindi iniziate a comporre la vostra tartare. Posizionate un coppa pasta da 7,5 cm di diametro e aiutandovi con un cucchiaio create il primo strato di crema all'avocado 21 .",
       "Aggiungete i cubetti di salmone ormai marinati 22 , livellate la superficie ed estraete il coppa pasta delicatamente 23 . Decorate il piatto con le mandorle a lamella e gli steli di erba cipollina 24 , quindi servite la vostra tartare di salmone con crema di avocado e mandorle tostate."
     ],
-    "needs_review": true,
+    "needs_review": false,
     "source_category": "Antipasti",
     "source_cost": null,
     "imported_at": "2026-12-21T12:19:36.280690+00:00",
@@ -99442,12 +99442,12 @@
       "dati_completi": true
     },
     "validazione_automatica": {
-      "approved": false,
-      "reasons": [
-        "attrezzatura_non_determinabile"
-      ],
+      "approved": true,
+      "reasons": [],
       "type": "Secondo",
-      "tools": [],
+      "tools": [
+        "Nessuna cottura"
+      ],
       "dietary_verified": [],
       "allergen_verified": false,
       "validation_version": 1
@@ -100044,7 +100044,7 @@
     "name": "Tartare di manzo",
     "emoji": "🍽️",
     "style": "Da classificare",
-    "type": "Da classificare",
+    "type": "Secondo",
     "time": 40,
     "ingredients_display": [
       "Scamone di manzo 220 g",
@@ -100149,7 +100149,7 @@
       "Continuate con il prezzemolo 16 , i capperi 17 e la senape 18 .",
       "Infine con la punta del cucchiaino create un incavo sulla superficie della tartare 19 e lasciate scivolare delicatamente un tuorlo nel centro 20 . La vostra tartare di manzo è pronta per essere servita 21 !"
     ],
-    "needs_review": true,
+    "needs_review": false,
     "source_category": "Secondi piatti",
     "source_cost": "Elevato",
     "imported_at": "2026-12-21T12:19:47.071809+00:00",
@@ -100163,12 +100163,12 @@
       "dati_completi": true
     },
     "validazione_automatica": {
-      "approved": false,
-      "reasons": [
-        "attrezzatura_non_determinabile"
-      ],
+      "approved": true,
+      "reasons": [],
       "type": "Secondo",
-      "tools": [],
+      "tools": [
+        "Nessuna cottura"
+      ],
       "dietary_verified": [],
       "allergen_verified": false,
       "validation_version": 1

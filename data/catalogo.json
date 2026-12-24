@@ -100755,7 +100755,10 @@
       "precedente": "https://www.giallozafferano.it/images/258-25886/Vellutata-di-verza-e-patate_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-24T11:56:52.625091+00:00"
-    }
+    },
+    "source_cook_minutes": 45,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-24T16:37:54.330965+00:00"
   },
   {
     "id": 252329852515858,
@@ -101054,7 +101057,10 @@
       "precedente": "https://www.giallozafferano.it/images/361-36105/Tinga-di-pollo_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-24T11:56:52.625091+00:00"
-    }
+    },
+    "source_cook_minutes": 75,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-24T16:37:45.067319+00:00"
   },
   {
     "id": 2418242090978,
@@ -101286,7 +101292,10 @@
       "precedente": "https://www.giallozafferano.it/images/174-17419/Vellutata-di-sedano-rapa_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-24T11:56:52.625091+00:00"
-    }
+    },
+    "source_cook_minutes": 50,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-24T16:37:41.798156+00:00"
   },
   {
     "id": 96986404249512,
@@ -101635,7 +101644,10 @@
       "precedente": "https://www.giallozafferano.it/images/161-16167/Timballo-di-salmone-e-zucchine_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-24T11:56:52.625091+00:00"
-    }
+    },
+    "source_cook_minutes": 60,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-24T16:37:47.785000+00:00"
   },
   {
     "id": 213855726755686,
@@ -101860,7 +101872,10 @@
       "precedente": "https://www.giallozafferano.it/images/171-17196/Vellutata-di-polenta_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-24T11:56:52.625091+00:00"
-    }
+    },
+    "source_cook_minutes": 20,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-24T16:37:51.623744+00:00"
   },
   {
     "id": 32508477562837,
@@ -102020,7 +102035,10 @@
       "precedente": "https://www.giallozafferano.it/images/262-26295/Pasta-al-pomodoro-arrosto-con-melanzane-e-zucchine_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-24T11:56:52.625091+00:00"
-    }
+    },
+    "source_cook_minutes": 40,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-24T16:37:38.995413+00:00"
   },
   {
     "id": 154591352251589,

@@ -14674,7 +14674,7 @@
       "Unite anche i fagiolini con le zucchine e i pomodorini. Mescolate il tutto e servite la vostra insalata di orzo con pesto di rucola, fagiolini e zucchine!"
     ],
     "images_import_version": 8,
-    "step_images_checked_at": "2026-12-21T12:20:02.117594+00:00",
+    "step_images_checked_at": "2026-12-28T13:41:14.440563+00:00",
     "source_category": "Primi piatti",
     "source_cost": "Basso",
     "source_cook_minutes": 20,
@@ -14683,9 +14683,9 @@
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Insalata-di-orzo-con-pesto-di-rucola-fagiolini-e-zucchine.html",
-      "source_hash": "70f3312cadc3024d8526dfecaf7ae78bcf8780196ee527732f9deda858f587dd",
+      "source_hash": "ceeb9f7a645083fc6959d0e009e36805d1ccf11bef49b26235c9ea3c0ea222c4",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-21T12:20:02.117566+00:00",
+      "checked_at": "2026-12-28T13:41:14.440546+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -22530,7 +22530,7 @@
       "validation_version": 1
     },
     "images_import_version": 6,
-    "step_images_checked_at": "2026-12-20T15:18:31.075618+00:00",
+    "step_images_checked_at": "2026-12-27T16:20:44.463790+00:00",
     "step_images": [
       [
         "https://ricette.giallozafferano.it/images/ricette/167/16741/16741_pasta_con_la_trota_strip_1-3.jpg"
@@ -22568,9 +22568,9 @@
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-la-trota.html",
-      "source_hash": "55875154aa9e2ba9350a1f0ea7a9471cd79066291cea8a63a9b0e444ecebeee8",
+      "source_hash": "40a591b9da59b509429ed6bd0fdbfad33f8d540ccf03288821370e0446e89e5e",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-20T15:18:31.075594+00:00",
+      "checked_at": "2026-12-27T16:20:44.463764+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -49100,13 +49100,13 @@
       "Aggiungete i pomodorini arrostiti e guarnite con qualche fogliolina di basilico. Servite subito la vostra pasta con crema di melanzane e ricotta salata!"
     ],
     "images_import_version": 7,
-    "step_images_checked_at": "2026-12-20T15:18:27.879200+00:00",
+    "step_images_checked_at": "2026-12-27T16:20:41.586110+00:00",
     "media_extraction": {
       "status": "complete",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-crema-di-melanzane-e-ricotta-salata.html",
-      "source_hash": "dc46da3f5af630f5623a1d772953a8d44c460fa95697c24c3482b0fdde4530a0",
+      "source_hash": "3f5c4d1b065cebf22ef30dc424f213da6eedf973c12e979be3af74785fa8b8ee",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-20T15:18:27.879174+00:00",
+      "checked_at": "2026-12-27T16:20:41.586083+00:00",
       "existing_preserved": true,
       "candidate_differs": true,
       "updated": false,
@@ -51229,13 +51229,13 @@
       "Consumate la pasta appena pronta; se dovesse avanzare, conservatela in frigorifero per un giorno al massimo. La crema di fagioli si conserva in frigo per un paio di giorni."
     ],
     "images_import_version": 7,
-    "step_images_checked_at": "2026-12-20T15:18:25.169388+00:00",
+    "step_images_checked_at": "2026-12-27T16:20:38.424834+00:00",
     "media_extraction": {
       "status": "partial",
       "source_url": "https://ricette.giallozafferano.it/Pasta-con-crema-di-fagioli-e-funghi.html",
-      "source_hash": "6a5d9b4282637ea55060b3f34a8c5d231b47ddeeb0eab5e36189b9fdf857d2c4",
+      "source_hash": "4d09ea4efa268270643d10363b0abcac5a0c92c5ef21f7b22cb2eae0048c96b9",
       "method": "jsonld-dom-blocks",
-      "checked_at": "2026-12-20T15:18:25.169363+00:00",
+      "checked_at": "2026-12-27T16:20:38.424805+00:00",
       "existing_preserved": true,
       "candidate_differs": false,
       "updated": false,
@@ -75515,5 +75515,1791 @@
     "source_cook_minutes": 20,
     "source_sync_version": 1,
     "source_synced_at": "2026-12-24T16:37:51.623744+00:00"
+  },
+  {
+    "id": 39434916428885,
+    "name": "Pasta al pesto con cozze e patate",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 48,
+    "ingredients_display": [
+      "Pennette Rigate Integrali 320 g",
+      "Cozze 1 kg",
+      "Patate 600 g",
+      "Olio extravergine d'oliva 1 cucchiaio",
+      "Basilico 60 g",
+      "Olio extravergine d'oliva 100 g",
+      "Ricotta vaccina 30 g",
+      "Pinoli 30 g",
+      "Sale fino 3 g",
+      "Basilico q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-al-pesto-con-cozze-e-patate.html",
+    "image_url": "https://www.giallozafferano.it/images/305-30556/Pasta-al-pesto-con-cozze-e-patate_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 931.6,
+    "protein": null,
+    "carbs": 97.2,
+    "fats": 39.9,
+    "cost": null,
+    "ingredients": [
+      [
+        "Pennette Rigate Integrali",
+        320,
+        "g"
+      ],
+      [
+        "Cozze",
+        1,
+        "kg"
+      ],
+      [
+        "Patate",
+        600,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        1,
+        "cucchiai"
+      ],
+      [
+        "Basilico",
+        60,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        100,
+        "g"
+      ],
+      [
+        "Ricotta vaccina",
+        30,
+        "g"
+      ],
+      [
+        "Pinoli",
+        30,
+        "g"
+      ],
+      [
+        "Sale fino",
+        3,
+        "g"
+      ],
+      [
+        "Basilico",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta al pesto con cozze e patate iniziate dal pesto: versate nel boccale le foglie di basilico, l’olio extravergine d’oliva, il sale e la ricotta.",
+      "Aggiungete i pinoli e frullate con il mixer a immersione fino a ottenere un composto omogeneo, poi tenete da parte. Occupatevi delle cozze: sciacquatele sotto acqua corrente fredda, eliminate le incrostazioni dal guscio con una spazzola rigida o una paglietta d'acciaio, quindi strappate il bisso (il filamento che fuoriesce dal lato della conchiglia). Risciacquatele bene e scartate quelle rotte o già aperte.",
+      "Scaldate un giro d'olio in padella e versate le cozze, poi chiudete con il coperchio e cuocete per circa 5 minuti, finché non si saranno aperte.",
+      "Scolate le cozze e conservate l’acqua di cottura filtrandola con un colino, quindi sgusciatele. Passate alle patate: togliete la buccia.",
+      "Tagliatele prima a fette e poi riducetele a cubetti di circa 5 mm. Nel frattempo portate a ebollizione abbondante acqua salata e cuocete la pasta.",
+      "Quando mancano 5 minuti al termine della cottura, aggiungete anche le patate. Scolate tutto insieme direttamente in una padella, poi unite l’acqua delle cozze filtrata e terminate la cottura della pasta.",
+      "Spegnete il fuoco, unite il pesto e le cozze, poi mescolate bene. Servite la vostra pasta al pesto con cozze e patate guarnendo i piatti con qualche fogliolina di basilico fresco!"
+    ],
+    "steps_raw": [
+      "Per preparare la pasta al pesto con cozze e patate iniziate dal pesto: versate nel boccale le foglie di basilico, l’olio extravergine d’oliva 1 , il sale e la ricotta 2 .",
+      "Aggiungete i pinoli 4 e frullate con il mixer a immersione 5 fino a ottenere un composto omogeneo, poi tenete da parte. Occupatevi delle cozze: sciacquatele sotto acqua corrente fredda, eliminate le incrostazioni dal guscio con una spazzola rigida o una paglietta d'acciaio, quindi strappate il bisso (il filamento che fuoriesce dal lato della conchiglia). Risciacquatele bene e scartate quelle rotte o già aperte 6 .",
+      "Scaldate un giro d'olio in padella e versate le cozze 7 , poi chiudete con il coperchio 8 e cuocete per circa 5 minuti, finché non si saranno aperte 9 .",
+      "Scolate le cozze e conservate l’acqua di cottura filtrandola con un colino 10 , quindi sgusciatele 11 . Passate alle patate: togliete la buccia 12 .",
+      "Tagliatele prima a fette 13 e poi riducetele a cubetti di circa 5 mm 14 . Nel frattempo portate a ebollizione abbondante acqua salata e cuocete la pasta 15 .",
+      "Quando mancano 5 minuti al termine della cottura, aggiungete anche le patate 16 . Scolate tutto insieme direttamente in una padella 17 , poi unite l’acqua delle cozze filtrata e terminate la cottura della pasta 18 .",
+      "Spegnete il fuoco, unite il pesto 19 e le cozze 20 , poi mescolate bene. Servite la vostra pasta al pesto con cozze e patate guarnendo i piatti con qualche fogliolina di basilico fresco 21 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": null,
+    "imported_at": "2026-12-28T13:40:25.442251+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_19.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_20.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_21.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta al pesto con cozze e patate iniziate dal pesto: versate nel boccale le foglie di basilico, l’olio extravergine d’oliva, il sale e la ricotta.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete i pinoli e frullate con il mixer a immersione fino a ottenere un composto omogeneo, poi tenete da parte. Occupatevi delle cozze: sciacquatele sotto acqua corrente fredda, eliminate le incrostazioni dal guscio con una spazzola rigida o una paglietta d'acciaio, quindi strappate il bisso (il filamento che fuoriesce dal lato della conchiglia). Risciacquatele bene e scartate quelle rotte o già aperte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Scaldate un giro d'olio in padella e versate le cozze, poi chiudete con il coperchio e cuocete per circa 5 minuti, finché non si saranno aperte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Scolate le cozze e conservate l’acqua di cottura filtrandola con un colino, quindi sgusciatele. Passate alle patate: togliete la buccia.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Tagliatele prima a fette e poi riducetele a cubetti di circa 5 mm. Nel frattempo portate a ebollizione abbondante acqua salata e cuocete la pasta.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Quando mancano 5 minuti al termine della cottura, aggiungete anche le patate. Scolate tutto insieme direttamente in una padella, poi unite l’acqua delle cozze filtrata e terminate la cottura della pasta.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Spegnete il fuoco, unite il pesto e le cozze, poi mescolate bene. Servite la vostra pasta al pesto con cozze e patate guarnendo i piatti con qualche fogliolina di basilico fresco!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_19.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_20.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/305/30556/pasta-al-pesto-con-cozze-e-patate_21.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-al-pesto-con-cozze-e-patate.html",
+      "source_hash": "058103cda4f957d6edd624049850bf054bc2a360001a18faf5c0d2e5634ae5c9",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-28T13:40:57.754319+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 7,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-28T13:40:57.754328+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/305-30556/Pasta-al-pesto-con-cozze-e-patate_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-28T13:41:36.642711+00:00"
+    },
+    "source_cook_minutes": 18,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-28T20:09:41.505612+00:00"
+  },
+  {
+    "id": 81831013758038,
+    "name": "Tacchino al forno",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Secondo",
+    "time": 110,
+    "ingredients_display": [
+      "Cosce di tacchino 1 kg",
+      "Patate novelle 600 g",
+      "Vino bianco secco 50 g",
+      "Aglio 2 spicchi",
+      "Burro 40 g",
+      "Sale fino q.b.",
+      "Olio extravergine d'oliva 40 g",
+      "Rosmarino 1 rametto",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Prezzemolo 1 ciuffo",
+      "Succo di limone 30 g",
+      "Curry 1 cucchiaino"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Tacchino-al-forno.html",
+    "image_url": "https://www.giallozafferano.it/images/232-23255/Tacchino-al-forno_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 661.8,
+    "protein": null,
+    "carbs": 30.0,
+    "fats": 35.4,
+    "cost": null,
+    "ingredients": [
+      [
+        "Cosce di tacchino",
+        1,
+        "kg"
+      ],
+      [
+        "Patate novelle",
+        600,
+        "g"
+      ],
+      [
+        "Vino bianco secco",
+        50,
+        "g"
+      ],
+      [
+        "Aglio",
+        2,
+        "spicchi"
+      ],
+      [
+        "Burro",
+        40,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        40,
+        "g"
+      ],
+      [
+        "Rosmarino",
+        1,
+        "rametti"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Prezzemolo",
+        1,
+        "ciuffi"
+      ],
+      [
+        "Succo di limone",
+        30,
+        "g"
+      ],
+      [
+        "Curry",
+        1,
+        "cucchiaini"
+      ]
+    ],
+    "steps": [
+      "Per preparare il tacchino al forno con patate tagliare in due o 3 parti il cosciotto di tacchino. Lavate bene la carne e asciugatela con un canovaccio. Adagiate la carne in un recipiente non troppo grande e condite con olio, il prezzemolo tritato",
+      "il sale, il rosmarino, il curry,",
+      "e il succo di limone. Mescolate il tutto con le mani in modo da riscoprire la carne con gli aromi. Coprite con la pellicola e lasciate marinare per 1 ora. Intanto lavate e pelate le patate novelle e tagliatele a metà o, se preferite, lasciatele intere.",
+      "Oliate una pirofila da forno, trascorso il tempo di marinatura del tacchino disponete quest’ultimo nella teglia con la marinatura. Condite con il vino.",
+      "l'aglio sbucciato e l'olio. Unite anche le patate, coprite con un foglio di carta d’alluminio e fate cuocere a 200° in forno ventilato per 30 minuti.",
+      "Dopo 30 minuti sfornate, togliete la carta stagnola e rigirate i pezzi di tacchino. Continuate la cottura in forno, senza carta stagnola per 50-60 minuti. Girate spesso gli ingredienti per farli rosolare bene, e bagnatela con il liquido di cottura. Gli ultimi 10 minuti aggiungete sulla carne dei fiocchetti di burro per creare una crosticona in superficie. Il tacchino al forno è pronto per essere servito."
+    ],
+    "steps_raw": [
+      "Per preparare il tacchino al forno con patate tagliare in due o 3 parti il cosciotto di tacchino 1 . Lavate bene la carne e asciugatela con un canovaccio. Adagiate la carne in un recipiente non troppo grande e condite con olio 2 , il prezzemolo tritato 3",
+      "il sale 4 , il rosmarino 5 , il curry 6 ,",
+      "e il succo di limone 7 . Mescolate il tutto con le mani in modo da riscoprire la carne con gli aromi. Coprite con la pellicola 8 e lasciate marinare per 1 ora. Intanto lavate e pelate le patate novelle 9 e tagliatele a metà o, se preferite, lasciatele intere.",
+      "Oliate una pirofila da forno 10 , trascorso il tempo di marinatura del tacchino disponete quest’ultimo nella teglia con la marinatura 11 . Condite con il vino 12 .",
+      "l'aglio sbucciato 13 e l'olio. Unite anche le patate 14 , coprite con un foglio di carta d’alluminio e fate cuocere a 200° in forno ventilato per 30 minuti.",
+      "Dopo 30 minuti sfornate, togliete la carta stagnola e rigirate i pezzi di tacchino. Continuate la cottura in forno, senza carta stagnola per 50-60 minuti. Girate spesso gli ingredienti per farli rosolare bene, e bagnatela con il liquido di cottura 17 . Gli ultimi 10 minuti aggiungete sulla carne dei fiocchetti di burro per creare una crosticona in superficie. Il tacchino al forno è pronto per essere servito 18 ."
+    ],
+    "needs_review": false,
+    "source_category": "Secondi piatti",
+    "source_cost": "Medio",
+    "imported_at": "2026-12-28T13:40:28.262958+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Secondo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Secondi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Secondo",
+      "tools": [
+        "Forno",
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_18.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare il tacchino al forno con patate tagliare in due o 3 parti il cosciotto di tacchino. Lavate bene la carne e asciugatela con un canovaccio. Adagiate la carne in un recipiente non troppo grande e condite con olio, il prezzemolo tritato",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "il sale, il rosmarino, il curry,",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "e il succo di limone. Mescolate il tutto con le mani in modo da riscoprire la carne con gli aromi. Coprite con la pellicola e lasciate marinare per 1 ora. Intanto lavate e pelate le patate novelle e tagliatele a metà o, se preferite, lasciatele intere.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Oliate una pirofila da forno, trascorso il tempo di marinatura del tacchino disponete quest’ultimo nella teglia con la marinatura. Condite con il vino.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "l'aglio sbucciato e l'olio. Unite anche le patate, coprite con un foglio di carta d’alluminio e fate cuocere a 200° in forno ventilato per 30 minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Dopo 30 minuti sfornate, togliete la carta stagnola e rigirate i pezzi di tacchino. Continuate la cottura in forno, senza carta stagnola per 50-60 minuti. Girate spesso gli ingredienti per farli rosolare bene, e bagnatela con il liquido di cottura 17 . Gli ultimi 10 minuti aggiungete sulla carne dei fiocchetti di burro per creare una crosticona in superficie. Il tacchino al forno è pronto per essere servito 18 .",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/232/23255/tacchino-al-forno_18.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Tacchino-al-forno.html",
+      "source_hash": "f9b4bd5ccfd185fd51f349d723ffe03c9191c27d0e730388b88bdfc5581876d9",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-28T13:41:06.075160+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 6,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-28T13:41:06.075170+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/232-23255/Tacchino-al-forno_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-28T13:41:36.642711+00:00"
+    },
+    "source_cook_minutes": 90,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-28T20:09:46.904316+00:00"
+  },
+  {
+    "id": 55823419516935,
+    "name": "Torta salata senza glutine spinaci e tofu",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Piatto unico",
+    "time": 100,
+    "ingredients_display": [
+      "Farina di riso 120 g",
+      "Acqua 80 g",
+      "Olio extravergine d'oliva 10 g",
+      "Sale fino 2 g",
+      "Tofu 200 g",
+      "Spinaci 300 g",
+      "Uova 1",
+      "Cipolle 60 g",
+      "Latte di soia senza zucchero 100 g",
+      "Olio extravergine d'oliva 20 g",
+      "Sale fino q.b.",
+      "Pepe nero q.b.",
+      "Maggiorana q.b.",
+      "Noce moscata q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Torta-salata-senza-glutine-spinaci-e-tofu.html",
+    "image_url": "https://www.giallozafferano.it/images/308-30803/Torta-salata-senza-glutine-spinaci-e-tofu_780x520_wm.jpg",
+    "servings": 6,
+    "kcal": 183.9,
+    "protein": null,
+    "carbs": 22.0,
+    "fats": 8.0,
+    "cost": null,
+    "ingredients": [
+      [
+        "Farina di riso",
+        120,
+        "g"
+      ],
+      [
+        "Acqua",
+        80,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        10,
+        "g"
+      ],
+      [
+        "Sale fino",
+        2,
+        "g"
+      ],
+      [
+        "Tofu",
+        200,
+        "g"
+      ],
+      [
+        "Spinaci",
+        300,
+        "g"
+      ],
+      [
+        "Uova",
+        1,
+        "pezzi"
+      ],
+      [
+        "Cipolle",
+        60,
+        "g"
+      ],
+      [
+        "Latte di soia senza zucchero",
+        100,
+        "g"
+      ],
+      [
+        "Olio extravergine d'oliva",
+        20,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Maggiorana",
+        null,
+        "q.b."
+      ],
+      [
+        "Noce moscata",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la torta salata senza glutine spinaci e tofu, come prima cosa dedicatevi alla base. In una ciotola mettete la farina di riso e aggiungete il sale. Versate l’acqua a filo e impastate. In ultimo unite anche l’olio.",
+      "Una volta che l’olio è stato assorbito dalla farina, spostatevi sul piano di lavoro e continuate a impastare fino a ottenere un composto compatto. Adagiate l’impasto su un foglio di carta forno e, con un mattarello, tirate una sfoglia circolare da 30 cm di diametro e spessa circa 3 mm.",
+      "Sistemate la sfoglia all’interno di uno stampo da 20 cm, quindi eliminate i bordi in eccesso. Lasciate riposare la base in frigorifero fino al momento dell’utilizzo. Dedicatevi ora al ripieno e cominciate tagliando a fette la cipolla.",
+      "In una pentola versate un filo d’olio, aggiungete la cipolla e fate stufare, a fuoco medio-basso, per 4-5 minuti. Unite gli spinaci, regolate di sale e fate cuocere per 5-6 minuti, mescolando di tanto in tanto. Spegnete la fiamma e fate intiepidire.",
+      "Intanto tagliate a cubetti il tofu. In una ciotola sgusciate un uovo, aggiungete il latte di soia e regolate di sale e pepe.",
+      "Mescolate con una frusta fino ad ottenere un composto omogeneo. Unite il tofu e gli spinaci.",
+      "Profumate con maggiorana e noce moscata, quindi mescolate.",
+      "Versate il tutto nello stampo e livellate. Cuocete in forno statico a 180°C per 60 minuti, sul ripiano più basso del forno. Fate intiepidire, sformate e servite. La vostra torta salata senza glutine spinaci e tofu è pronta per essere gustata!"
+    ],
+    "steps_raw": [
+      "Per preparare la torta salata senza glutine spinaci e tofu, come prima cosa dedicatevi alla base. In una ciotola mettete la farina di riso e aggiungete il sale 1 . Versate l’acqua a filo e impastate 2 . In ultimo unite anche l’olio 3 .",
+      "Una volta che l’olio è stato assorbito dalla farina, spostatevi sul piano di lavoro 4 e continuate a impastare fino a ottenere un composto compatto 5 . Adagiate l’impasto su un foglio di carta forno e, con un mattarello 6 , tirate una sfoglia circolare da 30 cm di diametro e spessa circa 3 mm.",
+      "Sistemate la sfoglia all’interno di uno stampo da 20 cm 7 , quindi eliminate i bordi in eccesso 8 . Lasciate riposare la base in frigorifero fino al momento dell’utilizzo. Dedicatevi ora al ripieno e cominciate tagliando a fette la cipolla 9 .",
+      "In una pentola versate un filo d’olio, aggiungete la cipolla 10 e fate stufare, a fuoco medio-basso, per 4-5 minuti. Unite gli spinaci 11 , regolate di sale 12 e fate cuocere per 5-6 minuti, mescolando di tanto in tanto. Spegnete la fiamma e fate intiepidire.",
+      "Intanto tagliate a cubetti il tofu 13 . In una ciotola sgusciate un uovo, aggiungete il latte di soia 14 e regolate di sale e pepe 15 .",
+      "Mescolate con una frusta 16 fino ad ottenere un composto omogeneo. Unite il tofu 17 e gli spinaci 18 .",
+      "Profumate con maggiorana 19 e noce moscata 20 , quindi mescolate 21 .",
+      "Versate il tutto nello stampo 22 e livellate. Cuocete in forno statico a 180°C per 60 minuti, sul ripiano più basso del forno 23 . Fate intiepidire, sformate e servite. La vostra torta salata senza glutine spinaci e tofu è pronta per essere gustata 24 !"
+    ],
+    "needs_review": false,
+    "source_category": "Torte salate",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-28T13:40:31.205816+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Piatto unico",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Torte salate",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Piatto unico",
+      "tools": [
+        "Forno",
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_19.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_20.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_21.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_22.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_23.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_24.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la torta salata senza glutine spinaci e tofu, come prima cosa dedicatevi alla base. In una ciotola mettete la farina di riso e aggiungete il sale. Versate l’acqua a filo e impastate. In ultimo unite anche l’olio.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Una volta che l’olio è stato assorbito dalla farina, spostatevi sul piano di lavoro e continuate a impastare fino a ottenere un composto compatto. Adagiate l’impasto su un foglio di carta forno e, con un mattarello, tirate una sfoglia circolare da 30 cm di diametro e spessa circa 3 mm.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Sistemate la sfoglia all’interno di uno stampo da 20 cm, quindi eliminate i bordi in eccesso. Lasciate riposare la base in frigorifero fino al momento dell’utilizzo. Dedicatevi ora al ripieno e cominciate tagliando a fette la cipolla.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "In una pentola versate un filo d’olio, aggiungete la cipolla e fate stufare, a fuoco medio-basso, per 4-5 minuti. Unite gli spinaci, regolate di sale e fate cuocere per 5-6 minuti, mescolando di tanto in tanto. Spegnete la fiamma e fate intiepidire.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Intanto tagliate a cubetti il tofu. In una ciotola sgusciate un uovo, aggiungete il latte di soia e regolate di sale e pepe.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mescolate con una frusta fino ad ottenere un composto omogeneo. Unite il tofu e gli spinaci.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Profumate con maggiorana e noce moscata, quindi mescolate.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_19.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_20.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_21.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate il tutto nello stampo e livellate. Cuocete in forno statico a 180°C per 60 minuti, sul ripiano più basso del forno. Fate intiepidire, sformate e servite. La vostra torta salata senza glutine spinaci e tofu è pronta per essere gustata!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_22.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_23.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/308/30803/torta-salata-senza-glutine-spinaci-e-tofu_24.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Torta-salata-senza-glutine-spinaci-e-tofu.html",
+      "source_hash": "0d11ed800dbe5328f03bcba5c834b7f4b997ce41360d6ea12bc9ddaadf548870",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-28T13:41:11.523118+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 8,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-28T13:41:11.523128+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/308-30803/Torta-salata-senza-glutine-spinaci-e-tofu_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-28T13:41:36.642711+00:00"
+    },
+    "source_cook_minutes": 70,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-28T20:09:44.195333+00:00"
+  },
+  {
+    "id": 136117963389500,
+    "name": "Pasta al lardo con verza e patate",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 80,
+    "ingredients_display": [
+      "Ditaloni 320 g",
+      "Patate 800 g",
+      "Verza (da pulire) 320 g",
+      "Lardo 80 g",
+      "Cipolle dorate 1",
+      "Grana Padano DOP (da grattugiare) 60 g",
+      "Rosmarino q.b.",
+      "Acqua q.b.",
+      "Olio extravergine d'oliva q.b.",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-al-lardo-con-verza-e-patate.html",
+    "image_url": "https://www.giallozafferano.it/images/241-24101/Pasta-al-lardo-con-verza-e-patate_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": null,
+    "protein": null,
+    "carbs": null,
+    "fats": null,
+    "cost": null,
+    "ingredients": [
+      [
+        "Ditaloni",
+        320,
+        "g"
+      ],
+      [
+        "Patate",
+        800,
+        "g"
+      ],
+      [
+        "Verza (da pulire)",
+        320,
+        "g"
+      ],
+      [
+        "Lardo",
+        80,
+        "g"
+      ],
+      [
+        "Cipolle dorate",
+        1,
+        "pezzi"
+      ],
+      [
+        "Grana Padano DOP (da grattugiare)",
+        60,
+        "g"
+      ],
+      [
+        "Rosmarino",
+        null,
+        "q.b."
+      ],
+      [
+        "Acqua",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        null,
+        "q.b."
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per realizzare la pasta al lardo con verza e patate per prima cosa sfogliate la verza eliminando le foglie esterne più coriacee, lavate sotto l’acqua corrente e asciugate con un canovaccio. Eliminate la costa centrale e tagliate le foglie a listarelle di circa 1 cm. Tenete da parte 50 g per la decorazione.",
+      "Tagliate il lardo a dadini, poi sbucciate le patate e riducete anch’esse a cubetti di 1 cm. Infine mondate la cipolla e tritatela finemente.",
+      "Versate il lardo in una pentola capiente e lasciatelo sciogliere completamente, poi unite le patate. Dopo aver fatto rosolare le patate, aggiungete le cipolle e mescolate per qualche minuto.",
+      "A questo punto coprite con acqua a filo, abbassate il fuoco e cuocete per 10 minuti con il coperchio. Quando le patate saranno quasi cotte, schiacciatele grossolanamente col dorso di un cucchiaio.",
+      "Ora unite la verza, salate, pepate e profumate con il rosmarino.",
+      "Aggiungete circa 500 g di acqua e cuocete per altri 10 minuti. Portate a bollore una pentola di acqua che vi servirà in seguito. Nel frattempo saltate i 50 g di verza in una padella antiaderente con un filo di olio fino a renderli croccanti, poi teneteli da parte.",
+      "Trascorso il tempo di cottura della verza e delle patate unite la pasta e portatela a cottura aggiungendo un mestolo di acqua bollente per volta, come un risotto. Quando la pasta sarà cotta, spegnete il fuoco e regolate di sale e di pepe, poi mantecate con il formaggio grattugiato e mescolate bene. Completate con la verza croccante e servite la vostra pasta al lardo con verza e patate ben calda!"
+    ],
+    "steps_raw": [
+      "Per realizzare la pasta al lardo con verza e patate per prima cosa sfogliate la verza eliminando le foglie esterne più coriacee, lavate sotto l’acqua corrente e asciugate con un canovaccio 1 . Eliminate la costa centrale 2 e tagliate le foglie a listarelle di circa 1 cm 3 . Tenete da parte 50 g per la decorazione.",
+      "Tagliate il lardo a dadini 4 , poi sbucciate le patate e riducete anch’esse a cubetti di 1 cm 5 . Infine mondate la cipolla e tritatela finemente 6 .",
+      "Versate il lardo in una pentola capiente 7 e lasciatelo sciogliere completamente, poi unite le patate 8 . Dopo aver fatto rosolare le patate, aggiungete le cipolle 9 e mescolate per qualche minuto.",
+      "A questo punto coprite con acqua a filo 10 , abbassate il fuoco e cuocete per 10 minuti con il coperchio 11 . Quando le patate saranno quasi cotte, schiacciatele grossolanamente col dorso di un cucchiaio 12 .",
+      "Ora unite la verza 13 , salate, pepate 14 e profumate con il rosmarino 15 .",
+      "Aggiungete circa 500 g di acqua 16 e cuocete per altri 10 minuti. Portate a bollore una pentola di acqua che vi servirà in seguito. Nel frattempo saltate i 50 g di verza in una padella antiaderente con un filo di olio 17 fino a renderli croccanti, poi teneteli da parte 18 .",
+      "Trascorso il tempo di cottura della verza e delle patate unite la pasta 19 e portatela a cottura aggiungendo un mestolo di acqua bollente per volta, come un risotto. Quando la pasta sarà cotta, spegnete il fuoco e regolate di sale e di pepe, poi mantecate con il formaggio grattugiato e mescolate bene 20 . Completate con la verza croccante e servite la vostra pasta al lardo con verza e patate ben calda 21 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-28T13:40:37.033358+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_19.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_20.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_21.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per realizzare la pasta al lardo con verza e patate per prima cosa sfogliate la verza eliminando le foglie esterne più coriacee, lavate sotto l’acqua corrente e asciugate con un canovaccio. Eliminate la costa centrale e tagliate le foglie a listarelle di circa 1 cm. Tenete da parte 50 g per la decorazione.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Tagliate il lardo a dadini, poi sbucciate le patate e riducete anch’esse a cubetti di 1 cm. Infine mondate la cipolla e tritatela finemente.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate il lardo in una pentola capiente e lasciatelo sciogliere completamente, poi unite le patate. Dopo aver fatto rosolare le patate, aggiungete le cipolle e mescolate per qualche minuto.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "A questo punto coprite con acqua a filo, abbassate il fuoco e cuocete per 10 minuti con il coperchio. Quando le patate saranno quasi cotte, schiacciatele grossolanamente col dorso di un cucchiaio.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Ora unite la verza, salate, pepate e profumate con il rosmarino.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete circa 500 g di acqua e cuocete per altri 10 minuti. Portate a bollore una pentola di acqua che vi servirà in seguito. Nel frattempo saltate i 50 g di verza in una padella antiaderente con un filo di olio fino a renderli croccanti, poi teneteli da parte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Trascorso il tempo di cottura della verza e delle patate unite la pasta e portatela a cottura aggiungendo un mestolo di acqua bollente per volta, come un risotto. Quando la pasta sarà cotta, spegnete il fuoco e regolate di sale e di pepe, poi mantecate con il formaggio grattugiato e mescolate bene. Completate con la verza croccante e servite la vostra pasta al lardo con verza e patate ben calda!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_19.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_20.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/241/24101/pasta-al-lardo-con-verza-e-patate_21.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-al-lardo-con-verza-e-patate.html",
+      "source_hash": "6b8d8ac88f1be79bfeeb3cfe6cd10042d82db07eac8cd5da0ddfffced2215ff5",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-28T13:40:55.039293+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 7,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-28T13:40:55.039304+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/241-24101/Pasta-al-lardo-con-verza-e-patate_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-28T13:41:36.642711+00:00"
+    },
+    "source_cook_minutes": 60,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-28T20:09:49.744238+00:00"
+  },
+  {
+    "id": 263889580162084,
+    "name": "Stufato di pollo con castagne e funghi",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Secondo",
+    "time": 140,
+    "ingredients_display": [
+      "Pollo intero 1,2 kg",
+      "Castagne (già cotte a vapore e pulite) 200 g",
+      "Funghi finferli (gallinacci) 300 g",
+      "Cipolle 1",
+      "Carote 2",
+      "Sedano 1 costa",
+      "Aglio in camicia 2 spicchi",
+      "Vino rosso 200 ml",
+      "Timo 1 rametto",
+      "Prezzemolo q.b.",
+      "Olio extravergine d'oliva 4 cucchiai",
+      "Sale q.b.",
+      "Pepe nero q.b.",
+      "Farina di mais bramata 250 g",
+      "Acqua 1 l",
+      "Parmigiano Reggiano DOP (da grattugiare) 50 g",
+      "Burro 30 g",
+      "Sale 7 g"
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Stufato-di-pollo-con-castagne-e-funghi.html",
+    "image_url": "https://www.giallozafferano.it/images/289-28911/Stufato-di-pollo-con-castagne-e-funghi_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 1297.6,
+    "protein": null,
+    "carbs": 85.9,
+    "fats": 71.6,
+    "cost": null,
+    "ingredients": [
+      [
+        "Pollo intero",
+        1.2,
+        "kg"
+      ],
+      [
+        "Castagne (già cotte a vapore e pulite)",
+        200,
+        "g"
+      ],
+      [
+        "Funghi finferli (gallinacci)",
+        300,
+        "g"
+      ],
+      [
+        "Cipolle",
+        1,
+        "pezzi"
+      ],
+      [
+        "Carote",
+        2,
+        "pezzi"
+      ],
+      [
+        "Sedano",
+        1,
+        "coste"
+      ],
+      [
+        "Aglio in camicia",
+        2,
+        "spicchi"
+      ],
+      [
+        "Vino rosso",
+        200,
+        "ml"
+      ],
+      [
+        "Timo",
+        1,
+        "rametti"
+      ],
+      [
+        "Prezzemolo",
+        null,
+        "q.b."
+      ],
+      [
+        "Olio extravergine d'oliva",
+        4,
+        "cucchiai"
+      ],
+      [
+        "Sale",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ],
+      [
+        "Farina di mais bramata",
+        250,
+        "g"
+      ],
+      [
+        "Acqua",
+        1,
+        "l"
+      ],
+      [
+        "Parmigiano Reggiano DOP (da grattugiare)",
+        50,
+        "g"
+      ],
+      [
+        "Burro",
+        30,
+        "g"
+      ],
+      [
+        "Sale",
+        7,
+        "g"
+      ]
+    ],
+    "steps": [
+      "Per preparare lo stufato di pollo con castagne e funghi come prima cosa tagliate a pezzi il pollo, quindi salate la carne.",
+      "Tagliate a cubetti il sedano, poi pelate le carote e riducete anch'esse a cubetti. Affettate anche la cipolla.",
+      "In una pentola capiente scaldate l'olio a fuoco medio-basso, poi aggiungete le verdure, il timo e i pezzi di pollo. Rosolate la carne su tutti i lati fino a doratura.",
+      "Sfumate con il vino rosso e lasciate evaporare la parte alcolica per 2-3 minuti, dopodiché unite le castagne. Regolate di sale e di pepe e mescolate.",
+      "Coprite con un coperchio e cuocete a fuoco basso per 40-50 minuti. Intanto pulite i finferli eliminando la parte finale del gambo, poi eliminate i residui di terra con un pennello.",
+      "Con le mani dividete i finferli a metà o in più parti, a seconda della dimensione. Tritate al coltello il prezzemolo. In una padella lasciate insaporire un filo d'olio gli spicchi di aglio in camicia schiacciati.",
+      "Aggiungete i finferli, salate e pepate. Aromatizzate con il prezzemolo tritato e saltate per qualche minuto a fuoco vivace. Teneteli in caldo, oppure aggiungeteli al pollo. Dedicatevi ora alla preparazione della polenta: in una pentola versate l'acqua, aggiungete il sale e portate a ebollizione.",
+      "Versate la farina di mais mescolando con una frusta per non formare grumi. Cuocete per 30-40 minuti mescolando continuamente, fino a quando la polenta non si staccherà dai bordi della pentola. Spegnete il fuoco e mantecate con burro e Parmigiano Reggiano DOP grattugiato.",
+      "Impiattate distribuendo la polenta sul fondo, adagiate sopra il pollo e aggiungete le castagne.",
+      "Completate con i funghi e il prezzemolo tritato. Il vostro stufato di pollo con castagne e funghi è pronto per essere servito!"
+    ],
+    "steps_raw": [
+      "Per preparare lo stufato di pollo con castagne e funghi come prima cosa tagliate a pezzi il pollo 1 2 , quindi salate la carne 3 .",
+      "Tagliate a cubetti il sedano 4 , poi pelate le carote e riducete anch'esse a cubetti 5 . Affettate anche la cipolla 6 .",
+      "In una pentola capiente scaldate l'olio a fuoco medio-basso, poi aggiungete le verdure 7 , il timo 8 e i pezzi di pollo 9 . Rosolate la carne su tutti i lati fino a doratura.",
+      "Sfumate con il vino rosso 10 e lasciate evaporare la parte alcolica per 2-3 minuti, dopodiché unite le castagne 11 . Regolate di sale e di pepe 12 e mescolate.",
+      "Coprite con un coperchio 13 e cuocete a fuoco basso per 40-50 minuti. Intanto pulite i finferli eliminando la parte finale del gambo 14 , poi eliminate i residui di terra con un pennello 15 .",
+      "Con le mani dividete i finferli a metà o in più parti, a seconda della dimensione 16 . Tritate al coltello il prezzemolo 17 . In una padella lasciate insaporire un filo d'olio gli spicchi di aglio in camicia schiacciati 18 .",
+      "Aggiungete i finferli, salate e pepate 19 . Aromatizzate con il prezzemolo tritato 20 e saltate per qualche minuto a fuoco vivace. Teneteli in caldo, oppure aggiungeteli al pollo. Dedicatevi ora alla preparazione della polenta: in una pentola versate l'acqua, aggiungete il sale 21 e portate a ebollizione.",
+      "Versate la farina di mais mescolando con una frusta per non formare grumi 22 . Cuocete per 30-40 minuti mescolando continuamente, fino a quando la polenta non si staccherà dai bordi della pentola. Spegnete il fuoco e mantecate con burro 23 e Parmigiano Reggiano DOP grattugiato 24 .",
+      "Impiattate distribuendo la polenta sul fondo 25 , adagiate sopra il pollo 26 e aggiungete le castagne 27 .",
+      "Completate con i funghi 28 e il prezzemolo tritato 29 . Il vostro stufato di pollo con castagne e funghi è pronto per essere servito 30 !"
+    ],
+    "needs_review": false,
+    "source_category": "Secondi piatti",
+    "source_cost": "Medio",
+    "imported_at": "2026-12-28T13:40:39.916933+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Secondo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Secondi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Secondo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_18.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_19.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_20.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_21.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_22.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_23.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_24.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_25.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_26.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_27.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_28.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_29.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_30.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare lo stufato di pollo con castagne e funghi come prima cosa tagliate a pezzi il pollo, quindi salate la carne.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Tagliate a cubetti il sedano, poi pelate le carote e riducete anch'esse a cubetti. Affettate anche la cipolla.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "In una pentola capiente scaldate l'olio a fuoco medio-basso, poi aggiungete le verdure, il timo e i pezzi di pollo. Rosolate la carne su tutti i lati fino a doratura.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Sfumate con il vino rosso e lasciate evaporare la parte alcolica per 2-3 minuti, dopodiché unite le castagne. Regolate di sale e di pepe e mescolate.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Coprite con un coperchio e cuocete a fuoco basso per 40-50 minuti. Intanto pulite i finferli eliminando la parte finale del gambo, poi eliminate i residui di terra con un pennello.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Con le mani dividete i finferli a metà o in più parti, a seconda della dimensione. Tritate al coltello il prezzemolo. In una padella lasciate insaporire un filo d'olio gli spicchi di aglio in camicia schiacciati.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_18.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete i finferli, salate e pepate. Aromatizzate con il prezzemolo tritato e saltate per qualche minuto a fuoco vivace. Teneteli in caldo, oppure aggiungeteli al pollo. Dedicatevi ora alla preparazione della polenta: in una pentola versate l'acqua, aggiungete il sale e portate a ebollizione.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_19.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_20.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_21.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Versate la farina di mais mescolando con una frusta per non formare grumi. Cuocete per 30-40 minuti mescolando continuamente, fino a quando la polenta non si staccherà dai bordi della pentola. Spegnete il fuoco e mantecate con burro e Parmigiano Reggiano DOP grattugiato.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_22.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_23.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_24.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Impiattate distribuendo la polenta sul fondo, adagiate sopra il pollo e aggiungete le castagne.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_25.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_26.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_27.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Completate con i funghi e il prezzemolo tritato. Il vostro stufato di pollo con castagne e funghi è pronto per essere servito!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_28.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_29.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/289/28911/stufato-di-pollo-con-castagne-e-funghi_30.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Stufato-di-pollo-con-castagne-e-funghi.html",
+      "source_hash": "f9dbc54f1158dcf18f398051d2751544c58111447c3158bee5e35fefb59f65ca",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-28T13:41:03.326362+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 10,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-28T13:41:03.326373+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/289-28911/Stufato-di-pollo-con-castagne-e-funghi_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-28T13:41:36.642711+00:00"
+    },
+    "source_cook_minutes": 100,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-28T20:09:58.005377+00:00"
+  },
+  {
+    "id": 259854280421283,
+    "name": "Torta salata salvacena",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Piatto unico",
+    "time": 60,
+    "ingredients_display": [
+      "Patate 270 g",
+      "Carote 100 g",
+      "Scamorza (provola) 200 g",
+      "Cipolle rosse 100 g",
+      "Farina 00 160 g",
+      "Uova grandi 2",
+      "Parmigiano Reggiano DOP (da grattugiare) 30 g",
+      "Latte intero 300 g",
+      "Lievito istantaneo per preparazioni salate 8 g",
+      "Sale fino q.b.",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Torta-salata-salvacena.html",
+    "image_url": "https://www.giallozafferano.it/images/355-35597/Torta-salata-salvacena_780x520_wm.jpg",
+    "servings": 6,
+    "kcal": 347.8,
+    "protein": null,
+    "carbs": 35.4,
+    "fats": 14.3,
+    "cost": null,
+    "ingredients": [
+      [
+        "Patate",
+        270,
+        "g"
+      ],
+      [
+        "Carote",
+        100,
+        "g"
+      ],
+      [
+        "Scamorza (provola)",
+        200,
+        "g"
+      ],
+      [
+        "Cipolle rosse",
+        100,
+        "g"
+      ],
+      [
+        "Farina 00",
+        160,
+        "g"
+      ],
+      [
+        "Uova grandi",
+        2,
+        "pezzi"
+      ],
+      [
+        "Parmigiano Reggiano DOP (da grattugiare)",
+        30,
+        "g"
+      ],
+      [
+        "Latte intero",
+        300,
+        "g"
+      ],
+      [
+        "Lievito istantaneo per preparazioni salate",
+        8,
+        "g"
+      ],
+      [
+        "Sale fino",
+        null,
+        "q.b."
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la torta salata salvacena, per prima cosa sbucciate e grattugiate finemente le patate e le carote. Raccogliete le verdure grattugiate in una ciotola capiente.",
+      "Unite la farina, il lievito istantaneo e il latte.",
+      "Aggiungete anche le uova, il sale e il pepe. Mescolate bene per amalgamare il tutto.",
+      "Quando avrete ottenuto un impasto omogeneo, unite la provola a cubetti e mescolate ancora per incorporarla in modo uniforme. Versate l’impasto ottenuto in una teglia da 32x26 cm foderata con carta forno.",
+      "Ora affettate finemente la cipolla rossa con l’aiuto di una mandolina. Distribuite la cipolla sulla superficie dell’impasto, poi spolverizzate con il Parmigiano Reggiano grattugiato.",
+      "Cuocete in forno statico preriscaldato a 200° per 30-35 minuti. Quando la superficie diventerà fragrante e dorata, sfornate e lasciate riposare per una decina di minuti. La vostra torta salata salvacena è pronta per essere servita!"
+    ],
+    "steps_raw": [
+      "Per preparare la torta salata salvacena, per prima cosa sbucciate e grattugiate finemente le patate 1 e le carote 2 . Raccogliete le verdure grattugiate in una ciotola capiente 3 .",
+      "Unite la farina 4 , il lievito istantaneo 5 e il latte 6 .",
+      "Aggiungete anche le uova 7 , il sale e il pepe 8 . Mescolate bene per amalgamare il tutto 9 .",
+      "Quando avrete ottenuto un impasto omogeneo, unite la provola a cubetti 10 e mescolate ancora 11 per incorporarla in modo uniforme 12 . Versate l’impasto ottenuto in una teglia da 32x26 cm foderata con carta forno.",
+      "Ora affettate finemente la cipolla rossa con l’aiuto di una mandolina 13 . Distribuite la cipolla sulla superficie dell’impasto 14 , poi spolverizzate con il Parmigiano Reggiano grattugiato 15 .",
+      "Cuocete in forno statico preriscaldato a 200° per 30-35 minuti 16 . Quando la superficie diventerà fragrante e dorata, sfornate e lasciate riposare per una decina di minuti 17 . La vostra torta salata salvacena è pronta per essere servita 18 !"
+    ],
+    "needs_review": false,
+    "source_category": "Torte salate",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-28T13:40:42.800276+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Piatto unico",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Torte salate",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Piatto unico",
+      "tools": [
+        "Forno"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_9.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_10.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_11.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_12.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_13.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_14.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_15.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_16.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_17.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_18.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la torta salata salvacena, per prima cosa sbucciate e grattugiate finemente le patate e le carote. Raccogliete le verdure grattugiate in una ciotola capiente.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Unite la farina, il lievito istantaneo e il latte.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Aggiungete anche le uova, il sale e il pepe. Mescolate bene per amalgamare il tutto.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_9.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Quando avrete ottenuto un impasto omogeneo, unite la provola a cubetti e mescolate ancora per incorporarla in modo uniforme. Versate l’impasto ottenuto in una teglia da 32x26 cm foderata con carta forno.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_10.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_11.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_12.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Ora affettate finemente la cipolla rossa con l’aiuto di una mandolina. Distribuite la cipolla sulla superficie dell’impasto, poi spolverizzate con il Parmigiano Reggiano grattugiato.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_13.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_14.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_15.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Cuocete in forno statico preriscaldato a 200° per 30-35 minuti. Quando la superficie diventerà fragrante e dorata, sfornate e lasciate riposare per una decina di minuti. La vostra torta salata salvacena è pronta per essere servita!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_16.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_17.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/355/35597/torta-salata-salvacena_18.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Torta-salata-salvacena.html",
+      "source_hash": "9e4e8654c622175b8788152609ce856d46c28e3c72686415c9bf78ad578b0834",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-28T13:41:08.783077+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 6,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-28T13:41:08.783087+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/355-35597/Torta-salata-salvacena_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-28T13:41:36.642711+00:00"
+    },
+    "source_cook_minutes": 35,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-28T20:09:55.167299+00:00"
+  },
+  {
+    "id": 250337909097873,
+    "name": "Pasta al gorgonzola",
+    "emoji": "🍽️",
+    "style": "Da classificare",
+    "type": "Primo",
+    "time": 25,
+    "ingredients_display": [
+      "Pennette Rigate 320 g",
+      "Gorgonzola dolce 350 g",
+      "Latte intero 150 g",
+      "Pepe nero q.b."
+    ],
+    "source": "GialloZafferano",
+    "url": "https://ricette.giallozafferano.it/Pasta-al-gorgonzola.html",
+    "image_url": "https://www.giallozafferano.it/images/180-18040/Pasta-al-gorgonzola_780x520_wm.jpg",
+    "servings": 4,
+    "kcal": 630.1,
+    "protein": null,
+    "carbs": 64.0,
+    "fats": 27.6,
+    "cost": null,
+    "ingredients": [
+      [
+        "Pennette Rigate",
+        320,
+        "g"
+      ],
+      [
+        "Gorgonzola dolce",
+        350,
+        "g"
+      ],
+      [
+        "Latte intero",
+        150,
+        "g"
+      ],
+      [
+        "Pepe nero",
+        null,
+        "q.b."
+      ]
+    ],
+    "steps": [
+      "Per preparare la pasta al gorgonzola per prima cosa portate a bollore una pentola di acqua leggermente salata per cuocere la pasta. Intanto eliminate la crosta del gorgonzola e riducetelo a cubetti. Versate il latte in una padella capiente e aggiungete i cubetti di gorgonzola. Accendete il fuoco e fate sciogliere il formaggio a fiamma dolce per una decina di minuti.",
+      "Mescolate spesso e insaporite con il pepe. Nel frattempo cuocete le pennette nell’acqua che sarà arrivata a bollore. Scolate la pasta al dente e trasferitela direttamente nella padella.",
+      "Mantecate a fuoco molto basso per 1-2 minuti, aiutandovi con poca acqua di cottura per amalgamare il condimento alla pasta. Mescolate bene il tutto e servite subito la vostra pasta al gorgonzola!"
+    ],
+    "steps_raw": [
+      "Per preparare la pasta al gorgonzola per prima cosa portate a bollore una pentola di acqua leggermente salata per cuocere la pasta. Intanto eliminate la crosta del gorgonzola e riducetelo a cubetti 1 . Versate il latte in una padella capiente 2 e aggiungete i cubetti di gorgonzola 3 . Accendete il fuoco e fate sciogliere il formaggio a fiamma dolce per una decina di minuti.",
+      "Mescolate spesso e insaporite con il pepe 4 . Nel frattempo cuocete le pennette nell’acqua che sarà arrivata a bollore 5 . Scolate la pasta al dente e trasferitela direttamente nella padella 6 .",
+      "Mantecate a fuoco molto basso per 1-2 minuti, aiutandovi con poca acqua di cottura per amalgamare il condimento alla pasta 7 . Mescolate bene il tutto 8 e servite subito la vostra pasta al gorgonzola 9 !"
+    ],
+    "needs_review": false,
+    "source_category": "Primi piatti",
+    "source_cost": "Basso",
+    "imported_at": "2026-12-28T13:40:48.377950+00:00",
+    "classificazione_automatica": {
+      "tipo_proposto": "Primo",
+      "esito": "candidato",
+      "criterio": "categoria fonte: Primi piatti",
+      "porzioni_presenti": true,
+      "ingredienti_quantificati": true,
+      "procedimento_presente": true,
+      "dati_completi": true
+    },
+    "validazione_automatica": {
+      "approved": true,
+      "reasons": [],
+      "type": "Primo",
+      "tools": [
+        "Fornelli"
+      ],
+      "dietary_verified": [],
+      "allergen_verified": false,
+      "validation_version": 1
+    },
+    "step_images": [
+      [
+        "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_1.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_2.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_3.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_4.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_5.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_6.jpg"
+      ],
+      [
+        "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_7.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_8.jpg",
+        "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_9.jpg"
+      ]
+    ],
+    "step_media_blocks": [
+      {
+        "text": "Per preparare la pasta al gorgonzola per prima cosa portate a bollore una pentola di acqua leggermente salata per cuocere la pasta. Intanto eliminate la crosta del gorgonzola e riducetelo a cubetti. Versate il latte in una padella capiente e aggiungete i cubetti di gorgonzola. Accendete il fuoco e fate sciogliere il formaggio a fiamma dolce per una decina di minuti.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_1.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_2.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_3.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mescolate spesso e insaporite con il pepe. Nel frattempo cuocete le pennette nell’acqua che sarà arrivata a bollore. Scolate la pasta al dente e trasferitela direttamente nella padella.",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_4.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_5.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_6.jpg"
+        ],
+        "section": ""
+      },
+      {
+        "text": "Mantecate a fuoco molto basso per 1-2 minuti, aiutandovi con poca acqua di cottura per amalgamare il condimento alla pasta. Mescolate bene il tutto e servite subito la vostra pasta al gorgonzola!",
+        "images": [
+          "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_7.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_8.jpg",
+          "https://ricette.giallozafferano.it/images/ricette/180/18040/pasta-al-gorgonzola_9.jpg"
+        ],
+        "section": ""
+      }
+    ],
+    "images_import_version": 12,
+    "media_extraction": {
+      "status": "complete",
+      "source_url": "https://ricette.giallozafferano.it/Pasta-al-gorgonzola.html",
+      "source_hash": "63f034ab142a05efafd977c354664d5180cdcf1473aa5fec516a57df97877759",
+      "method": "jsonld-dom-blocks",
+      "checked_at": "2026-12-28T13:40:52.318266+00:00",
+      "existing_preserved": false,
+      "candidate_differs": false,
+      "updated": true,
+      "steps_filled": 3,
+      "effective_status": "complete",
+      "reason": null
+    },
+    "media_extraction_version": 12,
+    "step_images_checked_at": "2026-12-28T13:40:52.318277+00:00",
+    "copertina_verifica": {
+      "esito": "sostituita",
+      "precedente": "https://www.giallozafferano.it/images/180-18040/Pasta-al-gorgonzola_650x433_wm.jpg",
+      "motivo": "risoluzione_maggiore",
+      "verificata_il": "2026-12-28T13:41:36.642711+00:00"
+    },
+    "source_cook_minutes": 20,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-28T20:09:52.443615+00:00"
   }
 ]

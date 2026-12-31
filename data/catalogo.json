@@ -104694,7 +104694,10 @@
       "precedente": "https://www.giallozafferano.it/images/177-17735/Torta-salata_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-31T12:43:20.530273+00:00"
-    }
+    },
+    "source_cook_minutes": 70,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-31T17:20:19.090078+00:00"
   },
   {
     "id": 238346480014036,
@@ -105056,7 +105059,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/224/22475/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-31T12:43:20.530273+00:00"
-    }
+    },
+    "source_cook_minutes": 75,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-31T17:20:10.613005+00:00"
   },
   {
     "id": 151597790655641,
@@ -105556,7 +105562,10 @@
       "precedente": "https://www.giallozafferano.it/images/308-30820/Torta-salata-zucca-e-radicchio_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-31T12:43:20.530273+00:00"
-    }
+    },
+    "source_cook_minutes": 60,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-31T17:20:16.207440+00:00"
   },
   {
     "id": 163857961758222,
@@ -105821,7 +105830,10 @@
       "precedente": "https://www.giallozafferano.it/images/ricette/159/15969/foto_hd/hd650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-31T12:43:20.530273+00:00"
-    }
+    },
+    "source_cook_minutes": 10,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-31T17:20:21.978234+00:00"
   },
   {
     "id": 131501199407210,
@@ -106148,7 +106160,10 @@
       "precedente": "https://www.giallozafferano.it/images/292-29259/Stracotto-di-manzo_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-31T12:43:20.530273+00:00"
-    }
+    },
+    "source_cook_minutes": 210,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-31T17:20:13.325014+00:00"
   },
   {
     "id": 9032607824846,
@@ -106361,6 +106376,9 @@
       "precedente": "https://www.giallozafferano.it/images/268-26888/Torta-salata-zucca-e-mozzarella_650x433_wm.jpg",
       "motivo": "risoluzione_maggiore",
       "verificata_il": "2026-12-31T12:43:20.530273+00:00"
-    }
+    },
+    "source_cook_minutes": 45,
+    "source_sync_version": 1,
+    "source_synced_at": "2026-12-31T17:20:07.690887+00:00"
   }
 ]
